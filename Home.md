@@ -2,8 +2,8 @@
 
 ## A Deep Dive into ICC Player Rankings
 
-We took an in-depth look at ICC's official ratings for players.
+We take an [[In-depth look | A Deep‐Dive into ICC Player Rankings]] at ICC's official ratings data for players.
 
 ## The Greatest Cricket Players
 
-We identify the greatest cricket players of all time based on ICC's official ratings.
+We identify the [[Greatest cricket players | The Greatest Cricket Players]] of all time based on ICC's official ratings.
