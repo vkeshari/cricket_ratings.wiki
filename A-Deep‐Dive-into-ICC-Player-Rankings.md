@@ -111,22 +111,16 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
   * On the vertical axis (left scale) is the number of days when there was a change in ratings. The taller the bar, the more days in the year had a change in ratings. These should match the total number of games played in each year, assuming that the ratings were updated after every match and no two matches ended on the same day.
 </details>
 
-<details>
-  <summary> Test Cricket </summary>
-
-  [[/images/bar/datapoints/test_1901_2024.png]]
+<details><summary> Test Cricket </summary>
+  <img src="../images/bar/datapoints/test_1901_2024.png" height = 540>
 </details>
 
-<details>
-  <summary> ODIs </summary>
-
-  [[/images/bar/datapoints/odi_1975_2024.png]]
+<details><summary> ODIs </summary>
+  <img src="../images/bar/datapoints/odi_1975_2024.png" height = 540>
 </details>
 
-<details>
-  <summary> T20Is </summary>
-
-  [[/images/bar/datapoints/t20_2007_2024.png]]
+<details><summary> T20Is </summary>
+  <img src="../images/bar/datapoints/t20_2007_2024.png" height = 540>
 </details>
 
 > **Figure 0.1**: Data points in each year by format
@@ -143,3 +137,5 @@ In each section and subsection below, you will see graphs and their accompanying
 In addition to graphs, we will use some basic terms from the field of statistics to talk about the data, e.g., averages, medians, percentiles, quartiles, distributions, etc. Every attempt has been made to use simple language where possible. However, some prior knowledge of basic statistics and reading graphs will help in fully understanding this analysis.
 
 With all this understood, let’s dive right in. This is going to be a long read, so sit back and relax with a cup of tea 🫖 .
+
+
