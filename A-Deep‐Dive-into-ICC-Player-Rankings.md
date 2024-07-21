@@ -112,7 +112,7 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 </details>
 
 <details><summary> Test Cricket </summary>
-  <img src="images/bar/datapoints/test_1901_2024.png" height = 360 width = 640>
+  <img src="images/bar/datapoints/test_1901_2024.png" style="width:640px;height:360px;overflow:auto">
 </details>
 
 <details><summary> ODIs </summary>
