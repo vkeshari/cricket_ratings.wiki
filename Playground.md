@@ -1,5 +1,5 @@
 <details><summary> Test Cricket </summary>
-  <img src="images/bar/datapoints/test_1901_2024.png" width = 640 height = 360>
+  <img src="images/bar/datapoints/test_1901_2024.png" width = 640 height = 360 style="overflow:scroll; border:4px">
 </details>
 
 <details><summary> Test Cricket </summary>
