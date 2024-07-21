@@ -53,7 +53,7 @@ First, we remove those dates when there was no change in ratings in each format,
 
 ### Table 0.1
 <details>
-  <summary> View Table </summary>
+  <summary> View Table 0.1 </summary>
 
 | Decade | Test Cricket | ODIs | T20Is |
 | --: | --: | --: | --: |
@@ -79,7 +79,7 @@ Next, we remove all players that have a rating of zero from each day’s ratings
 
 ### Table 0.2
 <details>
-  <summary> View Table </summary>
+  <summary> View Table 0.2 </summary>
 
 | Format | Type | Total Data Points |
 | :-- | :-- | --: |
@@ -111,7 +111,7 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
   * The height of bars should approximately match the total number of games played in each year, assuming that the ratings were updated after every match and no two matches ended on the same day.
 </details>
 
-<details><summary> View Figure </summary><br>
+<details><summary> View Figure 0.1 </summary><br>
 
   * <details><summary> Test Cricket </summary><br>
       <img src="images/bar/datapoints/test_1901_2024.png" width = 960 height = 540>
@@ -157,7 +157,7 @@ How many players have had a 500+ rating throughout history? Take a look at Figur
   * The red line at the bottom is the number of players with a rating of at least 500 on each date, or what the ICC describes as a “good, solid rating”. Solid red bars show the average number of players per decade for Test cricket and per 5 years for ODIs and T20Is.
 </details>
 
-<details><summary> View Figure </summary><br>
+<details><summary> View Figure 1.1 </summary><br>
 
   * <details><summary>Test Batsmen</summary><br>
       <img src="images/line/aboverating/1_500_decadal_test_batting_1901_2024.png" width = 960 height = 540>
@@ -222,7 +222,7 @@ These graphs are similar to those in figure 1.1, except for the rating threshold
 * The red line at the bottom is the number of players with a rating of at least 900, or what the ICC describes as a “supreme achievement”.
 </details>
 
-<details><summary> View Figure </summary><br>
+<details><summary> View Figure 1.2 </summary><br>
 
   * <details><summary>Test Batsmen</summary><br>
       <img src="images/line/aboverating/750_900_decadal_test_batting_1901_2024.png" width = 960 height = 540>
@@ -284,7 +284,7 @@ So what rating threshold actually makes a top 10 player? Or top 5? Or the top pl
 * Average values are shown as bars for each line, per decade for Test cricket and per 5 years for ODIs and T20Is.
 </details>
 
-<details><summary> View Figure </summary><br>
+<details><summary> View Figure 1.3 </summary><br>
 
   * <details><summary>Test Batsmen</summary><br>
       <img src="images/line/comparison/1_5_10_test_batting_1901_2024.png" width = 960 height = 540>
@@ -327,3 +327,59 @@ In summary:
 * T20I rating thresholds at both ranks are lower than those for Test cricket and ODIs.
 * Bowling ratings thresholds are lower than batting ratings across formats. They are especially low for T20I and ODI bowlers.
 * In 2008, something strange happened to how ODI bowling ratings were calculated.
+
+# Chapter 2: Far from Normal
+
+With that warm-up round out of the way, let’s dive into our full dataset and see what the entire range of ratings looks like.
+
+When we started this study we went in with the assumption that the ratings would be more or less normally distributed (more players in the middle with mean at 500 and less on both sides around it), especially because the ICC had given interpretations of ratings above 500, 750 and 900 which we thought were based on standard deviations above the mean. This assumption was (very) incorrect. Let’s see what the rating distribution actually looks like.
+
+## When can we study rating distributions?
+To study the full range of ratings, we are looking for periods of time with the following criteria:
+* It was long enough (at least one decade),
+* Enough cricket was played (10 or more matches per year) during the period,
+* Enough players were playing international cricket (50+ batsmen and 30+ bowlers) during the period, and
+* Not more than 100 players with non-zero ratings were playing each day during the period (because we cannot build a full distribution without lower than 100th ranked players).
+
+Take a look at figure 1.1 again. Only the blue line at the top this time.
+
+### Figure 1.1 (revisited)
+
+<details><summary> View Figure 1.1 </summary><br>
+
+  * <details><summary>Test Batsmen</summary><br>
+      <img src="images/line/aboverating/1_500_decadal_test_batting_1901_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>Test Bowlers</summary><br>
+      <img src="images/line/aboverating/1_500_decadal_test_bowling_1901_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>ODI Batsmen</summary><br>
+      <img src="images/line/aboverating/1_500_fiveyearly_odi_batting_1975_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>ODI Bowlers</summary><br>
+      <img src="images/line/aboverating/1_500_fiveyearly_odi_bowling_1975_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>T20I Batsmen</summary><br>
+      <img src="images/line/aboverating/1_500_fiveyearly_t20_batting_2007_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>T20I Bowlers</summary><br>
+      <img src="images/line/aboverating/1_500_fiveyearly_t20_bowling_2007_2024.png" width = 960 height = 540>
+    </details>
+</details>
+
+> **Figure 1.1**: No. of players with ratings above 0 (blue) and 500 (red). Average no. of players above 500 are shown as solid red bars.
+
+#### Observations
+No time period fits all our criteria for both ODI and T20I formats. There are always 100 or more players in these formats except during short periods at the very beginning of each format, which are all much shorter than a decade. We therefore cannot use ODI and T20I ratings for analysing the full distribution of ratings.
+
+For Test cricket, we make the following observations:
+* Not enough cricket was played in the 1900s, 1910s, 1920s and 1940s due to the two World Wars and because there were a small number of total teams (see figure 0.1). There were also less than 50 batsmen and 30 bowlers active in international cricket in those decades (see figure 1.1).
+* The 1930s fits all our criteria for both batsmen and bowlers. There are about 60-95 batsmen and 45-60 bowlers active on all days during this period, and we have 85 total days of rating changes to aggregate over.
+* There were more than 100 test batsmen but less than 100 bowlers during 1950-1990, so those four decades fit our criteria for bowlers only.
+* There were more than 100 test batsmen and bowlers each after 1990, so those years don’t fit our criteria.
+
+We have therefore identified the following decades to do our analysis:
+* The 1930s for test batsmen
+* The 1930s, 50s, 60s, 70s and 80s for test bowlers
+
+Let’s continue.
