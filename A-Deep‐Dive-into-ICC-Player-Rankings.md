@@ -143,7 +143,7 @@ With all this understood, let’s dive right in. This is going to be a long read
 
 Let’s warm-up with some simple graphs over time about the players at the top. The ICC has made claims about the meaning of 500+, 750+ and 900+ ratings, so let’s look into them.
 
-## A “Good, Solid Rating"
+## A “Good, Solid" Rating
 
 How many players have had a 500+ rating throughout history? Take a look at Figure 1.1 below.
 
@@ -210,7 +210,7 @@ In summary, the number of players with a “good, solid rating” of 500 is not 
 | ODIs | 60 ~ 65 | 40 ~ 45 |
 | T20Is | 35 ~ 40 | 35 ~ 40 |
 
-## A “World Top 10” Rating?
+## A “World Top 10" Rating?
 How many players have had a rating above 750 throughout history? And how many above 900? Take a look at figure 1.2 below.
 
 ### Figure 1.2
@@ -269,7 +269,7 @@ Here is a summary for recent years:
 | ODIs | 3 ~ 12 | 1 ~ 2 |
 | T20Is | 3 ~ 5 | 1 ~ 2 |
 
-## The Real “Top 10 Rating"
+## The Real Top-10 Rating
 So what rating threshold actually makes a top 10 player? Or top 5? Or the top player? Take a look at figure 1.3 below.
 
 ### Figure 1.3
