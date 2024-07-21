@@ -104,7 +104,7 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 
 ### Figure 0.1
 
-<details><summary> About this Graph </summary><br>
+<details><summary> About this Figure </summary><br>
 
   * On the horizontal axis (bottom scale) is time. There is one green bar for every year.
   * On the vertical axis (left scale) is the number of days when there was a change in ratings. The taller a bar, the more days in that year had a change in ratings.
@@ -149,7 +149,7 @@ How many players have had a 500+ rating throughout history? Take a look at Figur
 
 ### Figure 1.1
 
-<details><summary> About the graph </summary><br>
+<details><summary> About this Figure </summary><br>
 
 * On the horizontal axis (bottom scale) is time: starting in 1901 for Test cricket, in 1975 for ODIs and in 2007 for T20Is. Each scale ends on 2024-07-01. Data for every date in these time periods is plotted.
 * On the vertical axis (left scale) is the number of players that have a rating above a threshold on each date.
@@ -215,7 +215,7 @@ How many players have had a rating above 750 throughout history? And how many ab
 
 ### Figure 1.2
 
-<details><summary> About the graph </summary><br>
+<details><summary> About this Figure </summary><br>
 
 These graphs are similar to those in figure 1.1, except for the rating thresholds of the lines.
 * The blue line at the top is the number of players with a rating of at least 750, or what ICC describes as “usually in the top 10”. Solid blue bars show the average number of players per decade for Test cricket and per 5 years for ODIs and T20Is.
@@ -269,3 +269,61 @@ Here is a summary for recent years:
 | ODIs | 3 ~ 12 | 1 ~ 2 |
 | T20Is | 3 ~ 5 | 1 ~ 2 |
 
+## The Real “Top 10 Rating"
+So what rating threshold actually makes a top 10 player? Or top 5? Or the top player? Take a look at figure 1.3 below.
+
+### Figure 1.3
+
+<details><summary> About this Figure </summary><br>
+
+* Similar to figures 1.1 and 1.2, the horizontal axis (bottom scale) represents time.
+* The vertical axis (left scale) represents the player rating for whoever has the 1st, 5th and 10th ranks on each date. Note that this scale starts at 500 because we are only looking at the ratings of highly ranked players.
+  * The top line in blue is the rating of the top-ranked player, or the player with the highest rating on each day.
+  * The pink-red line in the middle is the rating of the player ranked 5th on each day.
+  * The orange-yellowish line at the bottom is the rating of the player ranked 10th on each day.
+* Average values are shown as bars for each line, per decade for Test cricket and per 5 years for ODIs and T20Is.
+</details>
+
+<details><summary> View Figure </summary><br>
+
+  * <details><summary>Test Batsmen</summary><br>
+      <img src="images/line/comparison/1_5_10_test_batting_1901_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>Test Bowlers</summary><br>
+      <img src="images/line/comparison/1_5_10_test_bowling_1901_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>ODI Batsmen</summary><br>
+      <img src="images/line/comparison/1_5_10_odi_batting_1975_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>ODI Bowlers</summary><br>
+      <img src="images/line/comparison/1_5_10_odi_bowling_1975_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>T20I Batsmen</summary><br>
+      <img src="images/line/comparison/1_5_10_t20_batting_2007_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>T20I Bowlers</summary><br>
+      <img src="images/line/comparison/1_5_10_t20_bowling_2007_2024.png" width = 960 height = 540>
+    </details>
+</details>
+
+> **Figure 1.3**: Ratings for players with ranks 1 (blue), 5 (pink-red) and 10 (orange-yellow). Average ratings at each rank are shown as solid bars.
+
+#### Observations
+* Here is a summary of the actual rating thresholds above which players have usually qualified as Top 10 and Top 5 for each type and format in recent years (since around 2010) as per the graph.
+
+  | Format | Type | Top 10 Rating Threshold | Top 5 Rating Threshold |
+  | :-- | :-- | --: | --: |
+  | Test | Batting | 750 | 825 |
+  | Test | Bowling | 725 | 800 |
+  | ODI | Batting | 725 | 775 |
+  | ODI | Bowling | 650 | 675 |
+  | T20I | Batting | 650 | 725 |
+  | T20I | Bowling | 650 | 675 |
+
+* We see a drop in ratings for all three ranks of ODI bowlers around 2008, similar to that in figure 1.2. The top rating dropped from 850+ to ~750, along with corresponding drops in Ranks 5 and 10, and these ratings have stayed there since then. Did the ICC make an unannounced change in the way they calculate ODI bowlers rating in 2008 that made it harder to get ratings at the top end of the rating scale?
+* Similarly, we see an increase in Test batting ratings in the years 1994-2008, and a temporary drop in ODI batting ratings during 2002-2010. However, these are more gradual changes that might be explained by the changing balance between bat and bowl in international cricket.
+
+In summary:
+* T20I rating thresholds at both ranks are lower than those for Test cricket and ODIs.
+* Bowling ratings thresholds are lower than batting ratings across formats. They are especially low for T20I and ODI bowlers.
+* In 2008, something strange happened to how ODI bowling ratings were calculated.
