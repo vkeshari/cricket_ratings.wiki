@@ -160,18 +160,23 @@ How many players have had a 500+ rating throughout history? Take a look at Figur
 <details><summary> View Figure </summary><br>
 
   * <details><summary>Test Batsmen</summary><br>
+      <img src="images/line/aboverating/1_500_decadal_test_batting_1901_2024.png" width = 960 height = 540>
     </details>
   * <details><summary>Test Bowlers</summary><br>
+      <img src="images/line/aboverating/1_500_decadal_test_bowling_1901_2024.png" width = 960 height = 540>
     </details>
   * <details><summary>ODI Batsmen</summary><br>
+      <img src="images/line/aboverating/1_500_fiveyearly_odi_batting_1975_2024.png" width = 960 height = 540>
     </details>
   * <details><summary>ODI Bowlers</summary><br>
+      <img src="images/line/aboverating/1_500_fiveyearly_odi_bowling_1975_2024.png" width = 960 height = 540>
     </details>
   * <details><summary>T20I Batsmen</summary><br>
+      <img src="images/line/aboverating/1_500_fiveyearly_t20_batting_2007_2024.png" width = 960 height = 540>
     </details>
   * <details><summary>T20I Bowlers</summary><br>
+      <img src="images/line/aboverating/1_500_fiveyearly_t20_bowling_2007_2024.png" width = 960 height = 540>
     </details>
-
 </details>
 
 > **Figure 1.1**: No. of players with ratings above 0 (blue) and 500 (red). Average no. of players above 500 are shown as solid red bars.
@@ -204,4 +209,63 @@ In summary, the number of players with a “good, solid rating” of 500 is not 
 | Test cricket | 45 ~ 55 | 25 ~ 35 |
 | ODIs | 60 ~ 65 | 40 ~ 45 |
 | T20Is | 35 ~ 40 | 35 ~ 40 |
+
+## A “World Top 10” Rating?
+How many players have had a rating above 750 throughout history? And how many above 900? Take a look at figure 1.2 below.
+
+### Figure 1.2
+
+<details><summary> About the graph </summary><br>
+
+These graphs are similar to those in figure 1.1, except for the rating thresholds of the lines.
+* The blue line at the top is the number of players with a rating of at least 750, or what ICC describes as “usually in the top 10”. Solid blue bars show the average number of players per decade for Test cricket and per 5 years for ODIs and T20Is.
+* The red line at the bottom is the number of players with a rating of at least 900, or what the ICC describes as a “supreme achievement”.
+</details>
+
+<details><summary> View Figure </summary><br>
+
+  * <details><summary>Test Batsmen</summary><br>
+      <img src="images/line/aboverating/750_900_decadal_test_batting_1901_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>Test Bowlers</summary><br>
+      <img src="images/line/aboverating/750_900_decadal_test_bowling_1901_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>ODI Batsmen</summary><br>
+      <img src="images/line/aboverating/750_900_fiveyearly_odi_batting_1975_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>ODI Bowlers</summary><br>
+      <img src="images/line/aboverating/750_900_fiveyearly_odi_bowling_1975_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>T20I Batsmen</summary><br>
+      <img src="images/line/aboverating/750_900_fiveyearly_t20_batting_2007_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary>T20I Bowlers</summary><br>
+      <img src="images/line/aboverating/750_900_fiveyearly_t20_bowling_2007_2024.png" width = 960 height = 540>
+    </details>
+</details>
+
+> **Figure 1.2**: No. of players with ratings above 750 (blue) and 900 (red). Average no. of players above 750 are shown as solid blue bars.
+
+#### Observations
+* Test cricket
+  * There have been about 10 test batsmen above a rating of 750 on most days since the 2000s, but there were only 3-5 on average for the majority of years during 1950-2000.
+  * About 10 test bowlers have had a rating above 750 on most days since 2015, but only about 5 did for most of the years during 1950-2015. 
+  * Between 1-2 test batsmen frequently breach the 900 mark. 1-2 test bowlers have breached the 900 mark on several occasions, and more of them seem to be doing it in recent years.
+* ODIs
+  * There were 10 or more ODI batsmen above a rating of 750 during 2017-2021, but on most other days throughout history only 4-8 ODI batsmen on average had a rating above 750.
+  * Only 3-5 ODI bowlers have a rating above 750 on most days up to 2008. Since 2008, it has been so rare that a rating of 750 by itself can be considered a “supreme achievement”.
+  * Between 1-3 ODI batsmen and 1-2 ODI bowlers frequently had a rating above 900 during the 1980s in spite of fewer teams playing ODIs at that time. It has been very rare since then and non-existent for ODI bowlers since 2009.
+* T20Is
+  * Only 4 T20I batsmen on average have a rating above 750. T20I batsmen have breached the 900 mark on only 3 occasions.
+  * Only 1-2 T20I bowlers on average have a rating above 750. No T20I bowler has had a rating above 750 since mid-2022. No T20I bowler has ever had a rating above 900.
+
+In summary, we find the ICC’s claim that a 750+ rating is “usually world top 10” to be incorrect for most years that cricket has been played. It certainly holds true for test cricket in recent years, but in all other formats today and in all formats throughout history there have been far fewer players with a rating above 750. Limited-overs bowlers in particular hardly ever have a 750+ rating. The “supreme achievement” of a 900+ rating is only supreme for Test batsmen and bowlers, and ODI batsmen. For everyone else, it is more of an “impossible achievement”.
+
+Here is a summary for recent years:
+
+| Format | Batsmen over 750 | Bowlers over 750 |
+| :-- | --: | --: |
+| Test cricket | 9 ~ 11 | 8 ~ 11 |
+| ODIs | 3 ~ 12 | 1 ~ 2 |
+| T20Is | 3 ~ 5 | 1 ~ 2 |
 
