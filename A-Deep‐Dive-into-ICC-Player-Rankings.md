@@ -21,7 +21,7 @@ The ICC does not disclose the algorithms used for calculating players’ ratings
 * After each game, each player involved in the game is assigned two scores between 0 and 1000, one each for their batting and bowling   performances in that game. Let’s call these the player’s batting and bowling r-scores for that match.
 > [!IMPORTANT]
 > **R-Score** is not a term officially used by the ICC. We are defining it here specifically as the rating points assigned to a player for their individual innings. This is to distinguish these rating points for individual innings from the overall Ratings of a player that we see on the Rankings list.
-* The r-scores assigned to each player can depend on several factors such as strength of opposition and playing conditions. All of these   are “pre-programmed” mathematical calculations and no subjective assessment is made by humans in assigning these r-scores. There is a   different set of calculations for Tests, ODI and T20Is.
+* The r-scores assigned for each inning can depend on several factors such as strength of opposition and playing conditions. All of these   are “pre-programmed” mathematical calculations and no subjective assessment is made by humans in assigning these r-scores. There is a   different set of calculations for Tests, ODI and T20Is.
 * A player’s overall batting and bowling ratings at any time in each format is a “sophisticated moving average” of their respective   batting and bowling r-scores in each game that they have played in the recent past in that format. As a moving average of r-scores in   individual games, the overall rating also falls on a scale of 0 to 1000. An all-rounder's ratings are calculated by combining their batting and bowling ratings.
 * Players lose rating points for each game they miss for their team, and are removed from rankings if they haven’t played any games from   their team for about a year, or if they announce retirement. Similarly, new players don’t appear on the rankings list until they have   played enough games to have a high enough moving average of r-scores.
 * A rating of 500 or more is considered a “good, solid rating”, 750 or more usually means “world top 10”, and 900 or more is a “supreme   achievement”.
@@ -35,7 +35,7 @@ We can, however, do the next best thing. These ratings have been calculated back
 
 Our dataset contains ratings for each format on every day in the following time periods:
 | Format | Start Date | End Date |
-| :--- | ---: | ---: |
+| :-- | --: | --: |
 | Test Cricket | 1901-01-01 | 2024-07-01 |
 | ODIs | 1975-01-01 | 2024-07-01 |
 | T20Is | 2007-01-01 | 2024-07-01
@@ -46,3 +46,47 @@ We would like to point out the following limitations of our dataset:
 * We don’t have data for inning-by-inning r-scores for players, but only for the ratings as they appear in the charts after the “sophisticated moving average” of r-scores has been calculated. Therefore, we cannot do any analysis on the distribution of r-scores assigned to individual innings.
 * We don’t have data for dates when the ratings weren’t updated or published online. This is particularly true for dates after 2021, when the rating update schedule was officially changed to once a week only, which means that we may not have data on match-by-match changes during periods when a lot of matches were played, for example during a World Cup. However, we will be doing aggregate analysis on long time periods (one year or longer), so this should not be an issue for us.
 
+## That’s a lot of data
+We have a large dataset spanning 124 years. Let us trim it down to only the useful bits first.
+
+First, we remove those dates when there was no change in ratings in each format, i.e., no international games were played in that format or the ratings weren’t updated on those days for other reasons. Table 0.1 below shows the total number of days remaining per decade in each format. This is also quite a good indication of how much cricket was played in each format over time.
+
+### Table 0.1
+| Decade | Test Cricket | ODIs | T20Is |
+| --: | --: | --: | --: |
+| 1900s | 42 |   |  |
+| 1910s | 29 |   |  |
+| 1920s | 50 |   |  |
+| 1930s | 85 |   |  |
+| 1940s | 44 |   |  |
+| 1950s | 164 |   |  |
+| 1960s | 175 |   |  |
+| 1970s | 188 | 48 |  |
+| 1980s | 254 | 459 |  |
+| 1990s | 314 | 817 |  |
+| 2000s | 419 | 1191 | 77 |
+| 2010s | 386 | 948 | 583 |
+| 2020s | 143 | 400 | 537 |
+| TOTAL | 2293 | 3863 | 1197 |
+> **Table 0.1**: No. of days of rating changes by decade for each format.
+
+Next, we remove all players that have a rating of zero from each day’s ratings. Table 0.2 below contains a summary of how many total data points we are left with in our dataset for each format and type.
+
+### Table 0.2
+| Format | Type | Total Data Points |
+| :-- | :-- | --: |
+| Test | Batting | 221 022 |
+| Test | Bowling | 193 897 |
+| ODI | Batting | 386 166 |
+| ODI | Bowling | 383 345 |
+| T20I | Batting | 119 700 |
+| T20I | Bowling | 114 351 |
+> **Table 0.2**: Total data points by Format (Test, ODI, T20I) and type (Batting, Bowling).
+
+In total we have more than 1.4 million data points to analyse.
+
+To make sense of it all, we will be using a lot of graphs to visualise our dataset. Many of these graphs will come in 6 variations: One each for pairs of the 3 formats and 2 types, similar to table 0.2 above.
+
+Graphs that only cover past time periods will only come in those formats that were played at that time. For example, graphs from the 1990s may only be for Tests, ODIs or both. Similarly, those from the 1960s may only come in 2 variations (Batting and Bowling for Test Cricket only).
+
+The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days for each decade, we have plotted the total days for every year on a bar chart. This graph comes in 3 variations: one each for Test cricket, ODIs and T20s.
