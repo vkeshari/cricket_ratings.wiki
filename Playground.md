@@ -1,5 +1,5 @@
 <details><summary> Test Cricket </summary>
-  <img src="images/bar/datapoints/test_1901_2024.png" height = 360 style="border:20px solid teal;">
+  <img src="images/bar/datapoints/test_1901_2024.png" height = 540 style="border:20px solid teal;">
 </details>
 
 <details><summary> Test Cricket </summary>
