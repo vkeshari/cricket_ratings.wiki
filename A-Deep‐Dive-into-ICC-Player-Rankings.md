@@ -311,7 +311,7 @@ So what rating threshold actually makes a top 10 player? Or top 5? Or the top pl
 #### Observations
 * Here is a summary of the actual rating thresholds above which players have usually qualified as Top 10 and Top 5 for each type and format in recent years (since around 2010) as per the graph.
 
-  | Format | Type | Top 10 Rating Threshold | Top 5 Rating Threshold |
+  | Format | Type | Top 10 Rating<br>Threshold | Top 5 Rating<br>Threshold |
   | :-- | :-- | --: | --: |
   | Test | Batting | 750 | 825 |
   | Test | Bowling | 725 | 800 |
