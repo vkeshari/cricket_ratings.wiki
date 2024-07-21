@@ -126,8 +126,8 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 > **Figure 0.1**: Data points in each year by format
 
 #### Observations
-* Note the empty years between 1915-1920 and 1940-1945. Those are the two World Wars. No international cricket was played during those years. We will skip these years from our analysis.
-* Note how little cricket was played in the years before 1950, and how much of it was played after 1990. The same can be seen for ODIs as well. This can be explained by more teams gaining full member status over the years and more frequent international tours.
+* Note the empty years between 1915-1920 and 1940-1945 for Test cricket. Those are the two World Wars. No international cricket was played during those years. We will skip these years from our analysis.
+* Note how little Test cricket was played in the years before 1950, and how much of it was played after 1990. The same can be seen for ODIs as well. This can be explained by more teams gaining full member status over the years and more frequent international tours since the advent of air travel.
 * Test cricket peaked in 2002, and ODIs in 2007.
 * 1970 and 2020 were the worst years for Test cricket, and 2018 and 2020 for ODIs.
 
