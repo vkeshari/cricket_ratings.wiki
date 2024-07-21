@@ -1,5 +1,5 @@
 <details><summary> Test Cricket </summary>
-  <img src="images/bar/datapoints/test_1901_2024.png" width = 960 height = 540>
+  <alt = "Test Cricket" img src="images/bar/datapoints/test_1901_2024.png" width = 960 height = 540>
 </details>
 
 <details><summary> Test Cricket </summary>
