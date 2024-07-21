@@ -116,11 +116,11 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 </details>
 
 <details><summary> ODIs </summary>
-  <img src="images/bar/datapoints/odi_1975_2024.png" height = 360 width = 360>
+  <img src="images/bar/datapoints/odi_1975_2024.png" style="width:360px;height:360px;overflow:scroll">
 </details>
 
 <details><summary> T20Is </summary>
-  <img src="images/bar/datapoints/t20_2007_2024.png" height = 360 width = 360>
+  <img src="images/bar/datapoints/t20_2007_2024.png" style="width:360px;height:360px;overflow:scroll">
 </details>
 
 > **Figure 0.1**: Data points in each year by format
