@@ -52,6 +52,9 @@ We have a large dataset spanning 124 years. Let us trim it down to only the usef
 First, we remove those dates when there was no change in ratings in each format, i.e., no international games were played in that format or the ratings weren’t updated on those days for other reasons. Table 0.1 below shows the total number of days remaining per decade in each format. This is also quite a good indication of how much cricket was played in each format over time.
 
 ### Table 0.1
+<details>
+  <summary> View Table </summary>
+
 | Decade | Test Cricket | ODIs | T20Is |
 | --: | --: | --: | --: |
 | 1900s | 42 |   |  |
@@ -68,11 +71,16 @@ First, we remove those dates when there was no change in ratings in each format,
 | 2010s | 386 | 948 | 583 |
 | 2020s | 143 | 400 | 537 |
 | TOTAL | 2293 | 3863 | 1197 |
+</details>
+
 > **Table 0.1**: No. of days of rating changes by decade for each format.
 
 Next, we remove all players that have a rating of zero from each day’s ratings. Table 0.2 below contains a summary of how many total data points we are left with in our dataset for each format and type.
 
 ### Table 0.2
+<details>
+  <summary> View Table </summary>
+
 | Format | Type | Total Data Points |
 | :-- | :-- | --: |
 | Test | Batting | 221 022 |
@@ -81,6 +89,8 @@ Next, we remove all players that have a rating of zero from each day’s ratings
 | ODI | Bowling | 383 345 |
 | T20I | Batting | 119 700 |
 | T20I | Bowling | 114 351 |
+</details>
+
 > **Table 0.2**: Total data points by Format (Test, ODI, T20I) and type (Batting, Bowling).
 
 In total we have more than 1.4 million data points to analyse.
@@ -90,3 +100,45 @@ To make sense of it all, we will be using a lot of graphs to visualise our datas
 Graphs that only cover past time periods will only come in those formats that were played at that time. For example, graphs from the 1990s may only be for Tests, ODIs or both. Similarly, those from the 1960s may only come in 2 variations (Batting and Bowling for Test Cricket only).
 
 The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days for each decade, we have plotted the total days for every year on a bar chart. This graph comes in 3 variations: one each for Test cricket, ODIs and T20s.
+
+### Figure 0.1
+
+<details>
+  <summary> About this Graph </summary>
+
+  * On the horizontal axis (bottom scale) is time. There is one bar for every year between 1901 and 2024.
+  * On the vertical axis (left scale) is the number of days when there was a change in ratings. The taller the bar, the more days in the year had a change in ratings. These should match the total number of games played in each year, assuming that the ratings were updated after every match and no two matches ended on the same day.
+</details>
+
+<details>
+  <summary> Test Cricket </summary>
+
+  [[/images/bar/datapoints/test_1901_2024.png]]
+</details>
+
+<details>
+  <summary> ODIs </summary>
+
+  [[/images/bar/datapoints/odi_1975_2024.png]]
+</details>
+
+<details>
+  <summary> T20Is </summary>
+
+  [[/images/bar/datapoints/t20_2007_2024.png]]
+</details>
+
+> **Figure 0.1**: Data points in each year by format
+
+#### Observations
+* Note the empty years between 1915-1920 and 1940-1945. Those are the two World Wars. No international cricket was played during those years. We will skip these years from our analysis.
+* Note how little cricket was played in the years before 1950, and how much of it was played after 1990. The same can be seen for ODIs as well. This can be explained by more teams gaining full member status over the years and more frequent international tours.
+* Test cricket peaked in 2002, and ODIs in 2007.
+* 1970 and 2020 were the worst years for Test cricket, and 2018 and 2020 for ODIs.
+
+## What to expect
+In each section and subsection below, you will see graphs and their accompanying explanations similar to figure 0.1 above. This will be followed by observations that we made from the data in the graph, and any conclusions depending on what we were looking for in the graph.
+
+In addition to graphs, we will use some basic terms from the field of statistics to talk about the data, e.g., averages, medians, percentiles, quartiles, distributions, etc. Every attempt has been made to use simple language where possible. However, some prior knowledge of basic statistics and reading graphs will help in fully understanding this analysis.
+
+With all this understood, let’s dive right in. This is going to be a long read, so sit back and relax with a cup of tea.
