@@ -93,6 +93,9 @@ Next, we remove all players that have a rating of zero from each day’s ratings
 
 > **Table 0.2**: Total data points by Format (Test, ODI, T20I) and type (Batting, Bowling).
 
+> [!IMPORTANT]
+> Unless stated otherwise, all analyses in future sections will only be on this reduced dataset. For example, if we say "average rating over all days of the year" we are taking the average over only those days where a rating change took place and for only those players who had a rating above zero on the respective days.
+
 ### That's a Lot of Data
 In total we have more than 1.4 million data points to analyse.
 
@@ -334,7 +337,7 @@ With that warm-up round out of the way, let’s dive into our full dataset and s
 
 When we started this study we went in with the assumption that the ratings would be more or less normally distributed (more players in the middle with mean at 500 and less on both sides around it), especially because the ICC had given interpretations of ratings above 500, 750 and 900 which we thought were based on standard deviations above the mean. This assumption was (very) incorrect. Let’s see what the rating distribution actually looks like.
 
-## When can we study rating distributions?
+## When can we study Rating Distributions?
 To study the full range of ratings, we are looking for periods of time with the following criteria:
 * It was long enough (at least one decade),
 * Enough cricket was played (10 or more matches per year) during the period,
