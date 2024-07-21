@@ -104,23 +104,23 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 
 ### Figure 0.1
 
-<details>
-  <summary> About this Graph </summary>
+<details><summary> About this Graph </summary>
 
-  * On the horizontal axis (bottom scale) is time. There is one bar for every year between 1901 and 2024.
-  * On the vertical axis (left scale) is the number of days when there was a change in ratings. The taller the bar, the more days in the year had a change in ratings. These should match the total number of games played in each year, assuming that the ratings were updated after every match and no two matches ended on the same day.
+  * On the horizontal axis (bottom scale) is time. There is one green bar for every year.
+  * On the vertical axis (left scale) is the number of days when there was a change in ratings. The taller a bar, the more days in that year had a change in ratings.
+  * The height of bars should approximately match the total number of games played in each year, assuming that the ratings were updated after every match and no two matches ended on the same day.
 </details>
 
 <details><summary> Test Cricket </summary>
-  <img src="images/bar/datapoints/test_1901_2024.png" style="width:640px;height:360px;overflow:scroll">
+  <img src="images/bar/datapoints/test_1901_2024.png" width = 960 height = 540>
 </details>
 
 <details><summary> ODIs </summary>
-  <img src="images/bar/datapoints/odi_1975_2024.png" style="width:360px;height:360px;overflow:scroll">
+  <img src="images/bar/datapoints/odi_1975_2024.png" width = 540 height = 540>
 </details>
 
 <details><summary> T20Is </summary>
-  <img src="images/bar/datapoints/t20_2007_2024.png" style="width:360px;height:360px;overflow:scroll">
+  <img src="images/bar/datapoints/t20_2007_2024.png" width = 540 height = 540>
 </details>
 
 > **Figure 0.1**: Data points in each year by format
