@@ -6,7 +6,7 @@
 
 <details><summary> Test Cricket </summary>
   <div width = 360 height = 360>
-  <img src="images/bar/datapoints/odi_1975_2024.png" style="width:640px;height:360px;overflow:visible">
+  <img src="images/bar/datapoints/odi_1975_2024.png" style="width:640px;height:360px;overflow:scroll">
   </div>
 </details>
 
