@@ -46,7 +46,7 @@ We would like to point out the following limitations of our dataset:
 * We don’t have data for inning-by-inning r-scores for players, but only for the ratings as they appear in the charts after the “sophisticated moving average” of r-scores has been calculated. Therefore, we cannot do any analysis on the distribution of r-scores assigned to individual innings.
 * We don’t have data for dates when the ratings weren’t updated or published online. This is particularly true for dates after 2021, when the rating update schedule was officially changed to once a week only, which means that we may not have data on match-by-match changes during periods when a lot of matches were played, for example during a World Cup. However, we will be doing aggregate analysis on long time periods (one year or longer), so this should not be an issue for us.
 
-## That’s a lot of data
+## Understanding the Data
 We have a large dataset spanning 124 years. Let us trim it down to only the useful bits first.
 
 First, we remove those dates when there was no change in ratings in each format, i.e., no international games were played in that format or the ratings weren’t updated on those days for other reasons. Table 0.1 below shows the total number of days remaining per decade in each format. This is also quite a good indication of how much cricket was played in each format over time.
@@ -93,6 +93,7 @@ Next, we remove all players that have a rating of zero from each day’s ratings
 
 > **Table 0.2**: Total data points by Format (Test, ODI, T20I) and type (Batting, Bowling).
 
+### That's a Lot of Data
 In total we have more than 1.4 million data points to analyse.
 
 To make sense of it all, we will be using a lot of graphs to visualise our dataset. Many of these graphs will come in 6 variations: One each for pairs of the 3 formats and 2 types, similar to table 0.2 above.
@@ -141,4 +142,4 @@ In each section and subsection below, you will see graphs and their accompanying
 
 In addition to graphs, we will use some basic terms from the field of statistics to talk about the data, e.g., averages, medians, percentiles, quartiles, distributions, etc. Every attempt has been made to use simple language where possible. However, some prior knowledge of basic statistics and reading graphs will help in fully understanding this analysis.
 
-With all this understood, let’s dive right in. This is going to be a long read, so sit back and relax with a cup of tea.
+With all this understood, let’s dive right in. This is going to be a long read, so sit back and relax with a cup of tea 🫖 .
