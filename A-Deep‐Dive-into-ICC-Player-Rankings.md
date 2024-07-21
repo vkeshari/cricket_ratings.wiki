@@ -104,23 +104,24 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 
 ### Figure 0.1
 
-<details><summary> About this Graph </summary>
+<details><summary> About this Graph </summary><br>
 
   * On the horizontal axis (bottom scale) is time. There is one green bar for every year.
   * On the vertical axis (left scale) is the number of days when there was a change in ratings. The taller a bar, the more days in that year had a change in ratings.
   * The height of bars should approximately match the total number of games played in each year, assuming that the ratings were updated after every match and no two matches ended on the same day.
 </details>
 
-<details><summary> Test Cricket </summary>
-  <img src="images/bar/datapoints/test_1901_2024.png" width = 960 height = 540>
-</details>
+<details><summary> View Figure </summary><br>
 
-<details><summary> ODIs </summary>
-  <img src="images/bar/datapoints/odi_1975_2024.png" width = 540 height = 540>
-</details>
-
-<details><summary> T20Is </summary>
-  <img src="images/bar/datapoints/t20_2007_2024.png" width = 540 height = 540>
+  * <details><summary> Test Cricket </summary><br>
+      <img src="images/bar/datapoints/test_1901_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary> ODIs </summary><br>
+      <img src="images/bar/datapoints/odi_1975_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20Is </summary><br>
+      <img src="images/bar/datapoints/t20_2007_2024.png" width = 540 height = 540>
+    </details>
 </details>
 
 > **Figure 0.1**: Data points in each year by format
@@ -136,6 +137,71 @@ In each section and subsection below, you will see graphs and their accompanying
 
 In addition to graphs, we will use some basic terms from the field of statistics to talk about the data, e.g., averages, medians, percentiles, quartiles, distributions, etc. Every attempt has been made to use simple language where possible. However, some prior knowledge of basic statistics and reading graphs will help in fully understanding this analysis.
 
-With all this understood, let’s dive right in. This is going to be a long read, so sit back and relax with a cup of tea 🫖 .
+With all this understood, let’s dive right in. This is going to be a long read, so sit back and relax with a cup of tea 🍵.
 
+# Chapter 1: It's Lonely at the Top
+
+Let’s warm-up with some simple graphs over time about the players at the top. The ICC has made claims about the meaning of 500+, 750+ and 900+ ratings, so let’s look into them.
+
+## A “Good, Solid Rating"
+
+How many players have had a 500+ rating throughout history? Take a look at Figure 1.1 below.
+
+### Figure 1.1
+
+<details><summary> About the graph </summary><br>
+
+* On the horizontal axis (bottom scale) is time: starting in 1901 for Test cricket, in 1975 for ODIs and in 2007 for T20Is. Each scale ends on 2024-07-01. Data for every date in these time periods is plotted.
+* On the vertical axis (left scale) is the number of players that have a rating above a threshold on each date.
+  * The blue line at the top is the number of players with a rating above 0 on each date, or in other words, the total number of players we have non-zero ratings for.
+  * The red line at the bottom is the number of players with a rating of at least 500 on each date, or what the ICC describes as a “good, solid rating”. Solid red bars show the average number of players per decade for Test cricket and per 5 years for ODIs and T20Is.
+</details>
+
+<details><summary> View Figure </summary><br>
+
+  * <details><summary>Test Batsmen</summary><br>
+    </details>
+  * <details><summary>Test Bowlers</summary><br>
+    </details>
+  * <details><summary>ODI Batsmen</summary><br>
+    </details>
+  * <details><summary>ODI Bowlers</summary><br>
+    </details>
+  * <details><summary>T20I Batsmen</summary><br>
+    </details>
+  * <details><summary>T20I Bowlers</summary><br>
+    </details>
+
+</details>
+
+> **Figure 1.1**: No. of players with ratings above 0 (blue) and 500 (red). Average no. of players above 500 are shown as solid red bars.
+
+#### Observations
+* Not surprisingly, the total number of players caps at 100 for each format and type except for test batsmen before 1950 and test bowlers before 1990. This is because, as mentioned above under Data Limitations, we only have access to the top 100 players in each format and type on any given date.
+* Test cricket
+  * There were about ~60% as many bowlers as there were batsmen in Test cricket between 1901 and 1950 (see blue line on top). Similarly, we see about ~60% as many bowlers with ratings above 500 compared to batsmen, a trend that continues beyond 1950 to present day.
+
+    | Time span | Batsmen over 500 | Bowlers over 500 |
+    | :-- | --: | --: |
+    | 1900s - 1940s | 10 ~ 15 | ~ 5 |
+    | 1950s - 1990s | 25 ~ 35 | 15 ~ 20 |
+    | 2000s - 2010s | 45 ~ 50 | 25 ~ 30 |
+    | 2020s (ongoing) | ~ 55 | ~ 35 |
+
+* ODIs
+  * The number of players with ratings above 500 is small to start with but stabilises after 1985. After that, it seems to grow gradually as more teams start playing ODI cricket, but only for batsmen.
+    * The number of batsmen with ratings above 500 has grown gradually from ~40 in the 1980s to ~65 since 2015.
+    * The number of bowlers with ratings above 500, on the other hand, has stayed consistent at around 40 ~ 45 since 1995.
+  * Unlike Test cricket, we don’t see a 60% ratio between the number of batsmen and bowlers with ratings above 500.
+* T20Is
+  * Player counts above a rating of 500 stabilised around 2010-2012.
+  * Both batsmen and bowlers have similar player counts above a rating of 500: about 25 ~ 30 up to 2015 and 35 ~ 40 after 2015. These numbers haven’t changed much in recent years even though about 70+ teams have been playing enough T20 internationals since 2019 to feature in ICC’s official team rankings.
+
+In summary, the number of players with a “good, solid rating” of 500 is not consistent across formats. It has grown over time as expected, but even in recent years we see a wide range between batting and bowling and across formats. Here is a summary for recent years:
+
+| Format | Batsmen over 500 | Bowlers over 500 |
+| :-- | --: | --: |
+| Test cricket | 45 ~ 55 | 25 ~ 35 |
+| ODIs | 60 ~ 65 | 40 ~ 45 |
+| T20Is | 35 ~ 40 | 35 ~ 40 |
 
