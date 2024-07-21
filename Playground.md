@@ -4,7 +4,7 @@
 
 <details><summary> Test Cricket </summary>
   <div class="graph">
-  <img src="images/bar/datapoints/odi_1975_2024.png" style="max-height:75%;">
+  <img src="images/bar/datapoints/odi_1975_2024.png" style="height:100px;max-height:75%;">
   </div>
 </details>
 
