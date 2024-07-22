@@ -548,7 +548,7 @@ This is a new kind of histogram.
     </details>
 </details>
 
-> **Figure 2.4**: Distribution of average yearly ratings at 50th, 75th and 90th percentiles for Test Bowlers.
+> **Figure 2.4**: Distribution of average yearly ratings at 50th, 75th and 90th percentiles for Test Bowlers during 1952-1992.
 > Overall average rating and one standard deviation interval are also shown.
 
 #### Observations
@@ -1332,3 +1332,228 @@ The Best-Ever T20I All-Rounders
 </details>
 
 > **Table 5.6**: The Best-ever Ratings for T20I all-rounders according to the GM formula.
+
+# Chapter 6: A Standard for the Future
+At the beginning of Chapter 2, we mentioned that before we started this study we had an assumption that the ratings were normally distributed, which we found was far from accurate. We also mentioned at the end of Chapter 3 that the ratings do not seem to fit any particular distribution.
+
+We now ask the question: What if the ratings really were normally distributed? What would the ratings look like and would it solve some of the shortcomings that we have identified in Chapters 1 - 4? Let’s take a look.
+
+> [!NOTE]
+> Note that “normal” here doesn’t mean “not-weird”. A “Normal Distribution” is a specific type of probability distribution that commonly occurs in almost every field that is studied numerically and is widely used in statistics. It is sometimes called a bell curve due to its shape, and has some great properties that makes it particularly suitable for ordered data (e.g. for ranking things).
+
+## Making it Normal
+If we are to rescale the rating distribution to look Normal, we will need the full range of ratings from 0 to 1000. We will therefore look, once again, at Test players in the 1930s, and Test bowlers in the forty year period of 1952-1992.
+
+For these periods, we will apply a Yeo-Johnson (YJ) transformation to the average rating distribution, which rescales the overall distribution to a Standard Normal Distribution (mean 0 and standard deviation 1), while still maintaining its local variances (peaks and troughs in the distribution). We will then scale this standard normal distribution to mean 500 and standard deviation 200, so that it fits a 0 - 1000 scale once again.
+
+Let’s take a look at the results.
+
+## The 1930s, Revisited
+Figure 6.1 below shows distributions of batting, bowling and allrounder(GM) ratings that we have seen before in figure 5.3, along with their rescaled (normal distribution) versions.
+
+### Figure 6.1
+
+<details><summary> About this Figure </summary><br>
+
+Each of batting, bowling and allrounder(GM) graphs are accompanied by the result of applying a YJ transformation and scaling the result to mean: 500 and std: 200
+  > Note that the interval size for all graphs is 50, so the intervals are 1-50, 51-100, … , 951-1000.
+</details>
+
+<details><summary> Show Figure 6.1 </summary><br>
+
+  * <details><summary> Test Batsmen: 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_50_decadal_avg_test_batting_1930.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Batsmen: 1930s (Rescaled) </summary><br>
+      <img src="images/hist/distagg/0_1000_50_RESC_decadal_avg_test_batting_1930.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_50_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1930s (Rescaled) </summary><br>
+      <img src="images/hist/distagg/0_1000_50_RESC_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test All-Rounders (GM): 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_50_decadal_avg_test_allrounderGEOM_1930.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test All-Rounders (GM): 1930s (Rescaled)</summary><br>
+      <img src="images/hist/distagg/0_1000_50_RESC_decadal_avg_test_allrounderGEOM_1930.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 6.1**: Distribution regular and rescaled versions of average Test cricket ratings in the 1930s (years 1930 to 1939) for batsmen, bowlers and all-rounders (GM formula).
+
+#### Observations
+The rescaled distributions are not perfectly (or even nearly) normal in shape. They maintain their local variances but just look flatter.
+* The large concentration of players at lower rankings (0-200) has now been spread out to roughly the 0-500 range. For example, the 1-50 interval for bowlers with height 23 in the original distribution is now spread out between 150 and 300.
+* The median is now located right in the middle at ~500. In other words, half the players have ratings below 500 and the other half above 500. 500 is now the rating of the “average, middle-of-the-pack” player, exactly what it intuitively suggests.
+  > A reminder that percentiles are calculated at intervals of 10, so 490 can be anywhere between 490 and 499.
+* The higher percentiles, too, are at similar ratings in all three graphs: ~650 for p75 and ~780 for p90.
+
+In summary, the rescaled ratings have a flatter distribution with median in the middle at 500. While numerically normally distributed, the distribution retains its local variances.
+
+## Test Bowling 1952-1992
+Let us take another look at test bowling in the forty year period 1952-1992, but instead of the average distributions by decade we will look at yearly average distributions for each year in the time period, and compare them to their rescaled normal versions.
+
+Take a look at figure 6.2 below.
+
+### Figure 6.2
+
+<details><summary> About this Figure </summary><br>
+These animated graphs show yearly average rating distributions in the time period 1952-1992. Both the original distribution and its rescaled normal version is shown. The rating intervals are 50 wide each.
+</details>
+
+<details><summary> Show Figure 6.2 </summary><br>
+
+  * <details><summary> Test Bowlers: 1952-1992 </summary><br>
+      <img src="images/hist/distagg/ANIMATE_0_1000_50_yearly_avg_test_bowling_1952_1991.gif" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1952-1992 (Rescaled) </summary><br>
+      <img src="images/hist/distagg/ANIMATE_0_1000_50_RESC_yearly_avg_test_bowling_1952_1991.gif" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 6.2**: Animated distribution of regular and rescaled versions of yearly average rating distributions for Test bowling in each format during specified time periods.
+
+#### Observations
+We notice the following.
+* The yearly average distributions in the graphs change by a lot each year, both in the original and rescaled normal graphs.
+  * In the original graph, the players move all over the place, concentrated at lower ratings in some years and spread out across the rating scale in others.
+  * However, in the rescaled normal graph they are always centrally located around rating 500 and only the average counts of the intervals changes between years.
+* The percentiles also move all over the place in the original graph, but are remarkably consistent in the rescaled normal version.
+  > This makes it possible to say, for example, that a player with rating above 780 is in the top 10% of players.
+* There are hardly any players below a rating of 200 in the rescaled normal graph, and none below 150 at all. This is a property of the normal distribution: Ratings become rarer as we move away from the middle value.
+* On the other hand, we see that in the rescaled normal graph many players are in the 800-900 rating range and sometimes above 900 as well. This is because the original distribution was more concentrated at lower ratings and more spread out at higher ratings.
+  > This works for us, because we do want players at high ratings to continue to be spread out so that we can identify and rank the best players.
+
+Overall, we find that the new rescaled distributions maintain their consistency across years. As opposed to the original distributions, the percentiles now appear at consistent ratings even on an year-by-year basis.
+
+# Where are the percentiles?
+Let us now look at how the percentiles are distributed, similar to figure 2.4. Here, we will plot the percentiles on both the original and rescaled normal versions of the yearly average rating distributions for comparison.
+
+Take a look at figure 6.3 below.
+
+> Note that we are still looking at Test bowlers’ ratings between 1952 and 1992.
+
+### Figure 6.3
+
+<details><summary> About this Figure </summary><br>
+* This graph is similar to figure 2.4, except that we include two versions of the graph.
+The first graph shows the distribution of percentiles on the original yearly average rating distributions, while the second shows it on the their rescaled normal versions.
+  * The intervals for these graphs are 50 wide each, similar to previous graphs.
+* The third graph shows percentiles on the same rescaled normal distribution as the second graph, but shows a different set of percentiles that better showcase properties of the normal distribution.
+  * The intervals in the third graph have also been made smaller to better show the tighter spread of percentiles.
+</details>
+
+<details><summary> Show Figure 6.3 </summary><br>
+
+  * <details><summary> Test Bowlers: 1952-1992 </summary><br>
+      <img src="images/hist/percentiles/0_1000_50_1std_3Ps_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1952-1992 (Rescaled) </summary><br>
+      <img src="images/hist/percentiles/0_1000_50_1std_3Ps_RESC_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 6.3**: Distribution of regular and rescaled versions of average yearly ratings at 50th, 75th and 90th percentiles for Test Bowlers during 1952-1992.
+> Overall average rating and one standard deviation interval are also shown.
+
+#### Observations
+We note that the percentiles have significantly tighter intervals on the rescaled normal distribution.
+
+> This means that we can now accurately predict what percentage of players are above certain ratings, not just at p50, like we did in Section 2 earlier, but at every percentile.
+
+Looking at the third graph, we notice the following:
+* Every percentile plotted has a tight interval between 10 and 16.
+  * The median is at 490 +/ 12, or ~500 (since percentiles for each year are at intervals of 10 each).
+  * The middle two quartiles are at 306 +/12 and 668 +/ 16, or ~310 and ~670 respectively.
+    > We note that these aren’t spaced equally around the median.
+  * The one-sigma intervals (p16 and p84) are at 254 +/ 10 and 735 +/- 11, or ~260 and ~740 respectively.
+    > We note that unlike the middle quartiles these are spaced equally around the mean, thereby conforming to the normal distribution.
+    >
+    > We can also say that a rating above 750 might be in the top ~15% of players, and a rating below 250 might be in the bottom ~15% of players.
+  * p97 (two-sigma positive interval) is at 828 +/- 15, or ~830.
+    > We note that this isn’t spaced equally vs the one-sigma positive interval, indicating that only the mean and one-sigma ratings conform to the normal distribution.
+  * Finally, while we had scaled the standard normal distribution to (500, 200), the resulting yearly rescaled distributions seem to have a slightly higher standard deviation at ~240 on average.
+
+In summary, we have shown that the rescaled distribution of ratings, while normally distributed at the mean and one-sigma ratings, still maintains its variance at other ratings. At the same time, it can produce tight bounds on all percentiles, allowing us to estimate with near-certainty what top or bottom percentage of players a rating might fall into.
+
+## What percentage of players have a rating of 800 or more?
+We now look at how rescaled ratings map to the top percentage of players, similar to the interval graphs we saw in figures 2.5 and 3.2.
+
+Figure 6.4 below shows three graphs, one each for the regular and rescaled normal distributions of test bowling ratings during 1952-1992, and a third that zooms into the 500+ range of the second graph.
+
+### Figure 6.4
+
+<details><summary> About this Figure </summary><br>
+* The first graph is the same interval graph as figure 2.5.
+* The second graph has all the same parameters but with the underlying distribution rescaled to a normal distribution like in figure 6.2 above.
+* The third graph zooms into the top-left corner (500-1000 rating range and 0% ~ 50% range of players) of the second graph, with rating thresholds at steps of 20 each similar to the interval graphs we saw in figure 3.2.
+* The statistics represented by various intervals in all three graphs are the same as in earlier sections and are also shown in the legend on the upper right.
+</details>
+
+<details><summary> Show Figure 6.4 </summary><br>
+
+  * <details><summary> Test Bowlers: 1952-1992 </summary><br>
+      <img src="images/interval/avgratings/0_1000_50_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1952-1992 (Rescaled) </summary><br>
+      <img src="images/interval/avgratings/0_1000_50_RESC_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1952-1992 (Rescaled)(Zoomed) </summary><br>
+      <img src="images/interval/avgratings/0_1000_20_TRIM500_RESC_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 6.4**: Regular and rescaled versions of average yearly no. of players above rating thresholds for Test Bowlers between 1952 and 1992.
+> An additional graph zooms into the top-left quarter of the second graph.
+> The following statistics on yearly averages are shown: Average of averages (blue cross), 50% and 80% middle intervals of sorted averages (green and grey bars respectively) and full range of averages (black lines with red dots).
+
+#### Observations
+We note the following in the first two graphs:
+* The intervals at each rating threshold are much tighter in the rescaled distribution, with even the black lines spanning only 11 percentage points at most.
+* The averages lie along a slight curve in the original graph, but on the rescaled graph they are on a mostly straight line in the middle which curves along the edges.
+  > Interestingly, they actually curve in the opposite direction of what a cumulative distribution function for a normal distribution would in the bottom right, but it only really impacts the lower end of ratings so it doesn’t concern us much.
+* We notice that all players in the rescaled graph have ratings above 150, and 98% on average have a rating above 200. This is similar to what we saw in the distribution in figure 6.1 above.
+* On average, 49% of players have ratings above 500, with even the 80% interval confined between 47% and 51%, allowing us to make the claim that a player with rating 500 is almost guaranteed to be in the top 50% of players.
+
+We note the following in the third graph (zoomed into 500-1000 on the second graph)
+* At the top end, we see that there was at least one player with a rating above 900 in some year, which establishes 900 as a “legendary achievement”.
+* On average, a player above 860 is in the top 1% of all players, with a rating of 880 guaranteeing it.
+* On average, a player above 820 is in the top 5% of all players, and a rating of 840 is in the top 5% in 4 out of 5 years.
+* At a rating of 800, a player is in the top 10% in almost every year.
+* A rating of 780 is in the top 10% of players on average, and in the 8-12% range in 4 out of 5 years.
+* A rating of 720 is in the top 19% of players on average, in the top 20% in half of all years, and in the 17-22% range in 4 out of 5 years.
+* At rating 700, players are guaranteed to be in the top 25%. The average rating threshold for the top 25% is somewhere between 660 and 680, matching the 668 rating for p75 we saw in figure 6.3 above.
+
+In summary, we see that the rescaled distribution gives us a deterministic interpretation of players’ ratings, while allowing exceptional players to stand out.
+
+In addition, since each years’ rating distribution is being individually rescaled, it transforms the rating scale from an absolute one to a relative one on a yearly basis. This solves three issues we saw in earlier sections:
+1. Players across generations are now rated in comparison to their contemporaries at all times. Even if the nature of the game changes over time, a rating of 500 will always put players in the top 50% and 800 will always put players in the top 10%, and similarly other ratings.
+1. If there is a sudden change in the rating algorithm, like we are pretty sure there was for ODI bowlers in 2008-09, ratings are still rescaled to the full 0-1000 range and follow a normal distribution. This allows us to compare an ODI bowler from 1998 to one from 2018, something we cannot do now.
+1. Since ratings for batsmen, bowlers and all-rounders in all three formats now have the same distribution, players can be cross-compared in an objective way. It also now helps us identify, for example, a player-of-the-year and the best players of all time across formats.
+
+## The New Normal?
+In chapter 1, we investigated the ICC’s claims about the meanings of ratings of 500, 750 and 900. We found all of them to be inconsistent and mostly incorrect.
+
+In this chapter we have shown that it is possible to construct a rating scale that actually guarantees such claims, and makes it much easier to compare players across formats and time.
+
+However, we have barely scratched the surface here. We would like to point the following out:
+* We have only looked at a small window of 1952-1992 and only for test bowlers.
+* We only have visibility into the list of ratings on each date after the “sophisticated moving average” has been calculated. We do not have any visibility into the inning-by-inning r-scores awarded to each player.
+
+If we can improve the ratings this much with so little data, imagine how much better the ICC can do with all the detailed inning-by-inning data that they have.
+
+In fact, here is a list of steps we believe the ICC should consider taking to leverage their granular data to build an even better rating system:
+1. Continue assigning r-scores to players in each inning on a scale of 0 to 1000 in the same way as now.
+1. Take all the inning-by-inning r-scores from, say, the last 5 years to create a dataset of all r-scores awarded to all players in all matches, per format and for batting and bowling each (six total).
+1. Assign weights to each data point based on how recent the match was, either by time, or by match number.
+1. Transform these six datasets into standard normal distributions, and create mappings of what value on the standard normal distribution each inning-by-inning score between 0 and 1000 translates to, interpolating where necessary.
+1. For every new inning played, calculate the score like you currently do and then map it to its corresponding “sigma-score” on the standard normal distribution.
+1. Use a “sophisticated moving average” of these sigma-scores to assign the player a sigma-rating on the standard normal distribution.
+1. Rescale this sigma-rating to the 0-1000 range with mean at 500 and an appropriate standard deviation to get a player’s final rating.
+1. Every one year, repeat steps 2-4 to create a new baseline distribution and mapping between r-scores and sigma-scores.
+   > The lull in international cricket during the IPL every year might be the best time to do this.
+
+We believe that this process can produce significantly better results than what we have demonstrated, and will improve the reliability of the rating system to serve as more than just a casual guide to a player’s form.
+
