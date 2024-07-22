@@ -1052,7 +1052,7 @@ All-rounder ratings from the 1930s are shown in figure 5.1 below.
 
 ### Figure 5.1
 
-<details><summary> About this graph </summary><br>
+<details><summary> About this Figure </summary><br>
 
 This is the same graph that we saw in figure 2.2: It shows the average distribution of batting and bowling distributions during the 1930s, but we have also added all-rounder ratings using the above formula. We also plot the 50th, 75th and 90th percentiles on the all-rounder graph for comparison, just like in figure 2.2.
 * On the horizontal axis (bottom scale), we have made the intervals smaller. They are now each 50 rating points wide, so the intervals are 0-50, 51-100, 101-150, … 951-1000.
@@ -1187,4 +1187,81 @@ This formula is also simple enough. Let’s look at the results of the same comb
 
 This formula produces fair results, and also produces zero values as expected.
 
-Let us now look at how this new formula (GM) compares to the original (classic).
+Let us now look at how the old and new formulae compare. Figure 5.2 below shows combinations for all possible batting and bowling ratings and the resulting all-rounder ratings using both the classic formula and our geometric mean (GM) formula.
+
+### Figure 5.2
+
+<details><summary> About this Figure </summary><br>
+
+This is a heatmap, similar to the ones we saw in figure 4.4, but a much simpler one.
+* On the horizontal axis (bottom scale) are batting ratings from 0 - 1000. There are no intervals or counts, just all possible values for ratings.
+* On the vertical axis (left scale) are bowling ratings from 0 - 1000.
+* The colour of the graph is the resulting all-rounder ratings, with brighter colours showing higher ratings as shown in the Rating Scale on the right.
+* At ratings 100, 200, 300, … , 900 for both batting and bowling we have also shown the actual value of the all-rounder rating.
+* Finally, contour lines in white are drawn along the combinations of batting and bowling ratings that produce all-rounder ratings of 100, 200, 300, … , 900.
+</details>
+
+<details><summary> Show Figure 5.2 </summary><br>
+
+  * <details><summary> All-Rounder Ratings (classic formula) </summary><br>
+      <img src="images/heatmap/allrounder/classic.png" width = 540 height = 540>
+    </details>
+  * <details><summary> All-Rounder Ratings (GM formula) </summary><br>
+      <img src="images/heatmap/allrounder/geometric.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 5.2**: Comparison of all-rounder ratings for all combinations of batting and bowling ratings.
+> Results for both classic and GM formulae are shown.
+
+### Observations
+We see just how unfair the classic formula really is.
+* The entire lower-left quarter of the graph is dark, and so are the upper-left and lower-right corners. Only the upper-right quarter is bright.
+* Only a small triangular section at the top contains all-rounder ratings above 500. 
+* The all-rounder rating is always less than both of the combined ratings. The only exception is when one of the ratings is theoretically 1000, in which case the all-rounder rating would be exactly the other rating.
+* One low rating completely overwhelms the other. If one rating is 100 the all-rounder rating can only be between 0 and 100.
+* More than half the graph area (half of all possible combinations) has a rating below 200. In fact, the median all-rounder rating of all 10,000 possible combinations of batting and bowling ratings is only 186, and 90% of all possible ratings are less than 587.
+
+The geometric-mean formula is much more fair:
+* We see just how much brighter most of the graph is in comparison.
+* The all-rounder rating is always less than or equal to the larger of the combined ratings, and always greater than or equal to the smaller one. In other words, the all-rounder rating is always somewhere between the batting and bowling ratings. In fact, it is always closer to the smaller one like it should be for all-rounders.
+* Equal batting and bowling ratings produce the same all-rounder rating every time. In other words, if a player has batting and bowling ratings of 700 each, he will have the exact same all-rounder rating.
+* One low rating does not overwhelm the other. Even if one rating is only 100, the all-rounder rating can be as high as 316. If one rating is 500, the all-rounder rating can be as high as 707. 
+* The median all-rounder rating of all possible combinations of batting and bowling ratings is 432, and 90% of all possible ratings are less than 766, both very reasonable ratings.
+
+We believe this is a much fairer way of calculating all-rounder ratings, while still simple enough to not be overwhelming.
+
+## Adjusted Distribution
+Let us now look at the distributions for test cricket in the 1930s as in figure 5.1, but also include all-rounders’ ratings with our recommended GM formula. Take a look at figure 5.3 below.
+
+### Figure 5.3
+<details><summary> About this Figure </summary><br>
+This is the same graph as in figure 5.1, but with two all-rounder graphs. The first one uses the classic formula for all-rounder ratings, same as in figure 5.1, and the second one uses the GM formula.
+</details>
+
+<details><summary> Show Figure 5.3 </summary>
+
+  * <details><summary> Test Batsmen: 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_50_decadal_avg_test_batting_1930.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_50_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test All-Rounders (classic): 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_50_decadal_avg_test_allrounder_1930.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test All-Rounders (GM): 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_50_decadal_avg_test_allrounderGEOM_1930.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 5.3**: Distribution of average Test cricket ratings in the 1930s (years 1930 to 1939) for batsmen, bowlers, all-rounders (classic formula) and all-rounders (GM formula).
+
+#### Observations
+We see that our new all-rounder distribution looks very similar to batting and bowling distributions.
+* There is a smaller number of players in the 1-50 bucket, but otherwise we see the same decreasing trend.
+* The highest count in an interval is 18, which is between 15 and 23 (highest counts for batting and bowling intervals respectively).
+* The 50th, 75th and 90th percentiles, while lower than those for batting and bowling, are still spaced out somewhat equally and at high enough ratings.
+* Overall, all-rounder ratings are lower than individual batting and bowling ratings, like they should be, but not so low that 90% players are lumped into ratings below 160 like with the classic formula.
+
+In summary, we believe that our recommended GM formula is much more intuitive than the one being used currently. At the same time, it produces a more fair distribution that resembles those for batting and bowling while still allowing exceptional players to shine with high ratings.
