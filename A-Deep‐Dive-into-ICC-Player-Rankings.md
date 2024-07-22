@@ -185,7 +185,8 @@ How many players have had a 500+ rating throughout history? Take a look at Figur
     </details>
 </details>
 
-> **Figure 1.1**: No. of players with ratings above 0 (blue) and 500 (red). Average no. of players above 500 are shown as solid red bars.
+> **Figure 1.1**: No. of players with ratings above 0 (blue) and 500 (red).
+> Average no. of players above 500 are shown as solid red bars.
 
 #### Observations
 * Not surprisingly, the total number of players caps at 100 for each format and type except for test batsmen before 1950 and test bowlers before 1990. This is because, as mentioned above under Data Limitations, we only have access to the top 100 players in each format and type on any given date.
@@ -250,7 +251,8 @@ These graphs are similar to those in figure 1.1, except for the rating threshold
     </details>
 </details>
 
-> **Figure 1.2**: No. of players with ratings above 750 (blue) and 900 (red). Average no. of players above 750 are shown as solid blue bars.
+> **Figure 1.2**: No. of players with ratings above 750 (blue) and 900 (red).
+> Average no. of players above 750 are shown as solid blue bars.
 
 #### Observations
 * Test cricket
@@ -312,7 +314,8 @@ So what rating threshold actually makes a top 10 player? Or top 5? Or the top pl
     </details>
 </details>
 
-> **Figure 1.3**: Ratings for players with ranks 1 (blue), 5 (pink-red) and 10 (orange-yellow). Average ratings at each rank are shown as solid bars.
+> **Figure 1.3**: Ratings for players with ranks 1 (blue), 5 (pink-red) and 10 (orange-yellow).
+> Average ratings at each rank are shown as solid bars.
 
 #### Observations
 * Here is a summary of the actual rating thresholds above which players have usually qualified as Top 10 and Top 5 for each type and format in recent years (since around 2010) as per the graph.
@@ -373,7 +376,8 @@ Take a look at figure 1.1 again. Only the blue line at the top this time.
     </details>
 </details>
 
-> **Figure 1.1**: No. of players with ratings above 0 (blue) and 500 (red). Average no. of players above 500 are shown as solid red bars.
+> **Figure 1.1**: No. of players with ratings above 0 (blue) and 500 (red).
+> Average no. of players above 500 are shown as solid red bars.
 
 #### Observations
 No time period fits all our criteria for both ODI and T20I formats. There are always 100 or more players in these formats except during short periods at the very beginning of each format, which are all much shorter than a decade. We therefore cannot use ODI and T20I ratings for analysing the full distribution of ratings.
@@ -544,7 +548,8 @@ This is a new kind of histogram.
     </details>
 </details>
 
-> **Figure 2.4**: Distribution of average yearly ratings at 50th, 75th and 90th percentiles for Test Bowlers. Overall average rating and one standard deviation interval are also shown.
+> **Figure 2.4**: Distribution of average yearly ratings at 50th, 75th and 90th percentiles for Test Bowlers.
+> Overall average rating and one standard deviation interval are also shown.
 
 #### Observations
 * In 20 out of 40 years (half of all years), the median rating (p50) falls in the interval 200-250. The top end of the confidence interval (229 + 37) is also at about ~265. We therefore have an indication that a test bowler with a 250+ rating in the years 1952-1992 was likely in the top 50% of bowlers.
@@ -592,7 +597,8 @@ This is an interval graph, sometimes also called a boxplot.
     </details>
 </details>
 
-> **Figure 2.5**: Average yearly no. of players above rating thresholds for Test Bowlers between 1952 and 1992. The following statistics on yearly averages are shown: Average of averages (blue cross), 50% and 80% middle intervals of sorted averages (green and grey bars respectively) and full range of averages (black lines with red dots).
+> **Figure 2.5**: Average yearly no. of players above rating thresholds for Test Bowlers between 1952 and 1992.
+> The following statistics on yearly averages are shown: Average of averages (blue cross), 50% and 80% middle intervals of sorted averages (green and grey bars respectively) and full range of averages (black lines with red dots).
 
 #### Observations
 There is a lot of information on this graph. For example, at Rating threshold 100 we can see the following:
@@ -669,7 +675,8 @@ This is the same histogram that we saw in figures 2.2 and 2.3, with the followin
     </details>
 </details>
 
-> **Figure 3.1**:
+> **Figure 3.1**: Animated distribution of yearly average rating distributions for batting and bowling in each format during specified time periods.
+> Only players with ratings above 500 are included.
 
 #### Observations
 * The distribution of ratings is wildly inconsistent across years, for both batting and bowling and across all three formats.
@@ -698,9 +705,30 @@ This is the same interval graph as figure 2.5 above, with the following differen
 </details>
 
 <details><summary> Show Figure 3.2 </summary><br>
+
+  * <details><summary> Test Batsmen: 1952-2023 </summary><br>
+      <img src="images/interval/avgratings/500_1000_20_yearly_avg_test_batting_1952_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowling: 1952-2023 </summary><br>
+      <img src="images/interval/avgratings/500_1000_20_yearly_avg_test_bowling_1952_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Batsmen: 1983-2023 </summary><br>
+      <img src="images/interval/avgratings/500_1000_20_yearly_avg_odi_batting_1983_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Bowling: 1983-2023 </summary><br>
+      <img src="images/interval/avgratings/500_1000_20_yearly_avg_odi_bowling_1983_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Batsmen: 2011-2024 </summary><br>
+      <img src="images/interval/avgratings/500_1000_20_yearly_avg_t20_batting_2011_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Bowling: 2011-2024 </summary><br>
+      <img src="images/interval/avgratings/500_1000_20_yearly_avg_t20_bowling_2011_2024.png" width = 540 height = 540>
+    </details>
 </details>
 
-> **Figure 3.2**:
+> **Figure 3.2**: Interval graph of yearly average ratings for batting and bowling in each format during specified time periods.
+> The following statistics on yearly averages are shown: Average of averages (blue cross), 50% and 80% middle intervals of sorted averages (green and grey bars respectively) and full range of averages (black lines with red dots).
+> Only players with ratings above 500 are included.
 
 #### Observations
 * Test Cricket
