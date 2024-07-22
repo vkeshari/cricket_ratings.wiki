@@ -819,7 +819,7 @@ This is a line chart that shows day-by-day ratings over time, similar to the fig
 
 > **Figure 4.1**: Ratings of selected player(s) during the first 3 years of their careers compared to ratings of top player(s) at the time.
 
-### Observations
+#### Observations
 Don Bradman’s rating only went up 150 points from 600 to 750 in spite of scoring two double hundreds and a triple hundred during Australia’s tour of England in the summer of 1930. His rating was lower than the established English batsman Herbert Sutcliffe at the time, who maintained an 800+ rating during the same series in spite of not matching Bradman’s performance.
 
 We also identify the following patterns about early career ratings:
@@ -867,7 +867,7 @@ This graph shows player ratings over time similar to figure 4.1, but players are
 
 > **Figure 4.2**: Ratings of selected player(s) during periods of inactivity with optional comparisons to ratings of some other players at the time.
 
-### Observations
+#### Observations
 As expected, players’ ratings decrease after each game that they missed for their national team. We see the following patterns:
 * For Warner and Smith, we have plotted the drop in ratings for each player after every missed game. Starting Apr 01 2018, we notice that the ratings do not drop by the same amounts after each game for either player. Smith’s ratings drop by 9 for most games but also by 8 and 10 once each. Warner’s ratings drop by 8 for most games but also by 7 and 9 once each.
   * Smith’s rating drops may be larger because his rating is higher, i.e., it is possible that both players are losing the same percentage of their ratings after each match. This percentage seems to be 1% per match, but we can’t say this conclusively right now.
@@ -881,3 +881,158 @@ As expected, players’ ratings decrease after each game that they missed for th
     > Once again, the drop is exactly 1% per match: $406*(0.99^9)=371$.
 
 In summary, players lose rating points in a format only when they miss a game for their national team in that format. They lose ratings not just due to injury or getting dropped, but also when they are rested. We have some evidence that players’ ratings drop by 1% per missed match in some situations and by 0.5% in others.
+
+## An Imbalance
+Let us now see how single-day changes in ratings are distributed. Take a look at figure 4.3.
+
+### Figure 4.3
+
+<details><summary> About this Figure </summary><br>
+
+This is a histogram, similar to the ones we saw in sections 2 and 3.
+* On the horizontal axis (bottom scale) is the single-day change in ratings for a player: gains are positive and drops are negative. The scale starts at -100 and goes up to 100, with intervals of size 5 each. So, the intervals are -2 to 2 in the middle, then -3 to -7 and 3 to 7 on either side, then -8 to -12 and 8 to 12 and so on.
+* On the vertical axis (left scale) is the total number of changes for all players across every date in history that we see in each interval. Only changes where the rating was at least 500 on the previous day are included to keep the data consistent between years and formats.
+* Note that days where ratings do not change (zero gain or drop) are not included here.
+* 100+ single-day gains and drops are not shown on the graph but their total counts are mentioned in the upper right corner, along with those for 50+ single-day gains and drops for comparison.
+</details>
+
+<details><summary> Show Figure 4.3 </summary><br>
+
+  * <details><summary> Test Batsmen </summary><br>
+      <img src="images/bar/singledaychange/test_batting_1901_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers </summary><br>
+      <img src="images/bar/singledaychange/test_bowling_1901_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Batsmen </summary><br>
+      <img src="images/bar/singledaychange/odi_batting_1975_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Bowlers </summary><br>
+      <img src="images/bar/singledaychange/odi_bowling_1975_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Batsmen </summary><br>
+      <img src="images/bar/singledaychange/t20_batting_2007_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Bowlers </summary><br>
+      <img src="images/bar/singledaychange/t20_bowling_2007_2024.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 4.3**: Distribution of single-day changes in Ratings by format.
+
+#### Observations
+* Drops are much more common than gains. This is likely because a lot more rating points are lost due to missed matches as we saw above, compared to gains which only occur after matches played and only if the player’s performance was good enough to result in a gain.
+* We see that very few single-day drops are 50+, and almost none are 100+ across formats. On the other hand, quite a few gains are 50+, and a small number are 100+ gains across formats as well.
+* We believe that the large gains might be due to players gaining a lot of rating points after each game early in their career like we saw in figure 4.1. However, a closer inspection of individual games shows that this isn’t always the case.
+* Test cricket, in particular, seems to have a much wider range of gains and drops compared to limited-over formats.
+* The interval(s) with the most changes are -3 to -7 for Tests and ODIs and -3 to -12 for T20Is. We believe this might be due to the 0.5% and 1% respective drops per match we noticed above in figure 4.2.
+
+In summary, there are a lot more drops in ratings than there are gains, likely due to many players losing rating points while out-of-form, injured or rested. Single-day gains tend to be higher than single-day drops in general.
+
+## Percentage Imbalance
+Let us now look at single-day rating changes again, but this time as a percentage gain or drop vs the rating on the previous day. Take a look at figure 4.4.
+
+### Figure 4.4
+
+<details><summary> About this Figure </summary><br>
+
+This is a similar histogram as above, with the following changes:
+* The horizontal axis (bottom scale) now shows intervals of single-day percent changes in rating instead of absolute changes.
+* The intervals are now much smaller, only 0.2% wide each. The middle interval is -0.1% to 0.1%, the adjacent intervals are -0.3% to -0.1% and 0.1% to 0.3% and so on.
+* This time, up to 10% single-day gains and drops  are shown on the graph. Total counts of 10%+ gains and drops are mentioned in the upper right corner, along with those for 5%+ single-day gains and drops for comparison.
+</details>
+
+<details><summary> Show Figure 4.4 </summary><br>
+
+  * <details><summary> Test Batsmen </summary><br>
+      <img src="images/bar/singledaychange/PCT_test_batting_1901_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers </summary><br>
+      <img src="images/bar/singledaychange/PCT_test_bowling_1901_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Batsmen </summary><br>
+      <img src="images/bar/singledaychange/PCT_odi_batting_1975_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Bowlers </summary><br>
+      <img src="images/bar/singledaychange/PCT_odi_bowling_1975_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Batsmen </summary><br>
+      <img src="images/bar/singledaychange/PCT_t20_batting_2007_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Bowlers </summary><br>
+      <img src="images/bar/singledaychange/PCT_t20_bowling_2007_2024.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 4.4**: Distribution of single-day percent changes in Ratings by format.
+
+#### Observations
+* It is now abundantly clear that drops in ratings for inactive players are 0.5% or 1% per match, as shown by the massive peaks in those intervals.
+  * In Test cricket, 1% of rating points are lost per missed match.
+  * For ODI bowlers, 0.5% of rating points are lost per missed match but there is some indication of 1% rating points being lost in some cases.
+  * For ODI batsmen, the rating points lost can be 0.5% or 1%. There are a large number of changes with 1.5% drops as well.
+  * In T20Is, 1% or 2% of rating points are lost per missed match, with 2% more common.
+* Even with these percentage drops ignored on the graphs, we see that drops in general are smaller than gains across formats. It is not uncommon for players’ ratings to jump 5% or more in a single day, but drops larger than 5% are relatively rare.
+  > A reminder that only days with ratings changes when the previous rating was 500+ are included here, so very early days of players’ careers are excluded here.
+
+In summary, we have clear evidence that rating drops due to missing games are 0.5%, 1.0% or 2.0%, with no clear indication of why there are different values for drops between and even within formats. We’re more certain now that gains in general are larger than drops, even when the intervals for drops due to missed matches are ignored.
+
+## Turn on the Heat
+To fully unravel the mystery of rating point gains and drops, we will now plot the same distribution, but with changes grouped by year in a heatmap. Take a look at figure 4.5 below.
+
+### Figure 4.5
+
+<details><summary> About this Figure </summary><br>
+
+This is a heatmap. It shows the same data as figure 4.4, but split into years.
+* The horizontal axis (bottom scale) shows years.
+* The vertical axis (left scale) now shows the same intervals for percentage gains and drops that we saw on the horizontal axis (bottom scale) in figure 4.4. Bigger daily percentage gains are higher up on the scale and bigger daily percentage drops are lower down, with zero in the middle.
+* The colour of the box for each interval in each year now represents the counts in each interval from figure 4.4. So, a darker colour means that less change percentages were in that interval in that year, while a lighter colour means that more change percentages were in that interval in that year.
+* The colours are shown on a logarithmic scale to help better identify variations at low interval counts.
+</details>
+
+<details><summary> Show Figure 4.5 </summary><br>
+
+  * <details><summary> Test Batsmen </summary><br>
+      <img src="images/heatmap/singleday/PCT_LOG_test_batting_1901_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary> Test Bowlers </summary><br>
+      <img src="images/heatmap/singleday/PCT_LOG_test_bowling_1901_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary> ODI Batsmen </summary><br>
+      <img src="images/heatmap/singleday/PCT_LOG_odi_batting_1975_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Bowlers </summary><br>
+      <img src="images/heatmap/singleday/PCT_LOG_odi_bowling_1975_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Batsmen </summary><br>
+      <img src="images/heatmap/singleday/PCT_LOG_t20_batting_2007_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Bowlers </summary><br>
+      <img src="images/heatmap/singleday/PCT_LOG_t20_bowling_2007_2024.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 4.5**: Heatmap of single-day percent changes in Ratings per year by format.
+> Percent changes in Ratings are visualised as colours on a log scale, as shown in the colour bar on the right.
+
+#### Observations
+We now see why we were seeing different values of percentage drops. The bright lines in figure 4.3 just below zero show these drops. It is clear that the ICC has changed the percentage drop value due to missed matches during 2021-22 for limited-overs formats.
+* For Test cricket, we see that the percentage drop has always been 1%.
+* For ODIs, the percentage drop used to be 0.5% until 2021. It was changed to 1% starting in 2022. This is why we saw two different peaks for ODI batsmen and bowlers in figure 4.3.
+* Similarly for T20Is, the percentage drop used to be 2% until 2021. It was changed to 1% starting in 2022.
+
+We now get a clearer picture of the difference between single-day percentage gains and drops.
+* We see once again that gains are larger than drops.
+* In Test cricket, single-day percentage gains and drops in ratings are both well spread out over the -6% to +10% range. We do not see any bright spots except the expected one at 1%.
+* In limited overs cricket, both gains and drops are more concentrated at lower percentages compared to Test cricket.
+  * In ODIs, most gains are below +5%, and most drops are above -3%. The drops in particular are even more densely packed for ODI batsmen, where we see few below -2% and hardly any below -2.5%.
+    > This is likely why we saw so many changes at -1.5% for ODI batsmen in figure 4.3.
+  * In T20Is, we see a range similar to that for ODI bowlers.
+
+In summary, we have seen that the percentage rating drop for missed matches was changed in 2022. It increased from 0.5% to 1% for ODIs and decreased from 2% to 1% for T20Is. These changes have not been retroactively applied to past ratings.
+
+We also see that limited-overs gains and drops are highly concentrated at lower percentages, with ODI batsmen seeing particularly small single-day drops as a percentage of rating. We believe this discrepancy leads to inflated ratings for players with longer tenures.
+> A moving average should react in the same way to good and bad performances, even when recent performances are weighed highly.
+
+With that extensive look at single-day changes wrapped up, let us now move on to all-rounders (who we have conveniently ignored so far).
