@@ -1036,3 +1036,150 @@ We also see that limited-overs gains and drops are highly concentrated at lower 
 > A moving average should react in the same way to good and bad performances, even when recent performances are weighed highly.
 
 With that extensive look at single-day changes wrapped up, let us now move on to all-rounders (who we have conveniently ignored so far).
+
+# Chapter 5: Problems All-Round
+The ICC provides a simple formula for calculating the all-rounder rating for any player:
+
+$$AllrounderRating = \frac{BattingRating*BowlingRating}{1000}$$
+
+> [!NOTE]
+> Unlike batting and bowling ratings, all-rounder ratings from past years have not been made publicly available, so we will need to build them ourselves. Unfortunately, this means that our all-rounder ratings list can only be guaranteed to be complete if we have a full list of all international players for both batting and bowling ratings on the same dates. Test cricket in the 1930s is the only decade that fits this criteria.
+
+Let us now look at what all-rounders’ ratings look like.
+
+## The Allrounder Problem
+All-rounder ratings from the 1930s are shown in figure 5.1 below.
+
+### Figure 5.1
+
+<details><summary> About this graph </summary><br>
+
+This is the same graph that we saw in figure 2.2: It shows the average distribution of batting and bowling distributions during the 1930s, but we have also added all-rounder ratings using the above formula. We also plot the 50th, 75th and 90th percentiles on the all-rounder graph for comparison, just like in figure 2.2.
+* On the horizontal axis (bottom scale), we have made the intervals smaller. They are now each 50 rating points wide, so the intervals are 0-50, 51-100, 101-150, … 951-1000.
+* The vertical axis (left scale) is much larger for all-rounders because of just how many players have ratings in the 0-100 range.
+</details>
+
+<details><summary> Show Figure 5.1 </summary><br>
+
+  * <details><summary> Test Batsmen: 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_50_decadal_avg_test_batting_1930.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_50_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test All-Rounders: 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_50_decadal_avg_test_allrounder_1930.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 5.1**: Distribution of average Test cricket ratings in the 1930s (years 1930 to 1939) for batsmen, bowlers and all-rounders.
+
+#### Observations
+The rating distribution for all-rounders looks nothing like that for batsmen and bowlers. We had earlier identified some common trends for batsmen and bowlers (e.g. the percentiles appear at similar locations and the distribution follows a similar decreasing trend). None of those trends apply to all-rounders.
+
+We see that all-rounders have very low ratings in general. For example, 82% of all-rounders have a rating below 100.
+* It may seem fair at first because very few players are good all-rounders. However, we see that only 27% batsmen and only 31% bowlers have ratings below 100. Even if we assume that all the worst batsmen and all the worst bowlers have no overlap, that’s still only 58% of total players.
+* 35% batsmen and 43% bowlers each have a rating below 150, or overall 78% assuming no overlap, which is still less than the number of all-rounders below rating 100.
+* The percentiles also lie at very low ratings.
+* The median rating (p50) is only 20.
+  > How can half of all players have an all-rounder rating below 20? The median rating for batsmen and bowlers are 210 and 190 respectively, and this is not even close.
+* 75% of all players have an all-rounder rating below 70, vs 370 each for batsmen and bowlers
+* 90% of all players have an all-rounder rating below 160, vs 590 and 550 for batsmen and bowlers respectively.
+
+> In case you are wondering, yes we have removed zero ratings from these graphs. 50% of all-rounder ratings really do lie between 1 and 20.
+
+In summary, we find that all-rounder ratings are extremely low compared to batsmen and bowlers. Half of all players have all-rounder ratings below 20. This makes the 0-1000 scale useless for rating all-rounders.
+
+## A Strange Formula
+So why are all-rounder ratings so low? The answer lies in the formula used.
+
+Take the following example: A player has a batting rating of 500 and bowling rating of 500. What do you think the all-rounder rating is? Table 5.1 below shows some combinations of batting and bowling ratings and the resulting all-rounder rating.
+
+### Table 5.1
+
+<details><summary> Show Table 5.1 </summary><br>
+
+| Batting Rating | Bowling Rating | All-Rounder Rating |
+| ---: | ---: | ---: |
+| 100 | 100 | 10 |
+| 200 | 200 | 40 |
+| 500 | 500 | 250 |
+| 900 | 100 | 90 |
+| 300 | 700 | 210 |
+| 900 | 500 | 450 |
+| 750 | 750 | 563 |
+| 1000 | 500 | 500 |
+| Any Rating | 0 | 0 |
+</details>
+
+> **Table 5.1**: All-rounder ratings for selected combinations of batting and bowling ratings.
+
+> [!NOTE]
+> Batting and bowling ratings in the above table are interchangeable, e.g., the result for $900*100$ is the same as that for $100*900$.
+
+We now see the problem with this formula.
+* Ratings of 200 each for batting and bowling (median values) only results in an all-rounder rating of 40.
+* Ratings of 500 each result in an all-rounder rating of only 250.
+  > Does this look like a “good, solid” all-rounder rating out of 1000?
+* Ratings of 900 and 500 result in an all-rounder rating of only 450.
+  > Imagine being one of the best batsmen in the World and a “good, solid” bowler as well. Is it fair for this player to have an all-rounder rating of only 450?
+* Same batsman but he does not bowl. 900 and 0. All-rounder rating of zero?
+  > That’s fair, actually, since he isn’t an all-rounder if he doesn’t bowl.
+
+All of these are non-intuitive results, and are likely to be more confusing than helpful.
+
+Clearly, this formula can use some change. Let’s see if we can do better.
+
+## A Better Formula
+Let’s take the simplest approach first and define the all-rounder rating as the average of batting and bowling ratings. So, our formula is:
+
+$$AllrounderRating = \frac{BattingRating+BowlingRating}{2}$$
+
+Here is table 5.2 with a few all-rounder ratings according to the original and new formulae:
+
+### Table 5.2
+
+<details><summary> Show Table 5.2 </summary><br>
+
+| Batting Rating | Bowling Rating | All-Rounder Rating <br> (classic) | All-Rounder Rating <br> (average) |
+| ---: | ---: | ---: | ---: |
+| 500 | 500 | 250 | **500** |
+| 300 | 300 | 90 | **300** |
+| 300 | 700 | 210 | **500** |
+| 900 | 500 | 450 | **700** |
+| 450 | 450 | 202 | **450** |
+| 900 | 0 | 0 | **450** |
+</details>
+
+> **Table 5.2**: All-rounder ratings for selected combinations of batting and bowling ratings, using both classic and average formulae.
+
+The formula looks simple enough, and produces fair results. However, notice the last row where we combine ratings of 900 and 0.
+> It does not make sense to give a player who does not bowl the same all-rounder rating as a decent all-rounder with ratings of 450 each. This is why it is necessary to multiply the two ratings together, so that one zero value would always result in a zero result.
+
+Here’s a second attempt at a new formula:
+
+$$AllrounderRating = \sqrt{BattingRating*BowlingRating}$$
+
+Here, we take the product of the two ratings as in the original formula, but instead of dividing the result by 1000, we take the square root of the result.
+> This is known as the Geometric Mean of two numbers, and is a widely used and commonly known statistic.
+
+This formula is also simple enough. Let’s look at the results of the same combinations as above along with the others in table 5.3 below.
+
+### Table 5.3
+
+<details><summary> Show Table 5.2 </summary><br>
+
+
+| Batting Rating | Bowling Rating | All-Rounder Rating <br> (classic) | All-Rounder Rating <br> (average) | All-Rounder Rating <br> (GM) |
+| ---: | ---: | ---: | ---: | ---: |
+| 500 | 500 | 250 | 500 | **500** |
+| 300 | 300 | 90 | 300 | **300** |
+| 300 | 700 | 210 | 500 | **458** |
+| 900 | 500 | 450 | 700 | **671** |
+| 450 | 450 | 202 | 450 | **450** |
+| 900 | 0 | 0 | 450 | **0** |
+</details>
+
+This formula produces fair results, and also produces zero values as expected.
+
+Let us now look at how this new formula (GM) compares to the original (classic).
