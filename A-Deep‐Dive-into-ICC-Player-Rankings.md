@@ -1531,9 +1531,9 @@ We note the following in the third graph (zoomed into 500-1000 on the second gra
 In summary, we see that the rescaled distribution gives us a deterministic interpretation of players’ ratings, while allowing exceptional players to stand out.
 
 In addition, since each years’ rating distribution is being individually rescaled, it transforms the rating scale from an absolute one to a relative one on a yearly basis. This solves three issues we saw in earlier sections:
-1. Players across generations are now rated in comparison to their contemporaries at all times. Even if the nature of the game changes over time, a rating of 500 will always put players in the top 50% and 800 will always put players in the top 10%, and similarly other ratings.
-1. If there is a sudden change in the rating algorithm, like we are pretty sure there was for ODI bowlers in 2008-09, ratings are still rescaled to the full 0-1000 range and follow a normal distribution. This allows us to compare an ODI bowler from 1998 to one from 2018, something we cannot do now.
-1. Since ratings for batsmen, bowlers and all-rounders in all three formats now have the same distribution, players can be cross-compared in an objective way. It also now helps us identify, for example, a player-of-the-year and the best players of all time across formats.
+* Players across generations are now rated in comparison to their contemporaries at all times. Even if the nature of the game changes over time, a rating of 500 will always put players in the top 50% and 800 will always put players in the top 10%, and similarly other ratings.
+* If there is a sudden change in the rating algorithm, like we are pretty sure there was for ODI bowlers in 2008-09, ratings are still rescaled to the full 0-1000 range and follow a normal distribution. This allows us to compare an ODI bowler from 1998 to one from 2018, something we cannot do now.
+* Since ratings for batsmen, bowlers and all-rounders in all three formats now have the same distribution, players can be cross-compared in an objective way. It also now helps us identify, for example, a player-of-the-year and the best players of all time across formats.
 
 ## The New Normal?
 In chapter 1, we investigated the ICC’s claims about the meanings of ratings of 500, 750 and 900. We found all of them to be inconsistent and mostly incorrect.
@@ -1559,3 +1559,91 @@ In fact, here is a list of steps we believe the ICC should consider taking to le
 
 We believe that this process can produce significantly better results than what we have demonstrated, and will improve the reliability of the rating system to serve as more than just a casual guide to a player’s form.
 
+# Chapter 7: Summary and Recommendations
+
+## Summary
+* In Chapter 1, we showed that the number of players above certain rating thresholds can vary widely across formats and time, and that it is incorrect to make interpretations about a player’s standing based on their rating.
+* In Chapter 2, we showed that the ratings follow a generally decreasing trend, with about 50% of all players below a rating of 250. We also identified sudden changes to ODI bowlers’ ratings in 2008-09.
+* In Chapter 3, we showed that there are large inconsistencies in rating distributions for batsmen and bowlers at the top end of the rating scale, and that these inconsistencies exist in all three formats.
+* In Chapter 4, we showed that single-day gains in ratings are generally larger than drops. We also showed that players lose rating points for all missed matches, even when they are rested. We then found out how the percentage of rating points lost per missed match is different by format, and how it has changed over the years. 
+* In Chapter 5, we identified shortcomings in the way all-rounders’ ratings are calculated, and proposed a new formula that addresses all of these shortcomings while maintaining the key properties of the original.
+* In Chapter 6, we showed how rescaling the ratings into a normal distribution can solve almost all problems we have identified in earlier chapters, and also listed the exact process the ICC can follow to significantly improve the reliability and longevity of player ratings.
+
+Based on these findings, we are making the following recommendations to the ICC.
+
+## Recommendations to the ICC
+These recommendations are based on our findings in this report. They are listed in decreasing order of importance in our opinion.
+
+### Stop penalising players for missed matches
+This is our single biggest concern with the ratings system as it exists today.
+
+It isn’t the 1990s anymore. Today, players don’t just miss matches because they are out-of-form and dropped from the team, but also because their workload and availability is actively managed by their boards. Consider the following examples from 2024:
+* In July 2024, India sent its international team for a T20I series in Zimbabwe. India never intended to send the best players from their 2024 T20 World Cup winning squad on that tour, but all those players lost rating points for missing games in the Zimbabwe series nonetheless.
+* Many players, especially from associate nations, often prioritise participation in overseas leagues ahead of national duties. Dutch cricketers Colin Ackermannand Roelof van der Merwe both chose to play the T20 Blast league in England instead of the 2024 T20 World Cup, and lost points for missing games for the Netherlands.
+* Jasprit Bumrah, inarguably the best bowler in the World today, is rested regularly to prevent injury. Even as the Player of the Series in the T20 World Cup 2024, Bumrah finished the tournament at a Rating of only 640 and at Rank 12 among T20I bowlers.
+
+We believe that the practice of penalising players 0.5 - 2% of rating points for missing a game is outdated, and it needs to go away. We suggest the following alternative:
+* Stop deducting rating points for missed games completely. Let players maintain their rating from their last appearance.
+* If a player hasn’t played at least 50% of their team’s games in a moving window of the past one year (or the last 20-30 games played by the team), simply remove them from the rankings list.
+* Continue updating their ratings like usual for their future innings but without including them on the rankings list.
+* If and when the player meets the criteria of 50% of their team’s games again, start including them in the rankings list again.
+* Maintain a separate “Inactive players” list where ratings for these players can be viewed. If a player hasn’t played any games in the last 1-2 years, completely remove them from all ratings lists.
+
+We believe that this method solves the problems created due to the challenges of the modern game, while also allowing the removal of players from the list that have been dropped from the team or have retired without announcement.
+
+### Limited-overs bowling ratings need a revision
+We have noticed several times during our investigation that ratings for bowlers in limited-over formats is much lower than those for batsmen and Test bowlers. ODI bowlers had a sudden drop in ratings in the year 2008. T20I bowlers have always had lower ratings than batsmen.
+* The top-ranked ODI bowler has had an average rating of only 725 ~ 750 since 2010, while the top ODI batsman has had an average rating of 860 ~ 880 during the same period.
+* The top-ranked T20I bowler has had an average rating of 750 ~ 790 since 2010, while the top T20I batsman has had an average rating of 860 ~ 880 during the same period.
+
+These are 100+ rating point differences between batsmen and bowlers. Meanwhile, both Test batsmen and bowlers have had an average top rating of ~900 during this period.
+
+We believe that the ICC needs to make changes to the algorithm used for scoring limited-overs bowlers’ performances, to bring their ratings at par with batsmen.
+
+### Apply changes retroactively
+During our investigation we found the following changes in the ratings algorithm:
+* In 2021-22 the ICC changed the percentage of rating points lost per missed game from 0.5% for ODIs and 2% for T20Is to 1% for each, bringing them at par with Test cricket.
+* In 2008, there was a sudden drop in ODI bowlers’ ratings, likely due to a change in algorithm for scoring ODI bowlers’ performances.
+* We have also spotted some more gradual but substantial changes in the top Test batsmen’s ratings between 1994-2008, and in ODI batsmen’s ratings during 2002-2010 that might have been due to a change in the algorithm.
+
+When changes are made to the algorithm, it makes all past ratings incomparable to current ratings. For example, it makes no sense to us that Joel Garner, the top ODI bowler of all time (according to ratings), had a best-ever rating of 940 when today’s top ODI bowlers barely touch the 750+ mark.
+
+We believe that if and when changes are made to the ratings algorithm, those changes should be applied retroactively to past ratings. We understand that the nature of the game changes over time. ODI bowlers in 1984, for example, weren’t as concerned about their economy rates as bowlers in 2024 are. However, having two separate rating algorithms for different time periods makes it pointless to know about or interpret historical ratings, especially given that the ICC publishes an official list of All-time best ratings for each format.
+
+### Balance single-day rating gains and drops
+We noticed in Chapter 4 that single-day rating gains are, in general, larger than single-day rating drops. This is true even after we remove the 0.5%, 1% and 2% drops due to missed matches, and filter out changes where the previous-day rating was below 500. The drops are particularly small for ODI batsmen, where few single-day drops were below 2%. Moving averages should not work this way, so we are curious about why this happens.
+
+We believe that the rating gain from a “good” performance should balance the rating drop from a “bad” performance. Otherwise, a player who only performs “okay” on average will keep gaining rating points merely due to tenure. Perhaps we are wrong and the hidden rating algorithm really balances things out, or perhaps this is what makes the moving average “sophisticated”, but we don’t have any visibility into the algorithm to figure that out ourselves. It would be great if the ICC could give us an assurance backed by data that the ratings aren’t favouring tenured players unfairly.
+
+### Update the formula for all-rounder ratings
+The current formula for all-rounder ratings assigns very low ratings to all-rounders that do not match batting or bowling ratings. While the best batsmen and bowlers are rated around 700 ~ 900, the best all-rounders are only rated 300 ~ 400 on the same scale. These low ratings on a scale of 0-1000 are not at all intuitive and they do not highlight outstanding players like they should.
+
+In Chapter 5 we have shown that using a geometric mean (GM) of batting and bowling ratings can produce much more intuitive ratings for all-rounders, while still maintaining the key properties of the original formula.
+
+We understand that the current formula is simple enough to be calculated on a piece of paper, but if the rating algorithms for batting and bowling are so complex that players have to check your website for their ratings anyway, having a very simple formula for combining batting and bowling ratings serves little purpose.
+
+We strongly recommend that the ICC adopts the GM formula that we have proposed to bring all-rounders’ ratings at-par with those for batsmen and bowlers.
+
+### Rescale the ratings to a normal distribution
+We mention this last because it would require the most amount of effort.
+
+The current ratings do not seem to follow any predictable distribution and, as we have shown in our report, are inconsistent between batting and bowling, across formats and time. For example, a rating of 800 could indicate a top-5 ranked ODI batsman, a legendary once-in-a-decade ODI bowler (since 2008), or a mythical ODI all-rounder that cannot really exist.. And these interpretations would be different if we were looking at the same ratings during the 1990s.
+
+In Chapter 6 we have shown that rescaling the ratings into a more-or-less normal distribution using an off-the-shelf algorithm (YJ transform) can change the ratings from an absolute to a relative scale. We have also shown how this rescaled rating distribution can create significantly consistent results across formats and time, while also allowing ratings to be interpreted as the top or bottom X% of players reliably. We have even provided details of how the ICC can go about making these changes to the rating scale using the granular inning-by-inning rating data they have.
+
+We believe that making this change will improve the reliability and longevity of the rating system and the ICC should strongly consider moving in this direction in the future.
+
+### A final request
+During our investigation, we frequently found ourselves constrained by the lack of visibility outside of the top-100 players on each date, as well as by a lack of granular data on inning-by-inning rating assigned to players. To add to that, the rating algorithm itself is completely opaque to us. This limited our ability to produce the kind of in-depth and detailed report on the full distribution of ratings across all years that we initially intended to.
+
+We understand that some of the changes that we have recommended are easy to implement while others are not, and may require a lot of investigation and experimentation on the ICC’s part. There may also be time, staffing and funding constraints that can make it difficult to initiate these changes.
+
+We humbly request the ICC to make more ratings data publicly available for download or via an API, so that data journalists can do more detailed investigative work on ratings and make even better data-driven suggestions on improving them. We believe that this will lead to a more fair and trustworthy ratings system for players in the long term.
+
+# Thank You for Reading
+With that, we wrap up our report on ICC’s player rankings. We have learned a lot about the rating system and identified several shortcomings with the current algorithm. We have also suggested several improvements to the ICC to make the player ratings more reliable.
+
+All the code used to gather, analyse and visualise data can be found right here on GitHub.
+If you have questions, you can contact us at `__________________`.
+
+We hope that all our hard work will spark a constructive dialogue about the current state of the ratings system and result in long-term improvements to the ratings algorithm and to public data visibility.
