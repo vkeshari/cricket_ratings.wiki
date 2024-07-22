@@ -694,7 +694,7 @@ Figure 4.2 shows ratings for the following players at the specified time interva
   | :--- | ---: | :--- | :--- |
   | Test Batting | Mar 2018 - Mar 2019 | Steven Smith (AUS) <br> David Warner (AUS) | Both players were suspended |
   | ODI Batting | Jan 2005 - Jan 2008 | Sachin Tendulkar (IND) <br> Rahul Dravid (IND) <br> Sourav Ganguly (IND) | Ganguly was dropped between Mar 2005 - Jan 2007 |
-  | T20I Batting Jul 2021 - Jul 2024 | Virat Kohli (IND) <br> Rohit Sharma (IND) <br> Rishabh Pant (IND) | Kohli and Sharma frequently rested, Pant injured during Jan 2023 - Jun 2024 |
+  | T20I Batting | Jul 2021 - Jul 2024 | Virat Kohli (IND) <br> Rohit Sharma (IND) <br> Rishabh Pant (IND) | Kohli and Sharma frequently rested, Pant injured during Jan 2023 - Jun 2024 |
 </details>
 
 <details><summary> About this Figure </summary><br>
@@ -720,11 +720,11 @@ This graph shows player ratings over time similar to figure 4.1, but players are
 ### Observations
 As expected, players’ ratings decrease after each game that they missed for their national team. We see the following patterns:
 * For Warner and Smith, we have plotted the drop in ratings for each player after every missed game. Starting Apr 01 2018, we notice that the ratings do not drop by the same amounts after each game for either player. Smith’s ratings drop by 9 for most games but also by 8 and 10 once each. Warner’s ratings drop by 8 for most games but also by 7 and 9 once each.
-  > The +/- 1 range of values for each player may be because the ratings are getting rounded to the nearest integer after each match.
   * Smith’s rating drops may be larger because his rating is higher, i.e., it is possible that both players are losing the same percentage of their ratings after each match. This percentage seems to be 1% per match, but we can’t say this conclusively right now.
+  > The +/- 1 range of values for each player are likely because the ratings are getting rounded to the nearest integer after each match.
 * The graph with Tendulkar, Dravid and Ganguly shows how a player loses rating points over longer periods, and only when their team plays a match (Ganguly loses rating points only when Tendulkar and Dravid’s rating also change).
   * Ganguly’s rating went from 576 in Oct 2005 to 469 in Dec 2026, dropping by 2-3 after every missed game. During this time, India played 41 matches.
-  > Starting at 576, if we decrement 0.5% of the rating at the time of each match for 41 matches, we get exactly 469: $576*(0.995^41)=469$. This might just be a coincidence, or not.
+  > Starting at 576, if we decrement 0.5% of the rating at the time of each match for 41 matches, we get exactly 469: $576*(0.995^{41})=469$. This might just be a coincidence, or not.
 * The graph with Kohli, Sharma and Pant shows Pant losing rating points during injury, but also Kohli and Sharma losing rating points during their long rest periods between the 2022 and 2024 World Cups.
   * We note that Kohli and Sharma lose rating points not because they were injured or out of form, but merely because they were rested.
   * Rishabh Pant’s rating dropped from 406 in Dec 2022 to 371 in Aug 2023, by 3-4 in each game, after which he dropped below Rank 100. India played 9 matches during this period.
