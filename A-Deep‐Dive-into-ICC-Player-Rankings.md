@@ -1438,6 +1438,7 @@ Take a look at figure 6.3 below.
 ### Figure 6.3
 
 <details><summary> About this Figure </summary><br>
+
 * This graph is similar to figure 2.4, except that we include two versions of the graph.
 The first graph shows the distribution of percentiles on the original yearly average rating distributions, while the second shows it on the their rescaled normal versions.
   * The intervals for these graphs are 50 wide each, similar to previous graphs.
@@ -1465,16 +1466,16 @@ We note that the percentiles have significantly tighter intervals on the rescale
 
 Looking at the third graph, we notice the following:
 * Every percentile plotted has a tight interval between 10 and 16.
-  * The median is at 490 +/ 12, or ~500 (since percentiles for each year are at intervals of 10 each).
-  * The middle two quartiles are at 306 +/12 and 668 +/ 16, or ~310 and ~670 respectively.
-    > We note that these aren’t spaced equally around the median.
-  * The one-sigma intervals (p16 and p84) are at 254 +/ 10 and 735 +/- 11, or ~260 and ~740 respectively.
-    > We note that unlike the middle quartiles these are spaced equally around the mean, thereby conforming to the normal distribution.
-    >
-    > We can also say that a rating above 750 might be in the top ~15% of players, and a rating below 250 might be in the bottom ~15% of players.
-  * p97 (two-sigma positive interval) is at 828 +/- 15, or ~830.
-    > We note that this isn’t spaced equally vs the one-sigma positive interval, indicating that only the mean and one-sigma ratings conform to the normal distribution.
-  * Finally, while we had scaled the standard normal distribution to (500, 200), the resulting yearly rescaled distributions seem to have a slightly higher standard deviation at ~240 on average.
+* The median is at 490 +/ 12, or ~500 (since percentiles for each year are at intervals of 10 each).
+* The middle two quartiles are at 306 +/12 and 668 +/ 16, or ~310 and ~670 respectively.
+  > We note that these aren’t spaced equally around the median.
+* The one-sigma intervals (p16 and p84) are at 254 +/ 10 and 735 +/- 11, or ~260 and ~740 respectively.
+  > We note that unlike the middle quartiles these are spaced equally around the mean, thereby conforming to the normal distribution.
+  >
+  > We can also say that a rating above 750 might be in the top ~15% of players, and a rating below 250 might be in the bottom ~15% of players.
+* p97 (two-sigma positive interval) is at 828 +/- 15, or ~830.
+  > We note that this isn’t spaced equally vs the one-sigma positive interval, indicating that only the mean and one-sigma ratings conform to the normal distribution.
+* Finally, while we had scaled the standard normal distribution to (500, 200), the resulting yearly rescaled distributions seem to have a slightly higher standard deviation at ~240 on average.
 
 In summary, we have shown that the rescaled distribution of ratings, while normally distributed at the mean and one-sigma ratings, still maintains its variance at other ratings. At the same time, it can produce tight bounds on all percentiles, allowing us to estimate with near-certainty what top or bottom percentage of players a rating might fall into.
 
@@ -1486,6 +1487,7 @@ Figure 6.4 below shows three graphs, one each for the regular and rescaled norma
 ### Figure 6.4
 
 <details><summary> About this Figure </summary><br>
+
 * The first graph is the same interval graph as figure 2.5.
 * The second graph has all the same parameters but with the underlying distribution rescaled to a normal distribution like in figure 6.2 above.
 * The third graph zooms into the top-left corner (500-1000 rating range and 0% ~ 50% range of players) of the second graph, with rating thresholds at steps of 20 each similar to the interval graphs we saw in figure 3.2.
