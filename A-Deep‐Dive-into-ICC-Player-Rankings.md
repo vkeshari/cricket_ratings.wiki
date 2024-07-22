@@ -617,3 +617,117 @@ We make the following observations:
 > A reminder that all these values have been derived from test bowlers’ ratings between 1952-1992 so they will not generalise to all types and formats and in years outside of 1952-1992, but these are the best estimates we could get with our dataset.
 
 We wish that we had data on the full range of ratings from 0 to 1000 for more decades and in more formats to do a more comprehensive analysis of its distribution, especially for more recent years and also for ODIs and T20Is. Unfortunately, that would have to wait until when the ICC makes more ratings data publicly available, if ever. For now, let’s move on to the next section.
+
+# Chapter 4: Big Gains, Small Drops
+
+Let us wrap up our discussion on distributions now and move on to more locally isolated changes and quirks of the rating algorithm. In this section, we will look at single-day changes in players’ ratings and their patterns.
+
+## Slow Starts
+Players are penalised during the first few games of their careers. This can be seen very prominently when we plot players’ ratings in the first few years of their careers. \
+
+Figure 4.1 shows ratings over the first 3 years of some famous players’ careers along with ratings for some established players at the time.
+
+### Figure 4.1
+
+<details><summary> Players Shown </summary><br>
+
+  | Format & Type | 3-Year Period | New Player(s) | Established Top Player(s) |
+  | :--- | ---: | :--- | :--- |
+  | Test Batting | 1929 - 1932 | Don Bradman (AUS) | Herbert Sutcliffe (ENG) <br> Jack Hobbs (ENG) |
+  | Test Bowling | 1992 - 1995 | Shane Warne (AUS) | Curtly Ambrose (WI) <br> Waqar Younis (PAK) |
+  | ODI Batting | 2005 - 2008 | MS Dhoni (IND) <br> Kevin Pietersen (ENG) | Ricky Ponting (AUS) |
+  | ODI Bowling | 1996 - 1999 | Shaun Pollock (SA) | Wasim Akram (PAK) <br> Chaminda Vaas (SL) |
+  | T20I Batting | 2021 - 2024 | Suryakumar Yadav (IND) <br> Aiden Markram (SA) | Babar Azam (PAK) |
+  | T20I Bowling | 2016 - 2019 | Rashid Khan (AFG) <br> Jasprit Bumrah (IND)| Imran Tahir (SA) |
+</details>
+
+<details><summary> About this Figure </summary><br>
+This is a line chart that shows day-by-day ratings over time, similar to the figures from Chapter 1, but the time span is limited to the first three calendar years after the debut of new players. Players are colour-coded by country.
+</details>
+
+<details><summary> Show Figure 4.1 </summary><br>
+
+  * <details><summary> Test Batsmen: 1929-1932 </summary><br>
+      <img src="images/line/comparison/AUSBradman_ENGHobbs_ENGSutcliffe_test_batting_1929_1932.png" width = 960 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1992-1995 </summary><br>
+      <img src="images/line/comparison/AUSWarne_WIAmbrose_PAKYounis_test_bowling_1992_1995.png" width = 960 height = 540>
+    </details>
+  * <details><summary> ODI Batsmen: 2005-2008 </summary><br>
+      <img src="images/line/comparison/AUSPonting_INDDhoni_ENGPietersen_odi_batting_2005_2008.png" width = 960 height = 540>
+    </details>
+  * <details><summary> ODI Bowlers: 1996-1999 </summary><br>
+      <img src="images/line/comparison/SAPollock_PAKAkram_SLVaas_odi_bowling_1996_1999.png" width = 960 height = 540>
+    </details>
+  * <details><summary> T20I Batsmen: 2021-2024 </summary><br>
+      <img src="images/line/comparison/INDYadav_PAKAzam_SAMarkram_t20_batting_2021_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary> T20I Bowlers: 2016-2019 </summary><br>
+      <img src="images/line/comparison/AFGKhan_INDBumrah_SATahir_t20_bowling_2016_2019.png" width = 960 height = 540>
+    </details>
+</details>
+
+> **Figure 4.1**: Ratings of selected player(s) during the first 3 years of their careers compared to ratings of top player(s) at the time.
+
+### Observations
+Don Bradman’s rating only went up 150 points from 600 to 750 in spite of scoring two double hundreds and a triple hundred during Australia’s tour of England in the summer of 1930. His rating was lower than the established English batsman Herbert Sutcliffe at the time, who maintained an 800+ rating during the same series in spite of not matching Bradman’s performance.
+
+We also identify the following patterns about early career ratings:
+* Both Bradman and Warne took 2-3 years to get to the top in Test cricket.
+* MS Dhoni, Kevin Pietersen and Shaun Pollock all took 1-2 years to get to the top in ODIs.
+* Rashid Khan and Jasprit Bumrah both reached top rankings in only 6 months in T20Is (the early days are not shown because their ratings were lower than top 100), but Aiden Markram and Suryakumar Yadav took 1-1.5 years to get there.
+
+We notice that all players, batsmen and bowlers across all three formats, and throughout history, start their career with a low rating and build up towards a stable rating. This happens regardless of a player’s actual performances during their first few games. We also notice that the time it takes to lose this early-career penalty seems to depend not on calendar time, but on the number of matches played.
+
+> Our best guess about why we see these patterns is that a player’s rating is a “sophisticated moving average” of r-scores in each inning. The moving average stays low until enough innings have been played. In Test cricket, it takes more than a year to play enough matches to get there. In limited-overs games, it can be done in less than a year. In the case of T20I bowlers above, the 2016 T20 World Cup significantly accelerated the process.
+
+## You snooze, you lose
+It is said that player ratings measure a player’s current and recent form. Part of it is due to the changing moving average as a player puts in good or bad performances, but an equally important part is selection. If a player misses games for their national team, they start to slowly lose rating points. Let us now look at some examples of these rating drops.
+
+Figure 4.2 shows ratings for the following players at the specified time intervals.
+
+### Figure 4.2
+
+<details><summary> Players Shown </summary><br>
+  
+  | Format + Type | Period | Players | Event |
+  | :--- | ---: | :--- | :--- |
+  | Test Batting | Mar 2018 - Mar 2019 | Steven Smith (AUS) <br> David Warner (AUS) | Both players were suspended |
+  | ODI Batting | Jan 2005 - Jan 2008 | Sachin Tendulkar (IND) <br> Rahul Dravid (IND) <br> Sourav Ganguly (IND) | Ganguly was dropped between Mar 2005 - Jan 2007 |
+  | T20I Batting Jul 2021 - Jul 2024 | Virat Kohli (IND) <br> Rohit Sharma (IND) <br> Rishabh Pant (IND) | Kohli and Sharma frequently rested, Pant injured during Jan 2023 - Jun 2024 |
+</details>
+
+<details><summary> About this Figure </summary><br>
+
+This graph shows player ratings over time similar to figure 4.1, but players are not colour-coded by country.
+</details>
+
+<details><summary> Show Figure 4.2 </summary><br>
+
+  * <details><summary> Test Batsmen: 2018-2019 </summary><br>
+      <img src="images/line/comparison/AUSWarner_AUSSmith_test_batting_2018_2019.png" width = 960 height = 540>
+    </details>
+  * <details><summary> ODI Batsmen: 2005-2008 </summary><br>
+      <img src="images/line/comparison/INDTendulkar_INDDravid_INDGanguly_odi_batting_2005_2008.png" width = 960 height = 540>
+    </details>
+  * <details><summary> T20I Batsmen: 2021-2024 </summary><br>
+      <img src="images/line/comparison/INDKohli_INDSharma_INDPant_t20_batting_2021_2024.png" width = 960 height = 540>
+    </details>
+</details>
+
+> **Figure 4.2**: Ratings of selected player(s) during periods of inactivity with optional comparisons to ratings of some other players at the time.
+
+### Observations
+As expected, players’ ratings decrease after each game that they missed for their national team. We see the following patterns:
+* For Warner and Smith, we have plotted the drop in ratings for each player after every missed game. Starting Apr 01 2018, we notice that the ratings do not drop by the same amounts after each game for either player. Smith’s ratings drop by 9 for most games but also by 8 and 10 once each. Warner’s ratings drop by 8 for most games but also by 7 and 9 once each.
+  > The +/- 1 range of values for each player may be because the ratings are getting rounded to the nearest integer after each match.
+  * Smith’s rating drops may be larger because his rating is higher, i.e., it is possible that both players are losing the same percentage of their ratings after each match. This percentage seems to be 1% per match, but we can’t say this conclusively right now.
+* The graph with Tendulkar, Dravid and Ganguly shows how a player loses rating points over longer periods, and only when their team plays a match (Ganguly loses rating points only when Tendulkar and Dravid’s rating also change).
+  * Ganguly’s rating went from 576 in Oct 2005 to 469 in Dec 2026, dropping by 2-3 after every missed game. During this time, India played 41 matches.
+  > Starting at 576, if we decrement 0.5% of the rating at the time of each match for 41 matches, we get exactly 469: $576*(0.995^41)=469$. This might just be a coincidence, or not.
+* The graph with Kohli, Sharma and Pant shows Pant losing rating points during injury, but also Kohli and Sharma losing rating points during their long rest periods between the 2022 and 2024 World Cups.
+  * We note that Kohli and Sharma lose rating points not because they were injured or out of form, but merely because they were rested.
+  * Rishabh Pant’s rating dropped from 406 in Dec 2022 to 371 in Aug 2023, by 3-4 in each game, after which he dropped below Rank 100. India played 9 matches during this period.
+  > Once again, the drop is exactly 1% per match: $406*(0.99^9)=371$.
+
+In summary, players lose rating points in a format only when they miss a game for their national team in that format. They lose ratings not just due to injury or getting dropped, but also when they are rested. We have some evidence that players’ ratings drop by 1% per missed match in some situations and by 0.5% in others.
