@@ -409,6 +409,7 @@ The three dotted lines represent percentiles in the data:
 * The total number of players is in the upper right corner.
 
 > We’ll be seeing a lot more histograms so make yourself familiar with it.
+</details>
 
 <details><summary> View Figure 2.1 </summary><br>
 
@@ -442,6 +443,7 @@ This is the same histogram as figure 2.1, with the following changes:
 * Percentiles are now plotted at steps of 10. This is averaged interval data, so we can’t make more precise estimates about where those percentiles lie.
 * The total number of players on each date has been normalised to 100 before averaging the counts for each interval over those dates.
   > Normalisation is just a fancy way of saying that if there were, say, 50 total players on a date, we counted each player twice on that date so that the graph thinks that there were a total of 100 players instead. If there were 40 players on another date, we counted each player 2.5 times on that date to make the total a 100. If there were 30 players, each player 3.33 times. If there were 60 players, each player 1.67 times. And similarly for every date. The final averaged histogram, then, has equal contribution from each date and it also shows interval counts assuming a total of 100 players.
+</details>
 
 <details><summary> View Figure 2.2 </summary><br>
 
@@ -461,7 +463,7 @@ This is the same histogram as figure 2.1, with the following changes:
   * The upper quartile (p75) is about 360 ~ 380. Only one out of four players on average had a rating above this value in the 1930s.
   * Higher percentiles start to diverge between batsmen and bowlers due to a flatter distribution for batsmen.
 
-> In case you are wondering, yes that fraction of one guy above 900 on the batting distribution is Don Bradman. In 1931, he reached a maximum rating of 960: the highest ever rating, batting or bowling, in any format.
+  > In case you are wondering, yes that fraction of one guy above 900 on the batting distribution is Don Bradman. In 1931, he reached a maximum rating of 960: the highest ever rating, batting or bowling, in any format.
 
 In summary, the distribution follows a decreasing trend. It is flatter for batsmen than for bowlers. Median and upper quartiles appear at ratings of about ~200 and ~370 respectively.
 
