@@ -548,7 +548,7 @@ Let’s now ask the opposite question: At what percentile do ratings 100, 250 an
 
 Take a look at figure 2.5 below. It aggregates the averages from all years into intervals, one each for various rating thresholds. Each interval shows how the average percentage of players that have a rating above the corresponding rating threshold varies by year.
 
-> Note that the percentage of players above a rating threshold shown here is the opposite of the percentile at that rating (percent_above_rating = 100 - percentile_at_rating).
+> Note that the percentage of players above a rating threshold shown here is the opposite of the percentile at that rating: $PercentAboveRating = 100 - PercentileAtRating$.
 
 ### Figure 2.5
 
@@ -585,7 +585,7 @@ This is an interval graph, sometimes also called a boxplot.
 </details>
 
 #### Observations
-There is a lot of information on this graph. For example, at Rating threshold we can see the following:
+There is a lot of information on this graph. For example, at Rating threshold 100 we can see the following:
 * On average, 69% of all players in each year have a rating above 100.
 * In half of all years, between 66% and 73% of players have a rating above 100.
 * In 4 out of 5 years, 63% - 74%, and across all years, 61% - 78%.
