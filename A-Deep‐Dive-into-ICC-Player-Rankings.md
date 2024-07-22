@@ -1115,7 +1115,7 @@ Take the following example: A player has a batting rating of 500 and bowling rat
 > **Table 5.1**: All-rounder ratings for selected combinations of batting and bowling ratings.
 
 > [!NOTE]
-> Batting and bowling ratings in the above table are interchangeable, e.g., the result for $900*100$ is the same as that for $100*900$.
+> Batting and bowling ratings in the above table are interchangeable, e.g., the result for $900 * 100$ is the same as that for $100 * 900$.
 
 We now see the problem with this formula.
 * Ratings of 200 each for batting and bowling (median values) only results in an all-rounder rating of 40.
@@ -1131,6 +1131,8 @@ All of these are non-intuitive results, and are likely to be more confusing than
 Clearly, this formula can use some change. Let’s see if we can do better.
 
 ## A Better Formula
+
+### A First Attempt
 Let’s take the simplest approach first and define the all-rounder rating as the average of batting and bowling ratings. So, our formula is:
 
 $$AllrounderRating = \frac{BattingRating+BowlingRating}{2}$$
@@ -1156,6 +1158,7 @@ Here is table 5.2 with a few all-rounder ratings according to the original and n
 The formula looks simple enough, and produces fair results. However, notice the last row where we combine ratings of 900 and 0.
 > It does not make sense to give a player who does not bowl the same all-rounder rating as a decent all-rounder with ratings of 450 each. This is why it is necessary to multiply the two ratings together, so that one zero value would always result in a zero result.
 
+### Second Attempt
 Here’s a second attempt at a new formula:
 
 $$AllrounderRating = \sqrt{BattingRating*BowlingRating}$$
@@ -1167,7 +1170,7 @@ This formula is also simple enough. Let’s look at the results of the same comb
 
 ### Table 5.3
 
-<details><summary> Show Table 5.2 </summary><br>
+<details><summary> Show Table 5.3 </summary><br>
 
 
 | Batting Rating | Bowling Rating | All-Rounder Rating <br> (classic) | All-Rounder Rating <br> (average) | All-Rounder Rating <br> (GM) |
@@ -1179,6 +1182,8 @@ This formula is also simple enough. Let’s look at the results of the same comb
 | 450 | 450 | 202 | 450 | **450** |
 | 900 | 0 | 0 | 450 | **0** |
 </details>
+
+> **Table 5.3**: All-rounder ratings for selected combinations of batting and bowling ratings, using classic, average and GM formulae.
 
 This formula produces fair results, and also produces zero values as expected.
 
