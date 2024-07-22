@@ -103,6 +103,9 @@ To make sense of it all, we will be using a lot of graphs to visualise our datas
 
 Graphs that only cover past time periods will only come in those formats that were played at that time. For example, graphs from the 1990s may only be for Tests, ODIs or both. Similarly, those from the 1960s may only come in 2 variations (Batting and Bowling for Test Cricket only).
 
+> [!WARNING]
+> Some wide-format graphs may not render in a legible size on smartphones. It is recommended to read this on a computer or tablet.
+
 The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days for each decade, we have plotted the total days for every year on a bar chart. This graph comes in 3 variations: one each for Test cricket, ODIs and T20s.
 
 ### Figure 0.1
@@ -162,22 +165,22 @@ How many players have had a 500+ rating throughout history? Take a look at Figur
 
 <details><summary> View Figure 1.1 </summary><br>
 
-  * <details><summary>Test Batsmen</summary><br>
+  * <details><summary> Test Batsmen </summary><br>
       <img src="images/line/aboverating/1_500_decadal_test_batting_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>Test Bowlers</summary><br>
+  * <details><summary> Test Bowlers </summary><br>
       <img src="images/line/aboverating/1_500_decadal_test_bowling_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>ODI Batsmen</summary><br>
+  * <details><summary> ODI Batsmen </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_odi_batting_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>ODI Bowlers</summary><br>
+  * <details><summary> ODI Bowlers </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_odi_bowling_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>T20I Batsmen</summary><br>
+  * <details><summary> T20I Batsmen </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_t20_batting_2007_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>T20I Bowlers</summary><br>
+  * <details><summary> T20I Bowlers </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_t20_bowling_2007_2024.png" width = 960 height = 540>
     </details>
 </details>
@@ -227,22 +230,22 @@ These graphs are similar to those in figure 1.1, except for the rating threshold
 
 <details><summary> View Figure 1.2 </summary><br>
 
-  * <details><summary>Test Batsmen</summary><br>
+  * <details><summary> Test Batsmen </summary><br>
       <img src="images/line/aboverating/750_900_decadal_test_batting_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>Test Bowlers</summary><br>
+  * <details><summary> Test Bowlers </summary><br>
       <img src="images/line/aboverating/750_900_decadal_test_bowling_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>ODI Batsmen</summary><br>
+  * <details><summary> ODI Batsmen </summary><br>
       <img src="images/line/aboverating/750_900_fiveyearly_odi_batting_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>ODI Bowlers</summary><br>
+  * <details><summary> ODI Bowlers </summary><br>
       <img src="images/line/aboverating/750_900_fiveyearly_odi_bowling_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>T20I Batsmen</summary><br>
+  * <details><summary> T20I Batsmen </summary><br>
       <img src="images/line/aboverating/750_900_fiveyearly_t20_batting_2007_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>T20I Bowlers</summary><br>
+  * <details><summary> T20I Bowlers </summary><br>
       <img src="images/line/aboverating/750_900_fiveyearly_t20_bowling_2007_2024.png" width = 960 height = 540>
     </details>
 </details>
@@ -289,22 +292,22 @@ So what rating threshold actually makes a top 10 player? Or top 5? Or the top pl
 
 <details><summary> View Figure 1.3 </summary><br>
 
-  * <details><summary>Test Batsmen</summary><br>
+  * <details><summary> Test Batsmen </summary><br>
       <img src="images/line/comparison/1_5_10_test_batting_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>Test Bowlers</summary><br>
+  * <details><summary> Test Bowlers </summary><br>
       <img src="images/line/comparison/1_5_10_test_bowling_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>ODI Batsmen</summary><br>
+  * <details><summary> ODI Batsmen </summary><br>
       <img src="images/line/comparison/1_5_10_odi_batting_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>ODI Bowlers</summary><br>
+  * <details><summary> ODI Bowlers </summary><br>
       <img src="images/line/comparison/1_5_10_odi_bowling_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>T20I Batsmen</summary><br>
+  * <details><summary> T20I Batsmen </summary><br>
       <img src="images/line/comparison/1_5_10_t20_batting_2007_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>T20I Bowlers</summary><br>
+  * <details><summary> T20I Bowlers </summary><br>
       <img src="images/line/comparison/1_5_10_t20_bowling_2007_2024.png" width = 960 height = 540>
     </details>
 </details>
@@ -350,22 +353,22 @@ Take a look at figure 1.1 again. Only the blue line at the top this time.
 
 <details><summary> View Figure 1.1 </summary><br>
 
-  * <details><summary>Test Batsmen</summary><br>
+  * <details><summary> Test Batsmen </summary><br>
       <img src="images/line/aboverating/1_500_decadal_test_batting_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>Test Bowlers</summary><br>
+  * <details><summary> Test Bowlers </summary><br>
       <img src="images/line/aboverating/1_500_decadal_test_bowling_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>ODI Batsmen</summary><br>
+  * <details><summary> ODI Batsmen </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_odi_batting_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>ODI Bowlers</summary><br>
+  * <details><summary> ODI Bowlers </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_odi_bowling_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>T20I Batsmen</summary><br>
+  * <details><summary> T20I Batsmen </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_t20_batting_2007_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary>T20I Bowlers</summary><br>
+  * <details><summary> T20I Bowlers </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_t20_bowling_2007_2024.png" width = 960 height = 540>
     </details>
 </details>
@@ -386,3 +389,124 @@ We have therefore identified the following decades to do our analysis:
 * The 1930s, 50s, 60s, 70s and 80s for test bowlers
 
 Let’s continue.
+
+## How are the ratings distributed?
+Let’s go back in time to Test cricket in the 1930s. As mentioned above (and shown in figure 1.1), this is a great time period to look at the full range of ratings for both batting and bowling.
+
+Figure 2.1 shows rating distributions of all 80 batsmen and 44 bowlers in test cricket on the first day of the decade (on 1930-01-01).
+
+### Figure 2.1
+
+<details><summary> About this Figure </summary><br>
+
+This is a histogram.
+* On the horizontal axis (bottom scale) are ratings, grouped into intervals of 100 each from left to right. So, the first interval contains all players with ratings 1-100, the second 101-200, and so on until the last one on the right would contain the absolute best players with ratings 901-1000 (if there were any).
+* On the vertical axis (left scale) is the number of players in each interval. The taller this bar for an interval, the more players have ratings in that interval.
+The three dotted lines represent percentiles in the data:
+  * p50 is the 50th percentile, or median. This is the middle value in the ratings. In other words, half the players have a lesser rating than p50 and the other half have a higher rating than p50.
+  * ( p75 is the 75th percentile, or the upper quartile. 3 out of 4 players have a rating below p75 and the other 1 out of 4 (the top 25%) have a rating above p75.
+  * p90 is the 90th percentile, or the top decile. 9 out of 10 players have a rating below p90 and the other 1 out of 10 (the top 10%) have a rating above p90.
+* The total number of players is in the upper right corner.
+
+> We’ll be seeing a lot more histograms so make yourself familiar with it.
+
+<details><summary> View Figure 2.1 </summary><br>
+
+  * <details><summary> Test Batsmen: 1930/01/01 </summary><br>
+      <img src="images/hist/singleday/0_1000_100_test_batting_1930_1.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1930/01/01 </summary><br>
+      <img src="images/hist/singleday/0_1000_100_test_bowling_1930_1.png" width = 540 height = 540>
+    </details>
+</details>
+
+#### Observations
+We can now see that the ratings look nothing like a normal distribution. In fact, they seem to follow a decreasing trend. More than half the players have a rating below 200 for both batting and bowling (see p50), and only about 10% of players have ratings above 500 (see p90).
+
+However, these are just ratings for one day. Let us now aggregate these ratings over the entire decade (the 1930s).
+
+## The 1930s
+We now take player counts in each rating interval on every date in the 1930s and plot the average histogram for the entire decade.
+
+A couple of points to note:
+* Similar to Table 0.1, we will only include dates when there was some change in the ratings so that the ratings distribution on each of these dates gets counted only once instead of on all subsequent days until the next date with a change.
+* We will normalise the total number of players to 100 for each of these dates, so that the average histogram has equal weight from each of these dates.
+
+Take a look at figure 2.2 below.
+
+### Figure 2.2
+
+<details><summary> About this Figure </summary><br>
+
+This is the same histogram as figure 2.1, with the following changes:
+* Percentiles are now plotted at steps of 10. This is averaged interval data, so we can’t make more precise estimates about where those percentiles lie.
+* The total number of players on each date has been normalised to 100 before averaging the counts for each interval over those dates.
+  > Normalisation is just a fancy way of saying that if there were, say, 50 total players on a date, we counted each player twice on that date so that the graph thinks that there were a total of 100 players instead. If there were 40 players on another date, we counted each player 2.5 times on that date to make the total a 100. If there were 30 players, each player 3.33 times. If there were 60 players, each player 1.67 times. And similarly for every date. The final averaged histogram, then, has equal contribution from each date and it also shows interval counts assuming a total of 100 players.
+
+<details><summary> View Figure 2.2 </summary><br>
+
+  * <details><summary> Test Batsmen: 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_100_decadal_avg_test_batting_1930.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
+    </details>
+</details>
+
+#### Observations
+* We can now see that the decreasing trend in the previous graph was not an anomaly for that date. There really are a lot more players at low ratings than there are at high ratings.
+* On first glance, the averaged counts for ratings seem to be following a geometric distribution (exponential distribution on the continuous scale). More on this later.
+* The distribution is flatter for batsmen than for bowlers, i.e., more bowlers have lower ratings and fewer bowlers have higher ratings.
+  * The median rating (p50) is about 180 ~ 210, or in other words, half of all players on average had a rating above this value in the 1930s.
+  * The upper quartile (p75) is about 360 ~ 380. Only one out of four players on average had a rating above this value in the 1930s.
+  * Higher percentiles start to diverge between batsmen and bowlers due to a flatter distribution for batsmen.
+
+> In case you are wondering, yes that fraction of one guy above 900 on the batting distribution is Don Bradman. In 1931, he reached a maximum rating of 960: the highest ever rating, batting or bowling, in any format.
+
+In summary, the distribution follows a decreasing trend. It is flatter for batsmen than for bowlers. Median and upper quartiles appear at ratings of about ~200 and ~370 respectively.
+
+## Test Bowling 1950-1990
+Let us now see if the same distribution appears for test bowlers in later decades (for decades when we have the full range of ratings).
+
+Figure 2.3 below shows the distribution for bowlers during the four decades between 1950 and 1990. The 1930s are also shown for comparison. We skip the 1940s due to World War 2.
+
+### Figure 2.3
+
+<details><summary> About this Figure </summary><br>
+
+* This is the same graph as in figure 2.2 but only for bowlers.
+* The aggregated periods are the 1930s, 1950s, 1960s, 1970s and 1980s.
+
+> Note that even though the actual total number of bowlers went up during these decades as more countries started playing test cricket, each of our graphs is still normalised to 100 players similar to figure 2.2, so they can be compared to each other without making adjustments.
+</details>
+
+<details><summary> View Figure 2.3 </summary><br>
+
+  * <details><summary> Test Bowlers: 1930s </summary><br>
+      <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1950s </summary><br>
+      <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1950.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1960s </summary><br>
+      <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1960.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1970s </summary><br>
+      <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1970.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1980s </summary><br>
+      <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1980.png" width = 540 height = 540>
+    </details>
+</details>
+
+#### Observations
+We see that the graphs for each decade look very similar
+* The rating distribution follows a decreasing trend in every decade.
+  * The median (p50) is at an average rating of ~200 with range 180 ~ 240 during these decades.
+  * The upper quartile (p75) is at an average rating of ~420 with range 360 ~ 480.
+  * The top decile (p90) is at an average rating of ~640 with range 540 ~ 700.
+* There is an odd bump in interval counts at around a rating of 300, that we also saw in the batting graph for the 1930s.
+  > We don’t know what causes this bump, but its presence in every graph is interesting. It might be due to an underlying quirk in the rating algorithm.
+
+In summary, we find that the averaged distribution of ratings looks similar in every decade and follows a similar decreasing trend, with various percentiles appearing at similar ratings in each decade.
+
