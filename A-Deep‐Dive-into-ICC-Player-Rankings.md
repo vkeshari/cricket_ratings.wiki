@@ -618,6 +618,128 @@ We make the following observations:
 
 We wish that we had data on the full range of ratings from 0 to 1000 for more decades and in more formats to do a more comprehensive analysis of its distribution, especially for more recent years and also for ODIs and T20Is. Unfortunately, that would have to wait until when the ICC makes more ratings data publicly available, if ever. For now, let’s move on to the next section.
 
+# Chapter 3: The Creamy Layer
+
+We will now look at ratings distributions for all formats, but limited to ratings between 500 and 1000, or the upper half of the range of ratings. This will let us compare distributions across formats for both batsmen and bowlers and for all years. As we saw above, this likely means that we are only looking at about one-fourth of players at any time. Let’s dive deeper into what the ratings for this creamy layer of players looks like.
+
+## Yearly Averages
+Figure 3.1 below shows animated graphs of the distribution of yearly averaged ratings for all formats during the following years:
+
+| Format | Start Year | End Year |
+| :-- | --: | --: |
+| Test Cricket | 1952 | 2023 |
+| ODIs | 1983 | 2023 |
+| T20Is | 2011 | 2024 |
+
+We start at these years because not enough games were played before these respective start years in each format (see figure 0.1 above), and the number of players with ratings above 500 had not stabilised (see figure 1.1 above) to make average yearly graphs. We end in 2023 for Tests and ODIs because there haven’t been enough games in 2024 in those formats as of this writing.
+
+### Figure 3.1
+
+<details><summary> About this Figure </summary><br>
+
+This is the same histogram that we saw in figures 2.2 and 2.3, with the following differences:
+* Each graph shows the average distribution of ratings by year, instead of by decade.
+* The horizontal axis (bottom scale) now starts at 500 instead of 0. The interval sizes are now 50 each so that the intervals are 501-550, 551-600, and so on up to 951-1000.
+* Instead of plotting the ratings at 50th, 75th and 90th percentiles, we now plot the fraction of rating on the scale of 500-1000 at each percentile. We do this because these aren’t true percentiles on the full range of 0-1000 ratings, but on a reduced range of 500-1000 ratings that we are looking at. Let’s call these “percentile fractions”, and label the median, upper quartile and top decile values as pf50, pf75 and pf90 respectively.
+  * Example 1: If the middle value is at a rating of 600, pf50 is (600-500)/(1000-500) or 0.2.
+  * Example 2: If the upper quartile is at a rating of 720, pf75 is (720-500)/(1000-500) or 0.44.
+
+> Note that we are still looking at averages over all days of a year in each graph, and the player counts are normalised to 100 as usual.
+</details>
+
+<details><summary> Show Figure 3.1 </summary><br>
+
+  * <details><summary> Test Batsmen: 1952-2023 </summary><br>
+      <img src="images/hist/distagg/ANIMATE_500_1000_50_PF_yearly_avg_test_batting_1952_2023.gif" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1952-2023 </summary><br>
+      <img src="images/hist/distagg/ANIMATE_500_1000_50_PF_yearly_avg_test_bowling_1952_2023.gif" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Batsmen: 1983-2023 </summary><br>
+      <img src="images/hist/distagg/ANIMATE_500_1000_50_PF_yearly_avg_odi_batting_1983_2023.gif" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Bowlers: 1983-2023 </summary><br>
+      <img src="images/hist/distagg/ANIMATE_500_1000_50_PF_yearly_avg_odi_bowling_1983_2023.gif" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Batsmen: 2011-2024 </summary><br>
+      <img src="images/hist/distagg/ANIMATE_500_1000_50_PF_yearly_avg_t20_batting_2011_2024.gif" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Bowlers: 2011-2024 </summary><br>
+      <img src="images/hist/distagg/ANIMATE_500_1000_50_PF_yearly_avg_t20_bowling_2011_2024.gif" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 3.1**:
+
+#### Observations
+* The distribution of ratings is wildly inconsistent across years, for both batting and bowling and across all three formats.
+* There is a general decreasing trend in the 500-1000 ratings range, but it is less prominent than the one we saw on the full range of ratings in figures 2.2 and 2.3. In some years, the distributions are almost flat.
+* The percentile fractions also move all over the ratings scale. When we look at the graph of distribution of percentiles across years similar to figure 2.4 above (we don’t show it here), we notice that there is a huge overlap between p50, p75 and p90 ratings.
+* Unlike the percentiles we saw on the lower end of ratings in figures 2.4 and 2.5 above, the percentiles here have so much variance that any claim about the percentage of players that are above a certain rating would be dishonest.
+* Once again, we notice the abrupt shift to the left (towards lower ratings) for ODI bowlers during 2008-09.
+* The distribution for T20 bowlers is almost fully concentrated in the left for every year. This again reinforces our earlier observation that T20 bowlers (together with ODI bowlers after 2008) are rated unfairly and never have a chance of matching the ratings of the best batsmen.
+
+In summary, we did not find any consistent pattern in the distribution of ratings in the 500-1000 range, except that they generally follow a decreasing trend. We noticed once again that limited-overs bowlers since 2008 do not achieve high ratings like batsmen do.
+
+## Yearly Averages as Intervals
+Figure 3.2 below shows the same data as figure 3.1 above but aggregates the averages from all years into intervals on a single graph, similar to figure 2.5 above.
+
+### Figure 3.2
+
+<details><summary> About this Figure </summary><br>
+
+This is the same interval graph as figure 2.5 above, with the following differences:
+* The vertical axis (left scale) now has Rating thresholds between 500 and 1000 in steps of 20. The top end of the scale is trimmed if no players have ever had a rating that high, e.g. 980 never appears on the scale.
+* On the horizontal axis (bottom scale) is now the yearly average of the percentage of 500+ players that have a rating higher than the rating on the left.
+  > “500+ players” here means players with a rating above 500. In other words, of all the players that have a rating above 500 in each year, what percentage on average in each year have a rating above the rating threshold on the left?
+* For each rating threshold on the left scale, the intervals in the graph represent the same statistics as in figure 2.5 (also shown in legend).
+
+> Note: Data from the year 2020 has been excluded from this graph.
+</details>
+
+<details><summary> Show Figure 3.2 </summary><br>
+</details>
+
+> **Figure 3.2**:
+
+#### Observations
+* Test Cricket
+  * In Tests, the intervals for batsmen are much narrower than those for bowlers. This means that the yearly average rating distributions are more consistent for batsmen than for bowlers. For example, we see the following intervals for Test cricket at Rating threshold 700:
+    | Stat | Batting Interval | Bowling Interval |
+    | :-- | --: | --: |
+    | Average | 28 | 40 |
+    | Middle 50% | 22 - 33 (width: 11) | 33 - 47 (width: 14) |
+    | Middle 80% | 18 - 38 (width: 20) | 24 - 53 (width: 29) |
+    | Full Range | 14 - 43 (width: 29) | 17 - 60 (width: 43) |
+  * On the other hand, the averages for Test bowlers almost follow a straight line, which means that even though there is a large year-by-year variance in the average number of players above each rating threshold, Test bowlers’ ratings are the most fairly distributed over the entire range of years (1952-2023).
+    > In other words, the ratings distribution is overall flat in the 500-1000 range.
+  * Test batsmen’s averages follow a curve, which indicates more players at lower ratings than at higher ratings on average.
+  * In at least 80% of years, the highest rating for Test bowlers was more than 860 (the left edge of the grey interval is greater than 0). This is the highest rating threshold for a non-zero start of the 80% interval among all six graphs.
+  * In at least 50% of years, the highest rating for both Test batsmen and bowlers is more than 880 (the left edge of the green interval is greater than 0). This is higher than both limited over formats.
+* ODIs
+  * The averages for ODI bowlers follows a steeper curve than for ODI batsmen, confirming again that ODI bowlers have lower ratings on average than ODI batsmen.
+  * ODI batsmen and bowlers have similar widths for 50% and 80% intervals. However, the full range of average yearly ratings is much wider for ODI bowlers than for batsmen.
+    > We believe this is due to the sudden drop in ODI bowlers’ ratings in 2008 that we have noticed earlier.
+  * A consequence of the 2008 ratings drop for ODI bowlers is that the average lies outside the middle 50% interval for rating thresholds 800-900, and almost on the right edge of the middle 50% interval for 740-800.
+  * The large number of outliers (wider black lines outside grey intervals) for ODI bowlers may partly be due to the above reason and partly due to a large number of ODI bowlers with high ratings in the early years of ODIs (see years 1983-87 in figure 1.3).
+* T20Is
+  * All intervals are wider for batsmen and narrower for bowlers in T20Is. In fact, T20 bowlers seem to have the narrowest middle 50% and 80% intervals among all six graphs. This means that the average yearly distribution for T20 bowlers is the most consistent, though a short span of only 14 years might explain away the consistency.
+  * T20I bowlers have a steepest curve of all six graphs. The average at rating threshold 700, for example, is only 8. Even the right edge of the 80% interval at 660 is only 20. At the same time, no T20I bowler has ever had a rating above 860, also the lowest among all six graphs.
+  * T20 batsmen have wide 80% intervals, as well as averages outside the 50% interval for rating thresholds 680-720. This indicates a short period of higher yearly average ratings than usual, likely during 2022-24. However, we consider this an artefact due to the short 14-year span of T20I ratings.
+  * Both T20 graphs also show a point of inflection (the curve of averages is convex on one side and concave on the other around rating threshold 600 ~ 620), but we attribute them to the short span of T20Is as well.
+
+In summary, all six graphs follow different trends.
+* Test bowlers have had the most fair distribution of ratings across years (straight line of averages), but with the least consistency between years (wide intervals).
+* T20I bowlers have had the most consistency between years (narrow intervals), but the least fair distribution (steepest curve) overall.
+* Both Test and ODI batsmen have the most balanced rating distributions, with a slight decreasing trend (gentle curve of averages) and generally decent consistency (neither narrow nor wide intervals). ODI batsmen’s intervals are slightly narrower but Test batsmen’s span 30 more years, so we believe they are equally balanced overall.
+* ODI bowlers and T20I batsmen both seem to suffer from outliers caused by sudden shifts in rating distributions, but it is much more significant and consequential for ODI bowlers due to their longer span (40 years vs only 14 for T20Is).
+
+### A Note on Distributions
+> [!NOTE]
+> We had earlier noticed that the full range of ratings in figures 2.2 and 2.3 seemed to be following a geometric distribution (or exponential on the continuous scale). Since the geometric distribution is “memoryless”, we should have seen the same distribution on the 500-1000 range of ratings as well. We do not see that distribution here for any format, even when we aggregate by decade or even over all days since 1901. We thereby conclude that the ratings do not follow a geometric distribution.
+> 
+> We tried fitting many other distributions to the data on both the full range of ratings in figures 2.2 and 2.3, and the 500-1000 range here. Many distributions from beta to gamma to lognormal to half-logistic fit graphs from different years and all with similar Kolmogorov-Smirnov test statistic, but we did not find a clear winner that can fit the graphs from most years. We conclude that the ratings, while they clearly follow a decreasing trend, do not follow any particular distribution.
+
 # Chapter 4: Big Gains, Small Drops
 
 Let us wrap up our discussion on distributions now and move on to more locally isolated changes and quirks of the rating algorithm. In this section, we will look at single-day changes in players’ ratings and their patterns.
