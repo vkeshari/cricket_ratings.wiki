@@ -413,13 +413,15 @@ The three dotted lines represent percentiles in the data:
 
 <details><summary> View Figure 2.1 </summary><br>
 
-  * <details><summary> Test Batsmen: 1930/01/01 </summary><br>
+  * <details><summary> Test Batsmen: 1930-01-01 </summary><br>
       <img src="images/hist/singleday/0_1000_100_test_batting_1930_1.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1930/01/01 </summary><br>
+  * <details><summary> Test Bowlers: 1930-01-01 </summary><br>
       <img src="images/hist/singleday/0_1000_100_test_bowling_1930_1.png" width = 540 height = 540>
     </details>
 </details>
+
+> **Figure 2.1**: Distribution of Test cricket ratings on 1930-01-01.
 
 #### Observations
 We can now see that the ratings look nothing like a normal distribution. In fact, they seem to follow a decreasing trend. More than half the players have a rating below 200 for both batting and bowling (see p50), and only about 10% of players have ratings above 500 (see p90).
@@ -454,6 +456,8 @@ This is the same histogram as figure 2.1, with the following changes:
       <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
     </details>
 </details>
+
+> **Figure 2.2**: Distribution of average Test cricket ratings in the 1930s (years 1930 to 1939).
 
 #### Observations
 * We can now see that the decreasing trend in the previous graph was not an anomaly for that date. There really are a lot more players at low ratings than there are at high ratings.
@@ -501,6 +505,8 @@ Figure 2.3 below shows the distribution for bowlers during the four decades betw
     </details>
 </details>
 
+> **Figure 2.3**: Distribution of average Test bowling ratings in the 1930s, 50s, 60s, 70s and 80s (average ratings during one decade each, e.g., during years 1950 to 1959).
+
 #### Observations
 We see that the graphs for each decade look very similar
 * The rating distribution follows a decreasing trend in every decade.
@@ -537,6 +543,8 @@ This is a new kind of histogram.
       <img src="images/hist/percentiles/0_1000_50_1std_3Ps_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
     </details>
 </details>
+
+> **Figure 2.4**: Distribution of average yearly ratings at 50th, 75th and 90th percentiles for Test Bowlers. Overall average rating and one standard deviation interval are also shown.
 
 #### Observations
 * In 20 out of 40 years (half of all years), the median rating (p50) falls in the interval 200-250. The top end of the confidence interval (229 + 37) is also at about ~265. We therefore have an indication that a test bowler with a 250+ rating in the years 1952-1992 was likely in the top 50% of bowlers.
@@ -583,6 +591,8 @@ This is an interval graph, sometimes also called a boxplot.
       <img src="images/interval/avgratings/0_1000_50_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
     </details>
 </details>
+
+> **Figure 2.5**: Average yearly no. of players above rating thresholds for Test Bowlers between 1952 and 1992. The following statistics on yearly averages are shown: Average of averages (blue cross), 50% and 80% middle intervals of sorted averages (green and grey bars respectively) and full range of averages (black lines with red dots).
 
 #### Observations
 There is a lot of information on this graph. For example, at Rating threshold 100 we can see the following:
