@@ -1172,7 +1172,6 @@ This formula is also simple enough. Let’s look at the results of the same comb
 
 <details><summary> Show Table 5.3 </summary><br>
 
-
 | Batting Rating | Bowling Rating | All-Rounder Rating <br> (classic) | All-Rounder Rating <br> (average) | All-Rounder Rating <br> (GM) |
 | ---: | ---: | ---: | ---: | ---: |
 | 500 | 500 | 250 | 500 | **500** |
@@ -1265,3 +1264,60 @@ We see that our new all-rounder distribution looks very similar to batting and b
 * Overall, all-rounder ratings are lower than individual batting and bowling ratings, like they should be, but not so low that 90% players are lumped into ratings below 160 like with the classic formula.
 
 In summary, we believe that our recommended GM formula is much more intuitive than the one being used currently. At the same time, it produces a more fair distribution that resembles those for batting and bowling while still allowing exceptional players to shine with high ratings.
+
+## The Best Ever All-Rounders
+Finally, since we have defined a new rating formula for all-rounders, we list the top 10 best-ever ratings for all-rounders in each format according to our GM formula in table 5.4 below.
+
+<details><summary> Show Table 5.4 </summary><br>
+
+  * <details><summary> Best-Ever Test All-Rounders (GM) </summary><br>
+
+| Rank | Test Player | Best Rating | Date |
+| ---: | :--- | ---: | ---: |
+| 1 | Garry Sobers (WI) | 818 | 1967-01-04 |
+| 2 | Ian Botham (ENG) | 803 | 1980-02-19 |
+| 3 | Jacques Kallis (SA) | 784 | 2002-12-30 |
+| 4 | Keith Miller (AUS) | 756 | 1952-01-29 |
+| 5 | Richie Benaud (AUS) | 729 | 1959-11-17 |
+| 6 | Imran Khan (PAK) | 719 | 1983-01-18 |
+| 7 | Tony Greig (ENG) | 713 | 1975-03-04 |
+| 8 | Andrew Flintoff (ENG) | 708 | 2005-11-16 |
+| 9 | Aubrey Faulkner (SA) | 707 | 1911-01-11 |
+| 10 | Chris Cairns (NZ) | 707 | 2000-09-23 |
+  </details>
+  * <details><summary> Best-Ever ODI All-Rounders (GM) </summary><br>
+
+| Rank | ODI Player | Best Rating | Date |
+| ---: | :--- | ---: | ---: |
+| 1 | Kapil Dev (IND) | 794 | 1985-03-22 |
+| 2 | Greg Chappell (AUS) | 754 | 1982-01-17 |
+| 3 | Andrew Flintoff (ENG) | 737 | 2004-09-18 |
+| 4 | Viv Richards (WI) | 729 | 1985-04-17 |
+| 5 | Lance Klusener (SA) | 722 | 1999-06-05 |
+| 6 | Chris Gayle (WI) | 713 | 2003-11-30 |
+| 7 | Jacques Kallis (SA) | 711 | 2001-05-09 |
+| 8 | Steve Waugh (AUS) | 708 | 1988-01-19 |
+| 9 | Shaun Pollock (SA) | 703 | 2008-02-03 |
+| 10 | Imran Khan (PAK) | 693 | 1982-06-20 |
+  </details>
+  * <details><summary> Best-Ever T20I All-Rounders (GM) </summary><br>
+
+| Rank | T20I Player | Best Rating | Date |
+| ---: | :--- | ---: | ---: |
+| 1 | Shane Watson (AUS) | 746 | 2012-09-30 |
+| 2 | Mohammad Hafeez (PAK) | 663 | 2013-12-11 |
+| 3 | Shahid Afridi (PAK) | 642 | 2009-11-13 |
+| 4 | Shakib Al Hasan (BAN) | 639 | 2015-04-24 |
+| 5 | Glenn Maxwell (AUS) | 630 | 2019-10-27 |
+| 6 | Yuvraj Singh (IND) | 602 | 2013-10-10 |
+| 7 | Sanath Jayasuriya (SL) | 601 | 2010-04-30 |
+| 8 | Mohammad Nabi (AFG) | 595 | 2019-09-15 |
+| 9 | David Hussey (AUS) | 591 | 2012-02-03 |
+| 10 | Marlon Samuels (WI) | 566 | 2014-03-03 |
+  </details>
+</details>
+
+> **Table 5.4**: The Best-ever Ratings for Test, ODI and T20I players according to the GM formula.
+
+> We note that apart from a couple of reorderings at very close ratings, these are the same list of best-ever all-rounders in each format as we get with the current formula, but with ratings more representative of each player’s individual batting and bowling ratings at the time.
+
