@@ -30,6 +30,8 @@ The ICC does not disclose the algorithms used for calculating players’ ratings
 * A rating of 500 or more is considered a “good, solid rating”, 750 or more usually means “world top 10”, and 900 or more is a “supreme   achievement”.
   > These aren’t our opinions. We are summarising and quoting from what’s written on the official website.
 
+-------------
+
 # Our Dataset
 We do not have any details about the rating algorithm, so we cannot rebuild current or historical ratings data ourselves.
 > Let’s assume that there is a complex set of calculations involved that are backed by strong statistical methods, and that the ratings are calculated and published accurately and in good faith.
@@ -159,6 +161,8 @@ In addition to graphs, we will use some basic terms from the field of statistics
 > Every attempt has been made to use simple language where possible. However, some prior knowledge of basic statistics and reading graphs will help in fully understanding this report.
 
 With all this understood, let’s dive right in. This is going to be a long read, so sit back and relax with a cup of tea 🍵.
+
+-----------------------------------
 
 # Chapter 1: It's Lonely at the Top
 
@@ -355,6 +359,8 @@ In summary:
 * T20I rating thresholds at both ranks are lower than those for Test cricket and ODIs.
 * Bowling ratings thresholds are lower than batting ratings across formats. They are especially low for T20I and ODI bowlers.
 * In 2008, there was a possible change in algorithm for ODI bowlers' ratings, which resulted in lower top ratings for them in subsequent years.
+
+----------------------------
 
 # Chapter 2: Far from Normal
 
