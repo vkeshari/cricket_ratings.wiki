@@ -114,7 +114,7 @@ Graphs that only cover past time periods will only come in those formats that we
 > [!TIP]
 > Some wide-format graphs may not render in a legible size on smartphones. It is recommended to read this report on a computer or tablet.
 
-The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days for each decade, we have plotted the total days for every year on a bar chart. This graph comes in 3 variations: one each for Test cricket, ODIs and T20s.
+The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days for each decade, we have plotted the total days for every year on a bar chart. This graph comes in 3 variations: one each for Test cricket, ODIs and T20Is.
 
 ### Figure 0.1
 
@@ -748,8 +748,8 @@ This is the same histogram that we saw in figures 2.2 and 2.3, with the followin
 * The percentile fractions also move all over the ratings scale.
   > When we look at the graph of distribution of percentile fractions across years similar to figure 2.4 above (we don’t show it here), we notice that there is a huge overlap between pf50, pf75 and pf90 values.
 * Once again, we notice the abrupt shift to the left (towards lower ratings) for ODI bowlers during 2008-09.
-* The distribution for T20 bowlers is almost fully concentrated in the left for every year.
-  > This again reinforces our earlier observation that T20 bowlers (together with ODI bowlers after 2008) are rated unfairly and never have a chance of matching the ratings of the best batsmen.
+* The distribution for T20I bowlers is almost fully concentrated in the left for every year.
+  > This again reinforces our earlier observation that T20I bowlers (together with ODI bowlers after 2008) are rated unfairly and never have a chance of matching the ratings of the best batsmen.
 
 In summary, we did not find any consistent pattern in the distribution of ratings in the 500-1000 range, except that they generally follow a decreasing trend. We noticed once again that limited-overs bowlers since 2008 do not achieve high ratings like batsmen do.
 
@@ -834,13 +834,13 @@ This is the same type of interval graph as figure 2.5, with the following differ
   * There is a large number of outliers (wider black lines outside grey intervals) for ODI bowlers.
     > This may partly be due to the above reason and partly due to a large number of ODI bowlers with high ratings in the early years of ODIs (see years 1983-87 in figure 1.3).
 * T20Is
-  * All intervals are wider for batsmen and narrower for bowlers in T20Is. In fact, T20 bowlers seem to have the narrowest middle 50% and 80% intervals among all six graphs.
-    > This means that the average yearly distribution for T20 bowlers is the most consistent, though a short span of only 14 years might explain away the consistency.
+  * All intervals are wider for batsmen and narrower for bowlers in T20Is. In fact, T20I bowlers seem to have the narrowest middle 50% and 80% intervals among all six graphs.
+    > This means that the average yearly distribution for T20I bowlers is the most consistent, though a short span of only 14 years might explain away the consistency.
   * T20I bowlers have the steepest curve of all six graphs. The average at rating threshold 700, for example, is only 8. Even the right edge of the 80% interval at 660 is only 20.
     > At the same time, no T20I bowler has ever had a rating above 860, also the lowest among all six graphs.
   * T20I batsmen have wide 80% intervals, as well as averages outside the 50% interval for rating thresholds 680-720.
     > This indicates a short period of higher yearly average ratings than usual, likely during 2022-24. However, we consider this an artefact due to the short 14-year span of T20I ratings.
-  * Both T20 graphs also show a point of inflection (the curve of averages is convex on one side and concave on the other around rating threshold 600 ~ 620).
+  * Both T20I graphs also show a point of inflection (the curve of averages is convex on one side and concave on the other around rating threshold 600 ~ 620).
     > We attribute this anomaly to the short span of T20Is as well.
 
 In summary, all six graphs follow different trends.
@@ -861,6 +861,8 @@ In summary, all six graphs follow different trends.
 > We tried fitting many other distributions to the data on both the full range of ratings in figures 2.2 and 2.3, and the 500-1000 range here. Many distributions from beta to gamma to lognormal to half-logistic fit graphs from different years and all with similar Kolmogorov-Smirnov test statistic, but we did not find a clear winner that can fit the graphs from most years.
 >
 > We conclude that the ratings, while they clearly follow a decreasing trend, do not follow any particular distribution.
+
+-----------------------------------
 
 # Chapter 4: Big Gains, Small Drops
 
