@@ -158,10 +158,7 @@ In addition to graphs, we will use some basic terms from the field of statistics
 > [!NOTE]
 > Every attempt has been made to use simple language where possible. However, some prior knowledge of basic statistics and reading graphs will help in fully understanding this report.
 
-With all this understood, let’s dive right in.
-
-> [!TIP]
-> This is going to be a long read, so sit back and relax with a cup of tea 🍵.
+With all this understood, let’s dive right in. This is going to be a long read, so sit back and relax with a cup of tea 🍵.
 
 # Chapter 1: It's Lonely at the Top
 
@@ -225,7 +222,8 @@ How many players have had a 500+ rating throughout history? Take a look at Figur
   * Unlike Test cricket, we don’t see a 60% ratio between the number of batsmen and bowlers with ratings above 500.
 * T20Is
   * Player counts above a rating of 500 stabilised around 2010-2012.
-  * Both batsmen and bowlers have similar player counts above a rating of 500: about 25 ~ 30 up to 2015 and 35 ~ 40 after 2015. These numbers haven’t changed much in recent years even though about 70+ teams have been playing enough T20 internationals since 2019 to feature in ICC’s official team rankings.
+  * Both batsmen and bowlers have similar player counts above a rating of 500: about 25 ~ 30 up to 2015 and 35 ~ 40 after 2015.
+    > These numbers haven’t changed much in recent years even though about 70+ teams have been playing enough T20 internationals since 2019 to feature in ICC’s official team rankings.
 
 In summary, the number of players with a “good, solid rating” of 500 is not consistent across formats. It has grown over time as expected, but even in recent years we see a wide range between batting and bowling and across formats. Here is a summary for recent years:
 
@@ -275,8 +273,8 @@ These graphs are similar to those in figure 1.1, except for the rating threshold
 #### Observations
 * Test cricket
   * There have been about 10 test batsmen above a rating of 750 on most days since the 2000s, but there were only 3-5 on average for the majority of years during 1950-2000.
-  * About 10 test bowlers have had a rating above 750 on most days since 2015, but only about 5 did for most of the years during 1950-2015. 
-  * Between 1-2 test batsmen frequently breach the 900 mark. 1-2 test bowlers have breached the 900 mark on several occasions, and more of them seem to be doing it in recent years.
+  * About 10 test bowlers have had a rating above 750 on most days since 2015, but only about 5 on average did for most of the years during 1950-2015. 
+  * Between 1-3 test batsmen frequently breach the 900 mark. 1-2 test bowlers have breached the 900 mark on several occasions, and more of them seem to be doing it in recent years.
 * ODIs
   * There were 10 or more ODI batsmen above a rating of 750 during 2017-2021, but on most other days throughout history only 4-8 ODI batsmen on average had a rating above 750.
   * Only 3-5 ODI bowlers have a rating above 750 on most days up to 2008. Since 2008, it has been so rare that a rating of 750 by itself can be considered a “supreme achievement”.
@@ -285,7 +283,7 @@ These graphs are similar to those in figure 1.1, except for the rating threshold
   * Only 4 T20I batsmen on average have a rating above 750. T20I batsmen have breached the 900 mark on only 3 occasions.
   * Only 1-2 T20I bowlers on average have a rating above 750. No T20I bowler has had a rating above 750 since mid-2022. No T20I bowler has ever had a rating above 900.
 
-In summary, we find the ICC’s claim that a 750+ rating is “usually world top 10” to be incorrect for most years that cricket has been played. It certainly holds true for test cricket in recent years, but in all other formats today and in all formats throughout history there have been far fewer players with a rating above 750. Limited-overs bowlers in particular hardly ever have a 750+ rating. The “supreme achievement” of a 900+ rating is only supreme for Test batsmen and bowlers, and ODI batsmen. For everyone else, it is more of an “impossible achievement”.
+In summary, we find the ICC’s claim that a 750+ rating is “usually world top 10” to be incorrect for most years that cricket has been played. It certainly holds true for test cricket in recent years, but in all other formats today and in all formats throughout history there have been far fewer players with ratings above 750. Limited-overs bowlers in particular hardly ever have a 750+ rating. The “supreme achievement” of a 900+ rating is only supreme in Test cricket and for ODI batsmen. For everyone else, it is more of an “impossible achievement”.
 
 Here is a summary for recent years:
 
@@ -303,7 +301,8 @@ So what rating threshold actually makes a top 10 player? Or top 5? Or the top pl
 <details><summary> About this Figure </summary><br>
 
 * Similar to figures 1.1 and 1.2, the horizontal axis (bottom scale) represents time.
-* The vertical axis (left scale) represents the player rating for whoever has the 1st, 5th and 10th ranks on each date. Note that this scale starts at 500 because we are only looking at the ratings of highly ranked players.
+* The vertical axis (left scale) represents the player rating for whoever has the 1st, 5th and 10th ranks on each date.
+  > Note that this scale starts at 500 because we are only looking at the ratings of highly ranked players.
   * The top line in blue is the rating of the top-ranked player, or the player with the highest rating on each day.
   * The pink-red line in the middle is the rating of the player ranked 5th on each day.
   * The orange-yellowish line at the bottom is the rating of the player ranked 10th on each day.
@@ -347,13 +346,15 @@ So what rating threshold actually makes a top 10 player? Or top 5? Or the top pl
   | T20I | Batting | 650 | 725 |
   | T20I | Bowling | 650 | 675 |
 
-* We see a drop in ratings for all three ranks of ODI bowlers around 2008, similar to that in figure 1.2. The top rating dropped from 850+ to ~750, along with corresponding drops in Ranks 5 and 10, and these ratings have stayed there since then. Did the ICC make an unannounced change in the way they calculate ODI bowlers rating in 2008 that made it harder to get ratings at the top end of the rating scale?
-* Similarly, we see an increase in Test batting ratings in the years 1994-2008, and a temporary drop in ODI batting ratings during 2002-2010. However, these are more gradual changes that might be explained by the changing balance between bat and bowl in international cricket.
+* We see a drop in ratings for all three ranks of ODI bowlers around 2008, similar to that in figure 1.2. The top rating dropped from 850+ to ~750, along with corresponding drops in Ranks 5 and 10, and these ratings have stayed there since then.
+  > Did the ICC make an unannounced change in the way they calculate ODI bowlers' ratings in 2008? The change seems to have made it harder for ODI bowlers to get ratings at the top end of the rating scale.
+* Similarly, we see an increase in Test batting ratings during 1994-2008, and a temporary drop in top ODI batting ratings during 2002-2010. However, these are more gradual changes.
+  > These might be explained by the changing balance between bat and bowl in international cricket.
 
 In summary:
 * T20I rating thresholds at both ranks are lower than those for Test cricket and ODIs.
 * Bowling ratings thresholds are lower than batting ratings across formats. They are especially low for T20I and ODI bowlers.
-* In 2008, something strange happened to how ODI bowling ratings were calculated.
+* In 2008, a possible change in algorithm ODI bowling ratings resulted in lower ratings for them in subsequent years.
 
 # Chapter 2: Far from Normal
 
