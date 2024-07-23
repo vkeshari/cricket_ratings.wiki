@@ -5,7 +5,9 @@
 The ICC maintains and publishes a list of batting, bowling and all-rounder rankings for each format on their [Rankings Website](https://www.icc-cricket.com/rankings). Players are assigned ratings on a scale of 0 to 1000 based on their recent performances, and then ranked in decreasing order of rating. These ratings (and therefore rankings) are updated regularly: usually at least once a week per format when international cricket is played in that format. At any given time, the top 100 ranked batsmen, bowlers and all-rounders and their ratings in each format can be viewed on the rankings website.
 
 > [!NOTE]
-> Note that player rankings are independent from team rankings, which are also published by the ICC on the same website. Team rankings are used to determine qualification for certain tournaments including World Cups. We will only cover player rankings in this report.
+> Note that player rankings are independent from team rankings, which are also published by the ICC on the same website. Team rankings are used to determine qualification for certain tournaments including World Cups.
+>
+> We will only cover player rankings in this report.
 
 ## Why Analyse Player Rankings?
 
@@ -43,15 +45,17 @@ Our dataset contains ratings for each format on every day in the following time 
 
 ## Data Limitations
 We would like to point out the following limitations of our dataset:
-* We don’t have data for inning-by-inning r-scores for players, but only for the ratings as they appear in the charts after the “sophisticated moving average” of r-scores has been calculated. Therefore, we cannot do any analysis on the distribution of r-scores assigned to individual innings.
+* We don’t have data for inning-by-inning r-scores for players, but only for the ratings as they appear in the charts after the “sophisticated moving average” of r-scores has been calculated.
+  > This means that we cannot do any analysis on the distribution of r-scores assigned to individual innings.
 * We only have ratings for the top 100 batsmen and bowlers on any given date. If there were more than 100 players playing in a format on any date, we are missing data at the lower end of the rating scale.
   > For ODIs and T20Is, this means that most of our analyses will be restricted to players with ratings higher than 500. For Test cricket, it depends on the decade. More on this later.
-* Since we only have daily ratings data, we may not have data on match-by-match changes during periods when a lot of cricket was played, for example during a World Cup or when more than one concurrent international series were going on. However, we will be doing aggregate analysis on long time periods (one year or longer), so this should not be an issue for us.
+* Since we only have daily ratings data, we may not have data on match-by-match changes during periods when a lot of cricket was played, for example during a World Cup or when more than one concurrent international series were going on.
+  > This is not an issue for us since we will be doing aggregate analysis on long time periods (one year or longer).
 
 ## Understanding the Data
 We have a large dataset spanning 124 years. Let us trim it down to only the useful bits first.
 
-First, we remove those dates when there was no change in ratings per format, i.e., no international games were played in that format or the ratings weren’t updated on those days for other reasons. Table 0.1 below shows the total number of days remaining per decade in each format. This is also quite a good indication of how much cricket was played in each format over time.
+First, we remove those dates when there was no change in ratings per format, that is, no international games were played in that format or the ratings weren’t updated on those days for other reasons. Table 0.1 below shows the total number of days remaining per decade in each format.
 
 ### Table 0.1
 <details>
@@ -93,7 +97,7 @@ Next, we remove all players that have a rating of zero from each day’s ratings
 | T20I | Bowling | 114 351 |
 </details>
 
-> **Table 0.2**: Total data points by Format (Test, ODI, T20I) and type (Batting, Bowling).
+> **Table 0.2**: Total data points by Format (Test, ODI, T20I) and Type (Batting, Bowling).
 
 > [!IMPORTANT]
 > Unless stated otherwise, all analyses in future sections will only be on this reduced dataset. For example, if we say "average rating over all days of the year for all active players" we are taking the average over only those days where a rating change took place and for only those players who had a rating above zero on the respective days.
@@ -116,7 +120,7 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 
   * On the horizontal axis (bottom scale) is time. There is one green bar for every year.
   * On the vertical axis (left scale) is the number of days when there was a change in ratings. The taller a bar, the more days in that year had a change in ratings.
-    > The height of bars should approximately match the total number of games played in each year, assuming that the ratings were updated after every match and no two matches ended on the same day.
+    > The height of bars should approximately match the total number of games played in each year, assuming that no two matches ended on the same day, and at least one player involved had a top 100 rank.
 </details>
 
 <details><summary> View Figure 0.1 </summary><br>
@@ -141,17 +145,23 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
   > This can be explained by more teams gaining full member status over the years and more frequent international tours since the advent of air travel.
 * Test cricket peaked in 2002, and ODIs in 2023.
 * 1970 and 2020 were the worst years for Test cricket, and 2018 and 2020 wwere the worst for ODIs.
-  > We will also skip the year 2020 in most of our longer-term analysis.
+  > We will skip the year 2020 in most of our longer-period analyses.
+
+> [!TIP]
+> Collapse the figures after you are done with them. There are 90+ total graphs in this report and they will clutter the page if not collapsed.
 
 ## What to expect
 In each section and subsection below, you will see graphs and their accompanying explanations similar to figure 0.1 above. This will be followed by observations that we made from the graph, and any conclusions depending on what we were looking for in the graph.
 
-In addition to graphs, we will use some basic terms from the field of statistics to talk about the data, e.g., averages, medians, percentiles, quartiles, distributions, etc.
+In addition to graphs, we will use some basic terms from the field of statistics to talk about the data, for example: averages, medians, percentiles, quartiles, distributions, etc.
 
 > [!NOTE]
-> Every attempt has been made to use simple language where possible. However, some prior knowledge of basic statistics and reading graphs will help in fully understanding this analysis.
+> Every attempt has been made to use simple language where possible. However, some prior knowledge of basic statistics and reading graphs will help in fully understanding this report.
 
-With all this understood, let’s dive right in. This is going to be a long read, so sit back and relax with a cup of tea 🍵.
+With all this understood, let’s dive right in.
+
+> [!TIP]
+> This is going to be a long read, so sit back and relax with a cup of tea 🍵.
 
 # Chapter 1: It's Lonely at the Top
 
