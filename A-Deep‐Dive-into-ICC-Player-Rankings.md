@@ -558,7 +558,7 @@ We see that the graphs for each decade look very similar
 In summary, we find that the averaged distribution of ratings looks similar in every decade and follows a similar decreasing trend. The percentiles appear in the same vicinity in each decade but have a wide range across decades.
 
 ## Where are the Percentiles Located?
-We saw in figure 2.3 above that the percentiles appear in similar spots in each decade. Let’s get a more accurate value for each percentile now. Since more Test cricket was played after 1950 compared to the 1930s (see figure 0.1), we can now look at yearly averages instead of decadal.
+We saw in figure 2.3 above that the percentiles appear in similar spots in each decade. Let us now get a more accurate value for each percentile. Since more Test cricket was played after 1950 compared to the 1930s (see figure 0.1), we can look at yearly averages instead of decadal.
 
 Figure 2.4 below shows the distribution of various percentiles on yearly averaged data for 40 years from 1952 to 1992.
 
@@ -575,8 +575,8 @@ This is a new kind of histogram.
 * On the vertical axis (left scale) is the number of years out of 40 total years when the p50 rating was in the rating range of each interval.
 * For each percentile, the average rating out of 40 years is shown above in text, along with a confidence interval.
   > The confidence interval is one standard deviation around the average, written as “average +/- std”).
-* There is small overlap between histograms. Both p75 and p90 values were in the 550-600 rating interval, for 4 and 1 year(s) out of 40 respectively.
-  > Note though that they didn’t appear in this interval in the same year. Each of these 5 occurences were in some year out of 40 years.
+* There is a small overlap between histograms. Both p75 and p90 values were in the 550-600 rating interval, for 4 and 1 year(s) out of 40 respectively.
+  > Note though that they didn’t appear in this interval in the same year. These 5 occurences were each in some distinct year during the 40 year period.
 </details>
 
 <details><summary> View Figure 2.4 </summary><br>
@@ -626,7 +626,7 @@ This is an interval graph, sometimes also called a boxplot.
   * Similarly, the grey interval covers the middle 80% (p10 to p90) range of yearly averages.
     > In other words: The yearly average percentage of players above this rating threshold was between the numbers on the bottom scale covered by the grey bar for 4 out of 5 years.
   * Finally, the black line with red dots covers the full range of yearly averages.
-    > In other words: The yearly average percentage of players above this rating threshold was between the numbers on the bottom scale covered by the black line for every year. The red dots are the minimum and maximum yearly percentages among the 40 years covered.
+    > In other words: The yearly average percentage of players above this rating threshold was between the numbers on the bottom scale covered by the black line for every year. The red dots are the minimum and maximum yearly average percentages among the 40 years covered.
 
 * Visualisation quirks
   * If one or both ends of the grey scale do not appear it means that it is the same value as the corresponding green bar.
@@ -645,7 +645,7 @@ This is an interval graph, sometimes also called a boxplot.
 
 > **Figure 2.5**: Average yearly no. of players above rating thresholds for Test Bowlers between 1952 and 1992.
 >
-> The following statistics on yearly averages are shown: Average of yearly averages (blue cross), 50% and 80% middle intervals of sorted yearly averages (green and grey bars respectively) and full range of yearly averages (black lines with red dots).
+> The following statistics on yearly average percentages are shown: Average of yearly averages (blue cross), 50% and 80% middle intervals of sorted yearly averages (green and grey bars respectively) and full range of yearly averages (black lines with red dots).
 
 #### Observations
 There is a lot of information on this graph. For example, at Rating threshold 100 we can see the following:
@@ -654,20 +654,20 @@ There is a lot of information on this graph. For example, at Rating threshold 10
 * In 4 out of 5 years, 63% - 74%, and across all years, 61% - 78%.
 
 We make the following observations:
-* Only 79% of players on average have a rating above 50. The black line ends at 87%, so at least 13% of all players have a rating below 50 in every year.
+* Only 79% of players on average have a rating above 50, and the other 21% below 50. The black line ends at 87%, so at least 13% of all players have a rating below 50 in every year.
   > A reminder that we are excluding players with zero ratings, so these are players with ratings between 1 and 50.
-* We noted in figure 2.4 above that a rating of ~260 might be in the top 50% of players. We can now make more accurate statements about the top 50% of players:
-  * A rating of 150 is guaranteed to be in the top 50% of that year’s average
-    > The black line is completely to the right of 50%.
-  * A rating of 200 is in the top 49% in 4 out of 5 years
-    > The grey interval starts at 49%.
-  * A rating of 250 is in the top 50% in 1 out of 4 years
-    > The green interval ends at 50%.
-  * We also note that a rating of 250 is in the top 49% on average across all years.
-* On average, a rating of 500 has 23% of players above it, and up to 28% in 4 out of 5 years.
-  >This is important for us because all further analysis will only be in the top half of the rating range (500 - 1000) and it is good to know that we will likely be looking at roughly the top one-fourth of players going forward.
+* We noted in figure 2.4 above that a rating of ~260+ might be in the top 50% of players. We can now make more accurate statements about the top 50% of players:
+  * A rating of 300 is guaranteed to be in the top 52% of that year’s average ratings.
+    > The black line at threshold 300 is completely to the left of 52%.
+  * A rating of 250 is in the top 50% in 3 out of 4 years.
+    > The green interval at threshold 250 ends at 50%.
+  * A rating of 200 is in the top 49% in only 1 out of 10 years, and in the top 51% in 1 out of 4 years.
+    > The starts of the gray and green intervals at threshold 200 are at 49% and 51% respectively.
+  * We also note that a rating of 250 is in the top 48% on average across all years.
+* On average, a rating of 500 has 23% of players above it, and more than 28% in 4 out of 5 years.
+  > This is important for us because all analysis in Chapter 3 will only be on the top half of the rating range (500 - 1000) and it is good to know that we will likely be looking at roughly the top one-fourth of players.
 * The intervals become tighter as we move to higher rating thresholds. At 750, for example, the average percentage of players is 6 with 80% interval of 3-10.
-  > We can therefore say with reasonable confidence that a player with rating 750 is likely to be at least in the top 10% of all players. Also, since the black line does not start at zero, there is at least one player above rating 750 in all 40 years. This is not true for higher rating thresholds.
+  > We can therefore say with reasonable confidence that a player with rating 750 is likely to be at least in the top 10% of all players. Also, since the black line does not start at zero, there is at least one player above rating 750 in all 40 years. This is not true for any higher rating thresholds.
 
 > [!NOTE]
 > A reminder that all these values have been derived from test bowlers’ ratings between 1952-1992 so they will not generalise to all types and formats and in years outside of this time period, but these are the best estimates we could get with our dataset.
