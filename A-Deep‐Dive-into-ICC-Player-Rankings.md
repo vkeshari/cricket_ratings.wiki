@@ -1443,7 +1443,7 @@ Take a look at figure 6.3 below.
 The first graph shows the distribution of percentiles on the original yearly average rating distributions, while the second shows it on the their rescaled normal versions.
   * The intervals for these graphs are 50 wide each, similar to previous graphs.
 * The third graph shows percentiles on the same rescaled normal distribution as the second graph, but shows a different set of percentiles that better showcase properties of the normal distribution.
-  * The intervals in the third graph have also been made smaller to better show the tighter spread of percentiles.
+  * The intervals in the third graph have been made smaller to better show the tighter spread of percentiles. They are now only 20 wide each.
 </details>
 
 <details><summary> Show Figure 6.3 </summary><br>
@@ -1453,6 +1453,9 @@ The first graph shows the distribution of percentiles on the original yearly ave
     </details>
   * <details><summary> Test Bowlers: 1952-1992 (Rescaled) </summary><br>
       <img src="images/hist/percentiles/0_1000_50_1std_3Ps_RESC_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1952-1992 (Rescaled) (More Percentiles) </summary><br>
+      <img src="images/hist/percentiles/0_1000_20_1std_6Ps_RESC_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
     </details>
 </details>
 
