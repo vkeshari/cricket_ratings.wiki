@@ -366,14 +366,15 @@ In summary:
 
 With that warm-up round out of the way, let’s dive into our full dataset and see what the entire range of ratings looks like.
 
-When we started this study we went in with the assumption that the ratings would be more or less normally distributed (more players in the middle with mean at 500 and less on both sides around it), especially because the ICC had given interpretations of ratings above 500, 750 and 900 which we thought were based on standard deviations above the mean. This assumption was (very) incorrect. Let’s see what the rating distribution actually looks like.
+> When we started this study we went in with the assumption that the ratings would be more or less normally distributed (more players in the middle with mean at 500 and less on both sides around it), especially because the ICC had given interpretations of ratings above 500, 750 and 900 which we thought were based on standard deviations above the mean. This assumption was (very) incorrect.
 
 ## When can we study Rating Distributions?
-To study the full range of ratings, we are looking for periods of time with the following criteria:
+To study the full range of ratings, we are looking for periods of time with the following properties:
 * It was long enough (at least one decade),
 * Enough cricket was played (10 or more matches per year) during the period,
 * Enough players were playing international cricket (50+ batsmen and 30+ bowlers) during the period, and
-* Not more than 100 players with non-zero ratings were playing each day during the period (because we cannot build a full distribution without lower than 100th ranked players).
+* Not more than 100 players with non-zero ratings were playing each day during the period.
+  > We cannot build a full distribution without players ranked lower than 100.
 
 Take a look at figure 1.1 again. Only the blue line at the top this time.
 
@@ -408,14 +409,15 @@ Take a look at figure 1.1 again. Only the blue line at the top this time.
 No time period fits all our criteria for both ODI and T20I formats. There are always 100 or more players in these formats except during short periods at the very beginning of each format, which are all much shorter than a decade. We therefore cannot use ODI and T20I ratings for analysing the full distribution of ratings.
 
 For Test cricket, we make the following observations:
-* Not enough cricket was played in the 1900s, 1910s, 1920s and 1940s due to the two World Wars and because there were a small number of total teams (see figure 0.1). There were also less than 50 batsmen and 30 bowlers active in international cricket in those decades (see figure 1.1).
+* Not enough cricket was played in the 1900s, 1910s, 1920s and 1940s (see figure 0.1). There were also less than 50 batsmen and 30 bowlers active in international cricket in those decades (see figure 1.1).
 * The 1930s fits all our criteria for both batsmen and bowlers. There are about 60-95 batsmen and 45-60 bowlers active on all days during this period, and we have 85 total days of rating changes to aggregate over.
 * There were more than 100 test batsmen but less than 100 bowlers during 1950-1990, so those four decades fit our criteria for bowlers only.
-* There were more than 100 test batsmen and bowlers each after 1990, so those years don’t fit our criteria.
+* There were more than 100 test batsmen and bowlers each after 1992, so those years don’t fit our criteria.
 
 We have therefore identified the following decades to do our analysis:
 * The 1930s for test batsmen
 * The 1930s, 50s, 60s, 70s and 80s for test bowlers
+  > We will also be looking at the entire period of 1952-1992 for Test bowlers in some sectons.
 
 Let’s continue.
 
@@ -429,12 +431,17 @@ Figure 2.1 shows rating distributions of all 80 batsmen and 44 bowlers in test c
 <details><summary> About this Figure </summary><br>
 
 This is a histogram.
-* On the horizontal axis (bottom scale) are ratings, grouped into intervals of 100 each from left to right. So, the first interval contains all players with ratings 1-100, the second 101-200, and so on until the last one on the right would contain the absolute best players with ratings 901-1000 (if there were any).
-* On the vertical axis (left scale) is the number of players in each interval. The taller this bar for an interval, the more players have ratings in that interval.
-The three dotted lines represent percentiles in the data:
-  * p50 is the 50th percentile, or median. This is the middle value in the ratings. In other words, half the players have a lesser rating than p50 and the other half have a higher rating than p50.
-  * ( p75 is the 75th percentile, or the upper quartile. 3 out of 4 players have a rating below p75 and the other 1 out of 4 (the top 25%) have a rating above p75.
-  * p90 is the 90th percentile, or the top decile. 9 out of 10 players have a rating below p90 and the other 1 out of 10 (the top 10%) have a rating above p90.
+* On the horizontal axis (bottom scale) are ratings, grouped into intervals of 100 each from left to right.
+  > The first interval contains all players with ratings 1-100, the second 101-200, and so on until the last one on the right would contain the absolute best players with ratings 901-1000 (if there were any).
+* On the vertical axis (left scale) is the number of players in each interval.
+  > The taller the bar for an interval, the more players have ratings in that interval.
+* The three dotted lines represent percentiles in the data:
+  * p50 is the 50th percentile, or median.
+    > This is the middle value in the ratings. In other words, half of all players have a lesser rating than p50 and the other half have a higher rating than p50.
+  * p75 is the 75th percentile, or the upper quartile.
+    > 3 out of 4 players have a rating below p75 and the other 1 out of 4 (the top 25%) have a rating above p75.
+  * p90 is the 90th percentile, or the top decile.
+    > 9 out of 10 players have a rating below p90 and the other 1 out of 10 (the top 10%) have a rating above p90.
 * The total number of players is in the upper right corner.
 
 > We’ll be seeing a lot more histograms so make yourself familiar with it.
@@ -443,26 +450,22 @@ The three dotted lines represent percentiles in the data:
 <details><summary> View Figure 2.1 </summary><br>
 
   * <details><summary> Test Batsmen: 1930-01-01 </summary><br>
-      <img src="images/hist/singleday/0_1000_100_test_batting_1930_1.png" width = 540 height = 540>
+      <img src="images/hist/singleday/0_1000_100_3STATS_test_batting_1930_1.png" width = 540 height = 540>
     </details>
   * <details><summary> Test Bowlers: 1930-01-01 </summary><br>
-      <img src="images/hist/singleday/0_1000_100_test_bowling_1930_1.png" width = 540 height = 540>
+      <img src="images/hist/singleday/0_1000_100_3STATS_test_bowling_1930_1.png" width = 540 height = 540>
     </details>
 </details>
 
 > **Figure 2.1**: Distribution of Test cricket ratings on 1930-01-01.
 
 #### Observations
-We can now see that the ratings look nothing like a normal distribution. In fact, they seem to follow a decreasing trend. More than half the players have a rating below 200 for both batting and bowling (see p50), and only about 10% of players have ratings above 500 (see p90).
+We can now see that the ratings look nothing like a normal distribution. In fact, they follow a mostly decreasing trend. More than half the players have a rating below 195 and 140 for batting and bowling respectively (see p50), and only about 10% of players have ratings above 500 (see p90).
 
 However, these are just ratings for one day. Let us now aggregate these ratings over the entire decade (the 1930s).
 
 ## The 1930s
-We now take player counts in each rating interval on every date in the 1930s and plot the average histogram for the entire decade.
-
-A couple of points to note:
-* Similar to Table 0.1, we will only include dates when there was some change in the ratings so that the ratings distribution on each of these dates gets counted only once instead of on all subsequent days until the next date with a change.
-* We will normalise the total number of players to 100 for each of these dates, so that the average histogram has equal weight from each of these dates.
+We now take player counts in each rating interval on every date in the 1930s and plot the average histogram for the entire decade. We will normalise the total number of players to 100 for each of these dates, so that the average histogram has equal weight from each of these dates.
 
 Take a look at figure 2.2 below.
 
@@ -471,7 +474,8 @@ Take a look at figure 2.2 below.
 <details><summary> About this Figure </summary><br>
 
 This is the same histogram as figure 2.1, with the following changes:
-* Percentiles are now plotted at steps of 10. This is averaged interval data, so we can’t make more precise estimates about where those percentiles lie.
+* Percentiles are now plotted at steps of 10.
+  > This is averaged interval data, so we can’t make more precise estimates about where those percentiles lie.
 * The total number of players on each date has been normalised to 100 before averaging the counts for each interval over those dates.
   > Normalisation is just a fancy way of saying that if there were, say, 50 total players on a date, we counted each player twice on that date so that the graph thinks that there were a total of 100 players instead. If there were 40 players on another date, we counted each player 2.5 times on that date to make the total a 100. If there were 30 players, each player 3.33 times. If there were 60 players, each player 1.67 times. And similarly for every date. The final averaged histogram, then, has equal contribution from each date and it also shows interval counts assuming a total of 100 players.
 </details>
@@ -489,14 +493,16 @@ This is the same histogram as figure 2.1, with the following changes:
 > **Figure 2.2**: Distribution of average Test cricket ratings in the 1930s (years 1930 to 1939).
 
 #### Observations
-* We can now see that the decreasing trend in the previous graph was not an anomaly for that date. There really are a lot more players at low ratings than there are at high ratings.
-* On first glance, the averaged counts for ratings seem to be following a geometric distribution (exponential distribution on the continuous scale). More on this later.
-* The distribution is flatter for batsmen than for bowlers, i.e., more bowlers have lower ratings and fewer bowlers have higher ratings.
-  * The median rating (p50) is about 180 ~ 210, or in other words, half of all players on average had a rating above this value in the 1930s.
-  * The upper quartile (p75) is about 360 ~ 380. Only one out of four players on average had a rating above this value in the 1930s.
-  * Higher percentiles start to diverge between batsmen and bowlers due to a flatter distribution for batsmen.
+* We can now see that the decreasing trend in the previous graph was not an anomaly for that date. There really are a lot more players at low ratings than at high ratings.
+  > On first glance, the averaged counts for ratings seem to be following a geometric distribution (exponential distribution on the continuous scale). More on this later.
+* The distribution is flatter for batsmen than for bowlers. More bowlers have lower ratings and fewer bowlers have higher ratings.
+  * The median rating (p50) is about ~200.
+    > In other words, half of all players on average had a rating above this value in the 1930s.
+  * The upper quartile (p75) is ~370.
+    > Only one out of four players on average had a rating above this value in the 1930s.
+  * p90 diverges between batsmen and bowlers due to a flatter distribution for batsmen.
 
-  > In case you are wondering, yes that fraction of one guy above 900 on the batting distribution is Don Bradman. In 1931, he reached a maximum rating of 960: the highest ever rating, batting or bowling, in any format.
+> In case you are wondering, yes that fraction of one guy above 900 on the batting distribution is Don Bradman. In 1931, he reached a maximum rating of 960: the highest ever rating, batting or bowling, in any format.
 
 In summary, the distribution follows a decreasing trend. It is flatter for batsmen than for bowlers. Median and upper quartiles appear at ratings of about ~200 and ~370 respectively.
 
@@ -512,7 +518,7 @@ Figure 2.3 below shows the distribution for bowlers during the four decades betw
 * This is the same graph as in figure 2.2 but only for bowlers.
 * The aggregated periods are the 1930s, 1950s, 1960s, 1970s and 1980s.
 
-> Note that even though the actual total number of bowlers went up during these decades as more countries started playing test cricket, each of our graphs is still normalised to 100 players similar to figure 2.2, so they can be compared to each other without making adjustments.
+> Note that even though the actual total number of bowlers went up during these decades as more countries started playing test cricket, each of our graphs is still normalised to 100 players similar to figure 2.2, so they can be compared to each other without making adjustments for total player count.
 </details>
 
 <details><summary> View Figure 2.3 </summary><br>
@@ -534,18 +540,18 @@ Figure 2.3 below shows the distribution for bowlers during the four decades betw
     </details>
 </details>
 
-> **Figure 2.3**: Distribution of average Test bowling ratings in the 1930s, 50s, 60s, 70s and 80s (average ratings during one decade each, e.g., during years 1950 to 1959).
+> **Figure 2.3**: Distribution of average Test bowling ratings in the 1930s, 50s, 60s, 70s and 80s (average ratings by decade).
 
 #### Observations
 We see that the graphs for each decade look very similar
 * The rating distribution follows a decreasing trend in every decade.
-  * The median (p50) is at an average rating of ~200 with range 180 ~ 240 during these decades.
-  * The upper quartile (p75) is at an average rating of ~420 with range 360 ~ 480.
-  * The top decile (p90) is at an average rating of ~640 with range 540 ~ 700.
+  * The median (p50) is at an average rating of ~220 with range 190 ~ 260 during these decades.
+  * The upper quartile (p75) is at an average rating of ~430 with range 370 ~ 500.
+  * The top decile (p90) is at an average rating of ~650 with range 550 ~ 720.
 * There is an odd bump in interval counts at around a rating of 300, that we also saw in the batting graph for the 1930s.
-  > We don’t know what causes this bump, but its presence in every graph is interesting. It might be due to an underlying quirk in the rating algorithm.
+  > We don’t know what causes this bump, but its presence in almost every graph is interesting. It might be due to an underlying quirk in the rating algorithm.
 
-In summary, we find that the averaged distribution of ratings looks similar in every decade and follows a similar decreasing trend, with various percentiles appearing at similar ratings in each decade.
+In summary, we find that the averaged distribution of ratings looks similar in every decade and follows a similar decreasing trend. The percentiles appear in the same vicinity in each decade but have a wide range across decades.
 
 ## Where are the Percentiles located?
 We saw in figure 2.3 above that the percentiles appear in similar spots in each decade. Let’s get a more accurate value for each percentile now. Since more Test cricket was played after 1950 compared to the 1930s (see figure 0.1), we can now look at yearly averages instead of decadal.
