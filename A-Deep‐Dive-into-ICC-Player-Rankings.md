@@ -701,7 +701,7 @@ Figure 3.1 below shows animated graphs of the distribution of yearly averaged ra
 <details><summary> About this Figure </summary><br>
 
 This is the same histogram that we saw in figures 2.2 and 2.3, with the following differences:
-* Each graph shows the average distribution of ratings by year, instead of by decade.
+* Each animated graph shows the average distribution of ratings by year, instead of by decade.
 * The horizontal axis (bottom scale) now starts at 500 instead of 0. The interval sizes are now 50 each.
   > The intervals are 501-550, 551-600, and so on up to 951-1000.
 * Instead of plotting the ratings at 50th, 75th and 90th percentiles, we now plot the fraction of rating on the scale of 500-1000 at each percentile. Let’s call these “percentile fractions”, and label the median, upper quartile and top decile values as pf50, pf75 and pf90 respectively.
@@ -710,8 +710,8 @@ This is the same histogram that we saw in figures 2.2 and 2.3, with the followin
   > We plot these only so that we can visually compare the distributions between years on the animated graph. The ratings at specific percentile fractions don't give us any statistical insights.
   >
   > Some examples of percentile fractions:
-  >  * Example 1: If the middle value is at a rating of 600, pf50 is (600-500)/(1000-500) or 0.2.
-  >  * Example 2: If the upper quartile is at a rating of 720, pf75 is (720-500)/(1000-500) or 0.44.
+  >  * Example 1: If the middle value is at a rating of 600, pf50 is $\frac{600-500}{1000-500} = 0.2$.
+  >  * Example 2: If the upper quartile is at a rating of 720, pf75 is $\frac{720-500}{1000-500} = 0.44$.
 
 > Note that we are still looking at averages over all days of a year in each graph, and the player counts are normalised to 100 as usual.
 </details>
@@ -746,7 +746,7 @@ This is the same histogram that we saw in figures 2.2 and 2.3, with the followin
 * There is a general decreasing trend in the 500-1000 ratings range, but it is less prominent than the one we saw on the full range of ratings in figures 2.2 and 2.3.
   > In some years, the distributions are almost flat.
 * The percentile fractions also move all over the ratings scale.
-  > When we look at the graph of distribution of percentiles across years similar to figure 2.4 above (we don’t show it here), we notice that there is a huge overlap between p50, p75 and p90 ratings.
+  > When we look at the graph of distribution of percentile fractions across years similar to figure 2.4 above (we don’t show it here), we notice that there is a huge overlap between pf50, pf75 and pf90 values.
 * Once again, we notice the abrupt shift to the left (towards lower ratings) for ODI bowlers during 2008-09.
 * The distribution for T20 bowlers is almost fully concentrated in the left for every year.
   > This again reinforces our earlier observation that T20 bowlers (together with ODI bowlers after 2008) are rated unfairly and never have a chance of matching the ratings of the best batsmen.
@@ -754,14 +754,14 @@ This is the same histogram that we saw in figures 2.2 and 2.3, with the followin
 In summary, we did not find any consistent pattern in the distribution of ratings in the 500-1000 range, except that they generally follow a decreasing trend. We noticed once again that limited-overs bowlers since 2008 do not achieve high ratings like batsmen do.
 
 ## Yearly Averages as Intervals
-Figure 3.2 below shows the same data as figure 3.1 above but aggregates the averages from all years into intervals on a single graph, similar to figure 2.5 above.
+Figure 3.2 below shows the same data as figure 3.1 above but aggregates the averages from all years into intervals on a single graph, similar to figure 2.5.
 
 ### Figure 3.2
 
 <details><summary> About this Figure </summary><br>
 
-This is the same type of interval graph as figure 2.5 above, with the following differences:
-* The vertical axis (left scale) now has Rating thresholds between 500 and 1000 in steps of 20.
+This is the same type of interval graph as figure 2.5, with the following differences:
+* The vertical axis (left scale) now has Rating thresholds between 500 and 1000 in increments of 20.
   > The top end of the scale is trimmed if no players have ever had a rating that high. For example, 980 never appears on the scale in any graph.
 * On the horizontal axis (bottom scale) is now the yearly average of the percentage of 500+ players that have a rating higher than the rating theshold on the left.
   > “500+ players” here means players with a rating above 500.
@@ -836,14 +836,15 @@ This is the same type of interval graph as figure 2.5 above, with the following 
 * T20Is
   * All intervals are wider for batsmen and narrower for bowlers in T20Is. In fact, T20 bowlers seem to have the narrowest middle 50% and 80% intervals among all six graphs.
     > This means that the average yearly distribution for T20 bowlers is the most consistent, though a short span of only 14 years might explain away the consistency.
-  * T20I bowlers have a steepest curve of all six graphs. The average at rating threshold 700, for example, is only 8. Even the right edge of the 80% interval at 660 is only 20.
+  * T20I bowlers have the steepest curve of all six graphs. The average at rating threshold 700, for example, is only 8. Even the right edge of the 80% interval at 660 is only 20.
     > At the same time, no T20I bowler has ever had a rating above 860, also the lowest among all six graphs.
-  * T20 batsmen have wide 80% intervals, as well as averages outside the 50% interval for rating thresholds 680-720.
+  * T20I batsmen have wide 80% intervals, as well as averages outside the 50% interval for rating thresholds 680-720.
     > This indicates a short period of higher yearly average ratings than usual, likely during 2022-24. However, we consider this an artefact due to the short 14-year span of T20I ratings.
   * Both T20 graphs also show a point of inflection (the curve of averages is convex on one side and concave on the other around rating threshold 600 ~ 620).
     > We attribute this anomaly to the short span of T20Is as well.
 
 In summary, all six graphs follow different trends.
+* Test batsmen and bowlers both have more players on average at very high (800+) ratings.
 * Test bowlers have had the most fair distribution of ratings across years (straight line of averages), but with the least consistency between years (wide intervals).
 * T20I bowlers have had the most consistency between years (narrow intervals), but the least fair distribution (steepest curve) overall.
 * Both Test and ODI batsmen have the most balanced rating distributions, with a slight decreasing trend (gentle curve of averages) and generally decent consistency (neither narrow nor wide intervals).
@@ -853,9 +854,9 @@ In summary, all six graphs follow different trends.
 
 ### A Note on Distributions
 > [!NOTE]
-> We had earlier noticed that the full range of ratings in figures 2.2 and 2.3 seemed to follow a geometric distribution (or exponential on the continuous scale). Since the geometric distribution is “memoryless”, we should have seen the same distribution on the 500-1000 range of ratings as well.
+> We had earlier noticed that the full range of ratings in figures 2.2 and 2.3 seemed to follow a geometric distribution (or exponential on the continuous scale). Since the geometric distribution is “memoryless”, we should have seen roughly the same distribution in the 500-1000 range of ratings as well.
 >
-> We do not see that distribution here in any format, even when we aggregate by decade or even over all days since 1901. We thereby conclude that the ratings do not follow a geometric distribution.
+> We do not see that distribution here in any format, even when we aggregate by decade or by multiple decades at a time. We thereby conclude that the ratings do not follow a geometric distribution.
 > 
 > We tried fitting many other distributions to the data on both the full range of ratings in figures 2.2 and 2.3, and the 500-1000 range here. Many distributions from beta to gamma to lognormal to half-logistic fit graphs from different years and all with similar Kolmogorov-Smirnov test statistic, but we did not find a clear winner that can fit the graphs from most years.
 >
