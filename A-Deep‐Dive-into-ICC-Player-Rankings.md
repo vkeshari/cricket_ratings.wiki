@@ -422,7 +422,9 @@ We have therefore identified the following decades to do our analysis:
 Let’s continue.
 
 ## How are the ratings distributed?
-Let’s go back in time to Test cricket in the 1930s. As mentioned above (and shown in figure 1.1), this is a great time period to look at the full range of ratings for both batting and bowling.
+Let’s go back in time to Test cricket in the 1930s.
+
+> As mentioned above (and shown in figure 1.1), this is a great time period to look at the full range of ratings for both batting and bowling.
 
 Figure 2.1 shows rating distributions of all 80 batsmen and 44 bowlers in test cricket on the first day of the decade (on 1930-01-01).
 
@@ -474,10 +476,10 @@ Take a look at figure 2.2 below.
 <details><summary> About this Figure </summary><br>
 
 This is the same histogram as figure 2.1, with the following changes:
-* Percentiles are now plotted at steps of 10.
+* Percentiles are now plotted at increments of 10.
   > This is averaged interval data, so we can’t make more precise estimates about where those percentiles lie.
 * The total number of players on each date has been normalised to 100 before averaging the counts for each interval over those dates.
-  > Normalisation is just a fancy way of saying that if there were, say, 50 total players on a date, we counted each player twice on that date so that the graph thinks that there were a total of 100 players instead. If there were 40 players on another date, we counted each player 2.5 times on that date to make the total a 100. If there were 30 players, each player 3.33 times. If there were 60 players, each player 1.67 times. And similarly for every date. The final averaged histogram, then, has equal contribution from each date and it also shows interval counts assuming a total of 100 players.
+  > Normalisation is just a fancy way of saying that if there were, say, 50 total players on a date, we counted each player twice on that date so that the graph thinks that there were a total of 100 players instead. If there were 40 players on another date, we counted each player 2.5 times on that date to make the total 100. If there were 30 players, each player 3.33 times. If there were 60 players, each player 1.67 times. And similarly for every date. The final averaged histogram, then, has equal contribution from each date and it also shows interval counts assuming a total of 100 players.
 </details>
 
 <details><summary> View Figure 2.2 </summary><br>
@@ -495,7 +497,7 @@ This is the same histogram as figure 2.1, with the following changes:
 #### Observations
 * We can now see that the decreasing trend in the previous graph was not an anomaly for that date. There really are a lot more players at low ratings than at high ratings.
   > On first glance, the averaged counts for ratings seem to be following a geometric distribution (exponential distribution on the continuous scale). More on this later.
-* The distribution is flatter for batsmen than for bowlers. More bowlers have lower ratings and fewer bowlers have higher ratings.
+* The distribution is flatter for batsmen than for bowlers, that is, more bowlers have lower ratings and fewer bowlers have higher ratings compared to batsmen.
   * The median rating (p50) is about ~200.
     > In other words, half of all players on average had a rating above this value in the 1930s.
   * The upper quartile (p75) is ~370.
@@ -504,18 +506,20 @@ This is the same histogram as figure 2.1, with the following changes:
 
 > In case you are wondering, yes that fraction of one guy above 900 on the batting distribution is Don Bradman. In 1931, he reached a maximum rating of 960: the highest ever rating, batting or bowling, in any format.
 
-In summary, the distribution follows a decreasing trend. It is flatter for batsmen than for bowlers. Median and upper quartiles appear at ratings of about ~200 and ~370 respectively.
+In summary, the distribution follows a decreasing trend. It is flatter for batsmen than for bowlers. The median and upper quartile appear at ratings of about ~200 and ~370 respectively.
 
 ## Test Bowling 1950-1990
 Let us now see if the same distribution appears for test bowlers in later decades (for decades when we have the full range of ratings).
 
-Figure 2.3 below shows the distribution for bowlers during the four decades between 1950 and 1990. The 1930s are also shown for comparison. We skip the 1940s due to World War 2.
+Figure 2.3 below shows the distribution for bowlers during the four decades between 1950 and 1990. The 1930s are also shown for comparison.
+
+> We skip the 1940s due to World War 2.
 
 ### Figure 2.3
 
 <details><summary> About this Figure </summary><br>
 
-* This is the same graph as in figure 2.2 but only for bowlers.
+* This is the same graph as figure 2.2 but only for bowlers.
 * The aggregated periods are the 1930s, 1950s, 1960s, 1970s and 1980s.
 
 > Note that even though the actual total number of bowlers went up during these decades as more countries started playing test cricket, each of our graphs is still normalised to 100 players similar to figure 2.2, so they can be compared to each other without making adjustments for total player count.
