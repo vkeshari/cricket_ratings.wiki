@@ -994,22 +994,22 @@ This is a heatmap. It shows the same data as figure 4.4, but split into years.
 <details><summary> Show Figure 4.5 </summary><br>
 
   * <details><summary> Test Batsmen </summary><br>
-      <img src="images/heatmap/singleday/PCT_LOG_test_batting_1901_2024.png" width = 960 height = 540>
+      <img src="images/heatmap/singledaychange/PCT_LOG_test_batting_1901_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Bowlers </summary><br>
-      <img src="images/heatmap/singleday/PCT_LOG_test_bowling_1901_2024.png" width = 960 height = 540>
+      <img src="images/heatmap/singledaychange/PCT_LOG_test_bowling_1901_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> ODI Batsmen </summary><br>
-      <img src="images/heatmap/singleday/PCT_LOG_odi_batting_1975_2024.png" width = 540 height = 540>
+      <img src="images/heatmap/singledaychange/PCT_LOG_odi_batting_1975_2024.png" width = 540 height = 540>
     </details>
   * <details><summary> ODI Bowlers </summary><br>
-      <img src="images/heatmap/singleday/PCT_LOG_odi_bowling_1975_2024.png" width = 540 height = 540>
+      <img src="images/heatmap/singledaychange/PCT_LOG_odi_bowling_1975_2024.png" width = 540 height = 540>
     </details>
   * <details><summary> T20I Batsmen </summary><br>
-      <img src="images/heatmap/singleday/PCT_LOG_t20_batting_2007_2024.png" width = 540 height = 540>
+      <img src="images/heatmap/singledaychange/PCT_LOG_t20_batting_2007_2024.png" width = 540 height = 540>
     </details>
   * <details><summary> T20I Bowlers </summary><br>
-      <img src="images/heatmap/singleday/PCT_LOG_t20_bowling_2007_2024.png" width = 540 height = 540>
+      <img src="images/heatmap/singledaychange/PCT_LOG_t20_bowling_2007_2024.png" width = 540 height = 540>
     </details>
 </details>
 
