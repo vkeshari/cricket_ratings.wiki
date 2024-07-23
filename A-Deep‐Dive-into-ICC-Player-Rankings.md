@@ -349,12 +349,12 @@ So what rating threshold actually makes a top 10 player? Or top 5? Or the top pl
 * We see a drop in ratings for all three ranks of ODI bowlers around 2008, similar to that in figure 1.2. The top rating dropped from 850+ to ~750, along with corresponding drops in Ranks 5 and 10, and these ratings have stayed there since then.
   > Did the ICC make an unannounced change in the way they calculate ODI bowlers' ratings in 2008? The change seems to have made it harder for ODI bowlers to get ratings at the top end of the rating scale.
 * Similarly, we see an increase in Test batting ratings during 1994-2008, and a temporary drop in top ODI batting ratings during 2002-2010. However, these are more gradual changes.
-  > These might be explained by the changing balance between bat and bowl in international cricket.
+  > These might be explained away by the changing balance between bat and bowl in international cricket.
 
 In summary:
 * T20I rating thresholds at both ranks are lower than those for Test cricket and ODIs.
 * Bowling ratings thresholds are lower than batting ratings across formats. They are especially low for T20I and ODI bowlers.
-* In 2008, a possible change in algorithm ODI bowling ratings resulted in lower ratings for them in subsequent years.
+* In 2008, there was a possible change in algorithm for ODI bowlers' ratings, which resulted in lower top ratings for them in subsequent years.
 
 # Chapter 2: Far from Normal
 
