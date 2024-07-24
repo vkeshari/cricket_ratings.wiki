@@ -1671,8 +1671,8 @@ Figure 6.4 below shows three graphs, one each for the regular and rescaled norma
 
 * The first graph is the same interval graph as figure 2.5.
 * The second graph has all the same parameters but with the underlying distribution rescaled to a normal distribution like in figure 6.2 above.
-* The third graph zooms into the top-left corner (500-1000 rating range and 0% ~ 50% range of players) of the second graph, with rating thresholds at steps of 20 each similar to the interval graphs we saw in figure 3.2.
-* The statistics represented by various intervals in all three graphs are the same as in earlier sections and are also shown in the legend on the upper right.
+* The third graph zooms into the top-left corner (500-1000 rating range and 0% ~ 50% range of players) of the second graph, with rating thresholds at steps of 20 each similar to the interval graphs that we saw in figure 3.2.
+* The statistics represented by various intervals in all three graphs are the same as in earlier sections, and are also shown in the legend on the upper right.
 </details>
 
 <details><summary> Show Figure 6.4 </summary><br>
@@ -1695,27 +1695,31 @@ Figure 6.4 below shows three graphs, one each for the regular and rescaled norma
 
 #### Observations
 We note the following in the first two graphs:
-* The intervals at each rating threshold are much tighter in the rescaled distribution, with even the black lines spanning only 11 percentage points at most.
-* The averages lie along a slight curve in the original graph, but on the rescaled graph they are on a mostly straight line in the middle which curves along the edges.
+* The intervals at each rating threshold are much tighter in the rescaled distribution. Even the black lines span only 11 percentage points at most, vs 20+ in the original graph.
+* The averages lie along a slight curve in the original graph, but on the rescaled graph they lie on a mostly straight line in the middle which curves along the edges.
   > Interestingly, they actually curve in the opposite direction of what a cumulative distribution function for a normal distribution would in the bottom right, but it only really impacts the lower end of ratings so it doesn’t concern us much.
-* We notice that all players in the rescaled graph have ratings above 150, and 98% on average have a rating above 200. This is similar to what we saw in the distribution in figure 6.1 above.
-* On average, 49% of players have ratings above 500, with even the 80% interval confined between 47% and 51%, allowing us to make the claim that a player with rating 500 is almost guaranteed to be in the top 50% of players.
+* We notice that all players in the rescaled graph have ratings above 150, and 98% on average have a rating above 200.
+  > This is similar to what we saw in the distribution in figure 6.1 above.
+* On average, 49% of players have ratings above 500, with even the 80% interval confined between 47% and 51%.
+  > This allows us to claim that a player with rating 500 is almost guaranteed to be in the top 50% of players.
 
 We note the following in the third graph (zoomed into 500-1000 on the second graph)
 * At the top end, we see that there was at least one player with a rating above 900 in some year, which establishes 900 as a “legendary achievement”.
-* On average, a player above 860 is in the top 1% of all players, with a rating of 880 guaranteeing it.
-* On average, a player above 820 is in the top 5% of all players, and a rating of 840 is in the top 5% in 4 out of 5 years.
-* At a rating of 800, a player is in the top 10% in almost every year.
-* A rating of 780 is in the top 10% of players on average, and in the 8-12% range in 4 out of 5 years.
-* A rating of 720 is in the top 19% of players on average, in the top 20% in half of all years, and in the 17-22% range in 4 out of 5 years.
-* At rating 700, players are guaranteed to be in the top 25%. The average rating threshold for the top 25% is somewhere between 660 and 680, matching the 668 rating for p75 we saw in figure 6.3 above.
+* On average, a player with a 860+ rating is in the top 1% of all players, with a rating of 880 guaranteeing it.
+* On average, a player with a 820+ is in the top 5% of all players, and with 840+ in the top 5% in 9 out of 10 years.
+* At 780+, a player is in the top 10% of players on average, and in the 8-12% range in 4 out of 5 years. At 800+, a player is in the top 10% in almost every year.
+* At 720+, a player is in the top 19% of players on average, in the top 20% in 3 out of 4 years, and in the 15-22% range in 4 out of 5 years.
+* At 700+, a player is guaranteed to be in the top 25%. The average rating threshold for the top 25% is somewhere between 660 and 680, matching the 668 rating for p75 we saw in figure 6.3 above.
 
 In summary, we see that the rescaled distribution gives us a deterministic interpretation of players’ ratings, while allowing exceptional players to stand out.
 
 In addition, since each years’ rating distribution is being individually rescaled, it transforms the rating scale from an absolute one to a relative one on a yearly basis. This solves three issues we saw in earlier sections:
-* Players across generations are now rated in comparison to their contemporaries at all times. Even if the nature of the game changes over time, a rating of 500 will always put players in the top 50% and 800 will always put players in the top 10%, and similarly other ratings.
-* If there is a sudden change in the rating algorithm, like we are pretty sure there was for ODI bowlers in 2008-09, ratings are still rescaled to the full 0-1000 range and follow a normal distribution. This allows us to compare an ODI bowler from 1998 to one from 2018, something we cannot do now.
-* Since ratings for batsmen, bowlers and all-rounders in all three formats now have the same distribution, players can be cross-compared in an objective way. It also now helps us identify, for example, a player-of-the-year and the best players of all time across formats.
+* Players across generations are now rated in comparison to their contemporaries at all times.
+  > Even if the nature of the game changes over time, a 500+ will always put players in the top 50%, an 800+ will always put players in the top 10%, and similarly for other ratings.
+* If there is a sudden change in the rating algorithm, like we are pretty sure there was for ODI bowlers in 2008-09, ratings are still rescaled to the full 0-1000 range and follow a normal distribution.
+  > This allows us to compare an ODI bowler from 1998 to one from 2018, something we cannot do now.
+* Since ratings for batsmen, bowlers and all-rounders in all three formats now have the same distribution, players can be cross-compared in an objective way.
+  > It also now helps us identify, for example, a player-of-the-year and the best players of all time across formats.
 
 ## The New Normal?
 In chapter 1, we investigated the ICC’s claims about the meanings of ratings of 500, 750 and 900. We found all of them to be inconsistent and mostly incorrect.
@@ -1726,7 +1730,7 @@ However, we have barely scratched the surface here. We would like to point the f
 * We have only looked at a small window of 1952-1992 and only for test bowlers.
 * We only have visibility into the list of ratings on each date after the “sophisticated moving average” has been calculated. We do not have any visibility into the inning-by-inning r-scores awarded to each player.
 
-If we can improve the ratings this much with so little data, imagine how much better the ICC can do with all the detailed inning-by-inning data that they have.
+If we can improve the ratings this much with so little data and an off-the-shelf transformation algorithm, imagine how much better the ICC can do with all the detailed inning-by-inning data that they have.
 
 In fact, here is a list of steps the ICC should consider taking to leverage their granular data to build an even better rating system:
 1. Continue assigning r-scores to players in each inning on a scale of 0 to 1000 in the same way as now.
