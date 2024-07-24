@@ -869,7 +869,7 @@ In summary, all six graphs follow different trends.
 Let us wrap up our discussion on distributions now and move on to more locally isolated changes and quirks of the rating algorithm. In this section, we will look at single-day changes in ratings and their patterns.
 
 ## Slow Starts
-Players are penalised during the first few games of their careers. This can be seen very prominently when we plot players’ ratings in the first few years of their careers.
+We have noticed that players' ratings are penalised during the first few years of their careers. This can be seen very prominently when we plot players’ ratings in the first few years of their careers.
 
 Figure 4.1 shows ratings over the first 3 years of some famous players’ careers along with ratings for some established players at the time.
 
@@ -888,6 +888,7 @@ Figure 4.1 shows ratings over the first 3 years of some famous players’ career
 </details>
 
 <details><summary> About this Figure </summary><br>
+
 This is a line chart that shows day-by-day ratings over time, similar to the figures from Chapter 1, with the following changes:
 * The time span is limited to the first three calendar years after the debut of new player(s).
 * Players are colour-coded by country.
@@ -924,9 +925,11 @@ Example: Don Bradman’s rating during 1929-1932:
 * It then went up only 157 points from 603 to 760 during Australia’s tour of England in the summer of 1930.
   > Bradman scored a hundred, two double hundreds and a triple hundred in seven innings.
   >
-  > His rating stayed lower than the established English batsman Herbert Sutcliffe at the time, who maintained an 800+ rating during the same series in spite of not matching Bradman’s performance.
+  > His rating stayed lower than the established English batsman Herbert Sutcliffe, who maintained an 800+ rating during the same series in spite of not matching Bradman’s performance.
 * It took Bradman more than four years (1928-12-04 to 1933-02-27) to get to a 900+ rating.
-  > He scored 3091 runs in 37 innings from 23 matches during this time.
+  > He had scored 3091 runs in 37 innings at an average of 99.71 from 23 matches by then.
+  >
+  > It is clear to us that there was some kind of early-career penalty applied to Bradman's ratings in the first 3-4 years of his career.
 
 We identify the following patterns about early career ratings:
 * Both Bradman and Warne took 2-3 years to get to the top in Test cricket.
@@ -940,15 +943,17 @@ We also notice that the time it takes to lose this early-career penalty seems to
 > In the case of T20I bowlers in figure 4.1 above, the 2016 T20 World Cup significantly accelerated the process.
 
 > Our best guess about why we see these patterns:
-> * A player’s rating is a "sophisticated" moving average of r-scores in each of their innings. This average might be calculated on at least a minimum number of innings, and likely weigh recent innings higher.
-> * If less than the minimum number of innings have been played, the moving average assumes zero ratings for the remaining innings. The moving average therefore stays low until enough innings have been played to match the minimum number of innings.
+> * As per the ICC, a player’s rating is a "sophisticated moving average" of r-scores in each of their innings.
+> * We think that this average might be calculated on at least a minimum number of innings, with recent innings likely weighed higher. If less than the minimum number of innings have been played, the moving average assumes zero ratings for the remaining innings.
+> * The moving average therefore stays low until enough innings have been played to match the minimum number of innings.
 >
 > This is just a guess though.
 
 ## You snooze, you lose
-It is said that player ratings measure a player’s current and recent form. Part of it is due to the changing moving average as a player puts in good or bad performances, but an equally important part is selection on the national team. If a player misses games for their national team, they start to slowly lose rating points. Let us now look at some examples of these rating drops.
+It is said that player ratings measure a player’s current and recent form. Part of it is due to the changing moving average as a player puts in good or bad performances, but an equally important part is selection on the national team.
+> If a player misses games for their national team, they start to slowly lose rating points.
 
-Figure 4.2 shows ratings for some players at the specified time intervals during periods of absence from international cricket.
+Let us now look at some examples of these rating drops. Figure 4.2 shows ratings for some notable players during periods of absence from international cricket.
 
 ### Figure 4.2
 
@@ -983,11 +988,15 @@ This graph shows player ratings over time similar to figure 4.1, but players are
 
 #### Observations
 As expected, players’ ratings decrease after each game that they missed for their national team. We see the following patterns:
-* For Warner and Smith, we have plotted the drop in ratings for each player after every missed game. Starting Apr 01 2018, we notice that the ratings do not drop by the same amounts after each game for either player. Smith’s ratings drop by 9 for most games but also by 8 and 10 once each. Warner’s ratings drop by 8 for most games but also by 7 and 9 once each.
-  * Smith’s rating drops may be larger because his rating is higher, i.e., it is possible that both players are losing the same percentage of their ratings after each match. This percentage seems to be 1% per match, but we can’t say this conclusively right now.
-    > The +/- 1 range of values for each player are likely because the ratings are getting rounded to the nearest integer after each match.
-* The graph with Tendulkar, Dravid and Ganguly shows how a player loses rating points over longer periods, and only when their team plays a match (Ganguly loses rating points only when Tendulkar and Dravid’s rating also change).
-  * Ganguly’s rating went from 576 in Oct 2005 to 469 in Dec 2026, dropping by 2-3 after every missed game. During this time, India played 41 matches.
+* For Warner and Smith, we have plotted the drop in ratings for each player after every missed game. Starting 2018-04-01, we notice that the ratings do not drop by the same amounts after each game for either player.
+  > Smith’s ratings drop by 9 for most games but also by 8 and 10 once each. Warner’s ratings drop by 8 for most games but also by 7 and 9 once each.
+  > 
+  > The +/- 1 range of values for each player are likely because the ratings are getting rounded to the nearest integer after each match.
+  * Smith’s rating drops may be larger because his rating is higher. It is possible that both players are losing the same percentage of their ratings after each match.
+    > This percentage seems to be 1% per match, but we can’t say this conclusively right now.
+* The graph with Tendulkar, Dravid and Ganguly shows how a player loses rating points over longer periods, and only when their team plays a match.
+  > Ganguly loses rating points only when Tendulkar and Dravid’s rating also show a change.
+  * Ganguly’s rating went from 576 in Oct 2005 to 469 in Dec 2026, dropping by 2-3 after every missed game. During this time, India played 41 ODIs without him.
     > Starting at 576, if we decrement 0.5% of the rating at the time of each match for 41 matches, we get exactly 469: $576*(0.995^{41})=469$.
 * The graph with Kohli, Sharma and Pant shows Pant losing rating points during his absence due to injury, but also Kohli and Sharma losing rating points during their long rest period for the entirety of 2023.
   * Kohli's rating dropped from 650 to 516 and Sharma's dropped from 579 to 460, while India played 23 T20Is without them in 2023.
@@ -996,7 +1005,7 @@ As expected, players’ ratings decrease after each game that they missed for th
   > * $579*(0.99^{23})=460$
   >
   > We note that Kohli and Sharma lost rating points not because they were injured or out-of-form, but merely because they were rested.
-  * Rishabh Pant’s rating dropped from 406 in Dec 2022 to 371 in Aug 2023, by 3-4 in each game, after which he dropped below Rank 100. India played 9 matches during this period.
+  * Pant’s rating dropped from 406 in Dec 2022 to 371 in Aug 2023, by 3-4 in each game, after which he dropped below Rank 100. India played 9 matches during this period.
     > Once again, the drop is exactly 1% per match: $406*(0.99^9)=371$.
 
 In summary, players lose rating points in a format when they miss a game for their national team in that format. They lose ratings not just due to injury or getting dropped, but also when they are rested. We have evidence that players’ ratings drop by 1% per missed match in some situations and by 0.5% in others.
