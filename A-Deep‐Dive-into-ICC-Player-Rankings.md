@@ -1616,11 +1616,13 @@ Take a look at figure 6.3 below.
 
 <details><summary> About this Figure </summary><br>
 
-* This graph is similar to figure 2.4, except that we include two versions of the graph.
-The first graph shows the distribution of percentiles on the original yearly average rating distributions, while the second shows it on the their rescaled normal versions.
+* This graph is similar to figure 2.4, except that we include three versions of the graph.
+  * The first graph shows the distribution of percentiles on the original yearly average rating distributions during 1952-1992.
+  * The second shows it on the their rescaled normal versions.
   * The intervals for these graphs are 50 wide each, similar to previous graphs.
 * The third graph shows percentiles on the same rescaled normal distribution as the second graph, but shows a different set of percentiles that better showcase properties of the normal distribution.
   * The intervals in the third graph have been made smaller to better show the tighter spread of percentiles. They are now only 20 wide each.
+    > Intervals are 1-20, 21-40, 41-60, ... 981-1000.
 </details>
 
 <details><summary> Show Figure 6.3 </summary><br>
@@ -1640,14 +1642,13 @@ The first graph shows the distribution of percentiles on the original yearly ave
 > Overall average rating and one standard deviation interval are also shown.
 
 #### Observations
-We note that the percentiles have significantly tighter intervals on the rescaled normal distribution.
-
-> This means that we can now accurately predict what percentage of players are above certain ratings, not just at p50, like we did in Section 2 earlier, but at every percentile.
+We note that the percentiles have significantly tighter confidence intervals on the rescaled normal distribution (the second graph).
+  > This means that we can now accurately predict what percentage of players are above certain ratings, not just at p50 like we did in Section 2 earlier but at every percentile.
 
 Looking at the third graph, we notice the following:
-* Every percentile plotted has a tight interval between 10 and 16.
-* The median is at 490 +/ 12, or ~500 (since percentiles for each year are at intervals of 10 each).
-* The middle two quartiles are at 306 +/12 and 668 +/ 16, or ~310 and ~670 respectively.
+* Every percentile plotted has a tight confidence interval between +/-10 and +/-16.
+* The median (p50) is at 490 +/ 12, or ~500
+* The middle two quartiles (p25 and p75) are at 306 +/12 and 668 +/ 16, or ~310 and ~670 respectively.
   > We note that these aren’t spaced equally around the median.
 * The one-sigma intervals (p16 and p84) are at 254 +/ 10 and 735 +/- 11, or ~260 and ~740 respectively.
   > We note that unlike the middle quartiles these are spaced equally around the mean, thereby conforming to the normal distribution.
@@ -1657,12 +1658,12 @@ Looking at the third graph, we notice the following:
   > We note that this isn’t spaced equally vs the one-sigma positive interval, indicating that only the mean and one-sigma ratings conform to the normal distribution.
 * Finally, while we had scaled the standard normal distribution to (500, 200), the resulting yearly rescaled distributions seem to have a slightly higher standard deviation at ~240 on average.
 
-In summary, we have shown that the rescaled distribution of ratings, while normally distributed at the mean and one-sigma ratings, still maintains its variance at other ratings. At the same time, it can produce tight bounds on all percentiles, allowing us to estimate with near-certainty what top or bottom percentage of players a rating might fall into.
+In summary, we have shown that the rescaled distribution of ratings, while normally distributed at the mean and one-sigma ratings, still maintains its variance at other ratings. At the same time, it can produce tight bounds on all percentiles, allowing us to estimate with confidence what top or bottom percentage of players a rating might fall into.
 
 ## What percentage of players have a rating of 800 or more?
 We now look at how rescaled ratings map to the top percentage of players, similar to the interval graphs we saw in figures 2.5 and 3.2.
 
-Figure 6.4 below shows three graphs, one each for the regular and rescaled normal distributions of test bowling ratings during 1952-1992, and a third that zooms into the 500+ range of the second graph.
+Figure 6.4 below shows three graphs, one each for the regular and rescaled normal distributions of Test bowling ratings during 1952-1992, and a third that zooms into the 500+ rating range of the rescaled normal distribution.
 
 ### Figure 6.4
 
@@ -1688,8 +1689,9 @@ Figure 6.4 below shows three graphs, one each for the regular and rescaled norma
 </details>
 
 > **Figure 6.4**: Regular and rescaled versions of average yearly no. of players above rating thresholds for Test Bowlers between 1952 and 1992.
-> An additional graph zooms into the top-left quarter of the second graph.
-> The following statistics on yearly averages are shown: Average of averages (blue cross), 50% and 80% middle intervals of sorted averages (green and grey bars respectively) and full range of averages (black lines with red dots).
+> An additional graph zooms into the top-left quarter of the second graph. Only players with ratings above 500 are included in the third graph.
+>
+> The following statistics on yearly average percentages are shown: Average of yearly averages (blue cross), 50% and 80% middle intervals of sorted yearly averages (green and grey bars respectively) and full range of yearly averages (black lines with red dots).
 
 #### Observations
 We note the following in the first two graphs:
