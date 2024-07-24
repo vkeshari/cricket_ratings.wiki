@@ -1019,9 +1019,9 @@ This is a histogram, similar to the ones we saw in sections 2 and 3.
 #### Observations
 * Drops are much more common than gains. This is likely because a lot more rating points are lost due to missed matches as we saw above, compared to gains which only occur after matches played and only if the player’s performance was good enough to result in a gain.
 * We see that very few single-day drops are 50+, and almost none are 100+ across formats. On the other hand, quite a few gains are 50+, and a small number are 100+ gains across formats as well.
-* We believe that the large gains might be due to players gaining a lot of rating points after each game early in their career like we saw in figure 4.1. However, a closer inspection of individual games shows that this isn’t always the case.
+* The large gains might be due to players gaining a lot of rating points after each game early in their career like we saw in figure 4.1. However, a closer inspection of individual games shows that this isn’t always the case.
 * Test cricket, in particular, seems to have a much wider range of gains and drops compared to limited-over formats.
-* The interval(s) with the most changes are -3 to -7 for Tests and ODIs and -3 to -12 for T20Is. We believe this might be due to the 0.5% and 1% respective drops per match we noticed above in figure 4.2.
+* The interval(s) with the most changes are -3 to -7 for Tests and ODIs and -3 to -12 for T20Is. This might be due to the 0.5% and 1% respective drops per match we noticed above in figure 4.2.
 
 In summary, there are a lot more drops in ratings than there are gains, likely due to many players losing rating points while out-of-form, injured or rested. Single-day gains tend to be higher than single-day drops in general.
 
@@ -1128,10 +1128,12 @@ We now get a clearer picture of the difference between single-day percentage gai
 
 In summary, we have seen that the percentage rating drop for missed matches was changed in 2022. It increased from 0.5% to 1% for ODIs and decreased from 2% to 1% for T20Is. These changes have not been retroactively applied to past ratings.
 
-We also see that limited-overs gains and drops are highly concentrated at lower percentages, with ODI batsmen seeing particularly small single-day drops as a percentage of rating. We believe this discrepancy leads to inflated ratings for players with longer tenures.
+We also see that limited-overs gains and drops are highly concentrated at lower percentages, with ODI batsmen seeing particularly small single-day drops as a percentage of rating. This discrepancy might lead to inflated ratings for players with longer tenures.
 > A moving average should react in the same way to good and bad performances, even when recent performances are weighed highly.
 
 With that extensive look at single-day changes wrapped up, let us now move on to all-rounders (who we have conveniently ignored so far).
+
+-------------------------------
 
 # Chapter 5: Problems All-Round
 The ICC provides a simple formula for calculating the all-rounder rating for any player:
@@ -1324,7 +1326,7 @@ The geometric-mean formula is much more fair:
 * One low rating does not overwhelm the other. Even if one rating is only 100, the all-rounder rating can be as high as 316. If one rating is 500, the all-rounder rating can be as high as 707. 
 * The median all-rounder rating of all possible combinations of batting and bowling ratings is 432, and 90% of all possible ratings are less than 766, both very reasonable ratings.
 
-We believe this is a much fairer way of calculating all-rounder ratings, while still simple enough to not be overwhelming.
+In summary, the GM formula produces all-rounder ratings that are more spread out over the 0-1000 range, and more representative of a player's individual batting and bowling ratings.
 
 ## Adjusted Distribution
 Let us now look at the distributions for test cricket in the 1930s as in figure 5.1, but also include all-rounders’ ratings with our recommended GM formula. Take a look at figure 5.3 below.
@@ -1359,7 +1361,7 @@ We see that our new all-rounder distribution looks very similar to batting and b
 * The 50th, 75th and 90th percentiles, while lower than those for batting and bowling, are still spaced out somewhat equally and at high enough ratings.
 * Overall, all-rounder ratings are lower than individual batting and bowling ratings, like they should be, but not so low that 90% players are lumped into ratings below 160 like with the classic formula.
 
-In summary, we believe that our recommended GM formula is much more intuitive than the one being used currently. At the same time, it produces a more fair distribution that resembles those for batting and bowling while still allowing exceptional players to shine with high ratings.
+In summary, we believe that our recommended GM formula is much more intuitive than the one being used currently. At the same time, it produces a more fair distribution that resembles those for batting and bowling while still allowing exceptional all-rounders to shine with high ratings.
 
 ## The Best Ever All-Rounders
 Finally, since we have defined a new rating formula for all-rounders, we list the top 10 best-ever ratings for all-rounders in each format according to our GM formula in tables 5.4 to 5.6 below.
@@ -1428,6 +1430,8 @@ The Best-Ever T20I All-Rounders
 </details>
 
 > **Table 5.6**: The Best-ever Ratings for T20I all-rounders according to the GM formula.
+
+--------------------------------------
 
 # Chapter 6: A Standard for the Future
 At the beginning of Chapter 2, we mentioned that before we started this study we had an assumption that the ratings were normally distributed, which we found was far from accurate. We also mentioned at the end of Chapter 3 that the ratings do not seem to fit any particular distribution.
@@ -1645,7 +1649,7 @@ However, we have barely scratched the surface here. We would like to point the f
 
 If we can improve the ratings this much with so little data, imagine how much better the ICC can do with all the detailed inning-by-inning data that they have.
 
-In fact, here is a list of steps we believe the ICC should consider taking to leverage their granular data to build an even better rating system:
+In fact, here is a list of steps the ICC should consider taking to leverage their granular data to build an even better rating system:
 1. Continue assigning r-scores to players in each inning on a scale of 0 to 1000 in the same way as now.
 1. Take all the inning-by-inning r-scores from, say, the last 5 years to create a dataset of all r-scores awarded to all players in all matches, per format and for batting and bowling each (six total).
 1. Assign weights to each data point based on how recent the match was, either by time, or by match number.
@@ -1681,7 +1685,7 @@ It isn’t the 1990s anymore. Today, players don’t just miss matches because t
 * Many players, especially from associate nations, often prioritise participation in overseas leagues ahead of national duties. Dutch cricketers Colin Ackermannand Roelof van der Merwe both chose to play the T20 Blast league in England instead of the 2024 T20 World Cup, and lost points for missing games for the Netherlands.
 * Jasprit Bumrah, inarguably the best bowler in the World today, is rested regularly to prevent injury. Even as the Player of the Series in the T20 World Cup 2024, Bumrah finished the tournament at a Rating of only 640 and at Rank 12 among T20I bowlers.
 
-We believe that the practice of penalising players 0.5 - 2% of rating points for missing a game is outdated, and it needs to go away. We suggest the following alternative:
+The practice of penalising players 0.5 - 2% of rating points for missing a game is clearly outdated, and it needs to go away. We suggest the following alternative approach:
 * Stop deducting rating points for missed games completely. Let players maintain their rating from their last appearance.
 * If a player hasn’t played at least 50% of their team’s games in a moving window of the past one year (or the last 20-30 games played by the team), simply remove them from the rankings list.
 * Continue updating their ratings like usual for their future innings but without including them on the rankings list.
@@ -1712,7 +1716,9 @@ We believe that if and when changes are made to the ratings algorithm, those cha
 ### Balance single-day rating gains and drops
 We noticed in Chapter 4 that single-day rating gains are, in general, larger than single-day rating drops. This is true even after we remove the 0.5%, 1% and 2% drops due to missed matches, and filter out changes where the previous-day rating was below 500. The drops are particularly small for ODI batsmen, where few single-day drops were below 2%. Moving averages should not work this way, so we are curious about why this happens.
 
-We believe that the rating gain from a “good” performance should balance the rating drop from a “bad” performance. Otherwise, a player who only performs “okay” on average will keep gaining rating points merely due to tenure. Perhaps we are wrong and the hidden rating algorithm really balances things out, or perhaps this is what makes the moving average “sophisticated”, but we don’t have any visibility into the algorithm to figure that out ourselves. It would be great if the ICC could give us an assurance backed by data that the ratings aren’t favouring tenured players unfairly.
+We believe that the rating gain from a “good” performance should balance the rating drop from a “bad” performance. Otherwise, a player who only performs “okay” on average will keep gaining rating points merely due to tenure.
+
+Perhaps we are wrong and the hidden rating algorithm really balances things out, or perhaps this is what makes the moving average “sophisticated”, but we don’t have any visibility into the algorithm to figure that out ourselves. It would be great if the ICC could give us an assurance backed by data that the ratings aren’t favouring tenured players unfairly.
 
 ### Update the formula for all-rounder ratings
 The current formula for all-rounder ratings assigns very low ratings to all-rounders that do not match batting or bowling ratings. While the best batsmen and bowlers are rated around 700 ~ 900, the best all-rounders are only rated 300 ~ 400 on the same scale. These low ratings on a scale of 0-1000 are not at all intuitive and they do not highlight outstanding players like they should.
@@ -1728,11 +1734,15 @@ We mention this last because it would require the most amount of effort.
 
 The current ratings do not seem to follow any predictable distribution and, as we have shown in our report, are inconsistent between batting and bowling, across formats and time. For example, a rating of 800 could indicate a top-5 ranked ODI batsman, a legendary once-in-a-decade ODI bowler (since 2008), or a mythical ODI all-rounder that cannot really exist.. And these interpretations would be different if we were looking at the same ratings during the 1990s.
 
-In Chapter 6 we have shown that rescaling the ratings into a more-or-less normal distribution using an off-the-shelf algorithm (YJ transform) can change the ratings from an absolute to a relative scale. We have also shown how this rescaled rating distribution can create significantly consistent results across formats and time, while also allowing ratings to be interpreted as the top or bottom X% of players reliably. We have even provided details of how the ICC can go about making these changes to the rating scale using the granular inning-by-inning rating data they have.
+In Chapter 6 we have shown that rescaling the ratings into a more-or-less normal distribution using an off-the-shelf algorithm (YJ transform) can change the ratings from an absolute to a relative scale.
+
+We have also shown how this rescaled rating distribution can create significantly consistent results across formats and time, while also allowing ratings to be interpreted as the top or bottom X% of players reliably.
+
+Finally, we have suggested a step-by-step algorithm for how the ICC can go about making these changes to the rating scale using the granular inning-by-inning rating data they have.
 
 We believe that making this change will improve the reliability and longevity of the rating system and the ICC should strongly consider moving in this direction in the future.
 
-### A final request
+### A Final Request
 During our investigation, we frequently found ourselves constrained by the lack of visibility outside of the top-100 players on each date, as well as by a lack of granular data on inning-by-inning rating assigned to players. To add to that, the rating algorithm itself is completely opaque to us. This limited our ability to produce the kind of in-depth and detailed report on the full distribution of ratings across all years that we initially intended to.
 
 We understand that some of the changes that we have recommended are easy to implement while others are not, and may require a lot of investigation and experimentation on the ICC’s part. There may also be time, staffing and funding constraints that can make it difficult to initiate these changes.
