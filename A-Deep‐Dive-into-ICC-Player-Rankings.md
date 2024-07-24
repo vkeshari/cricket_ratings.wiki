@@ -1123,9 +1123,13 @@ To fully unravel the mystery of rating point gains and drops, we will now plot t
 
 This is a heatmap. It shows the same data as figure 4.4, but split into years.
 * The horizontal axis (bottom scale) shows years.
-* The vertical axis (left scale) now shows the same intervals for percentage gains and drops that we saw on the horizontal axis (bottom scale) in figure 4.4. Bigger daily percentage gains are higher up on the scale and bigger daily percentage drops are lower down, with zero in the middle.
-* The colour of the box for each interval in each year now represents the counts in each interval from figure 4.4. So, a darker colour means that less change percentages were in that interval in that year, while a lighter colour means that more change percentages were in that interval in that year.
-* The colours are shown on a logarithmic scale to help better identify variations at low interval counts.
+* The vertical axis (left scale) now shows the same intervals for percentage gains and drops that we saw on the horizontal axis (bottom scale) in figure 4.4.
+  > Bigger daily percentage gains are higher up on the scale and bigger daily percentage drops are lower down, with zero in the middle.
+* Counts in each interval from figure 4.4 are normalised by year. We refer to the yearly normalised counts as the "Interval Frequencies" for that year.
+* The colour of the box for each interval in each year now represents the interval frequency for that interval in that year.
+  > A darker colour means that less change percentages were in that interval in that year, while a lighter colour means that more change percentages were in that interval in that year.
+  * The colours are shown on a logarithmic scale on the right along with the interval frequencies they represent.
+    > A logarithmic scale helps identify variations at lower interval frequencies.
 </details>
 
 <details><summary> Show Figure 4.5 </summary><br>
@@ -1150,27 +1154,35 @@ This is a heatmap. It shows the same data as figure 4.4, but split into years.
     </details>
 </details>
 
-> **Figure 4.5**: Heatmap of single-day percent changes in Ratings per year by format.
-> Percent changes in Ratings are visualised as colours on a log scale, as shown in the colour bar on the right.
+> **Figure 4.5**: Heatmap of single-day percent changes in ratings per year by format.
+> Interval frequencies of percent changes in ratings are visualised as colours on a log scale, as shown in the colour bar on the right.
 
 #### Observations
-We now see why we were seeing different values of percentage drops. The bright lines in figure 4.3 just below zero show these drops. It is clear that the ICC has changed the percentage drop value due to missed matches during 2021-22 for limited-overs formats.
-* For Test cricket, we see that the percentage drop has always been 1%.
-* For ODIs, the percentage drop used to be 0.5% until 2021. It was changed to 1% starting in 2022. This is why we saw two different peaks for ODI batsmen and bowlers in figure 4.3.
-* Similarly for T20Is, the percentage drop used to be 2% until 2021. It was changed to 1% starting in 2022.
+We now see why we were seeing different values of percentage drops.
+> The bright lines in figure 4.3 just below zero show these drops.
 
-We now get a clearer picture of the difference between single-day percentage gains and drops.
+* It is clear that the ICC has changed the percentage drop value due to missed matches during 2021-22 for limited-overs formats.
+  * For Test cricket, we see that the percentage drop has always been 1%.
+  * For ODIs, the percentage drop used to be 0.5% until 2021. It was changed to 1% starting in 2022.
+    > This is why we saw two different peaks for ODI batsmen and bowlers in figure 4.3.
+  * Similarly for T20Is, the percentage drop used to be 2% until 2021. It was changed to 1% starting in 2022.
+
+We also get a clearer picture of the differences between single-day percentage gains and drops.
 * We see once again that gains are larger than drops.
-* In Test cricket, single-day percentage gains and drops in ratings are both well spread out over the -6% to +10% range. We do not see any bright spots except the expected one at 1%.
+  > Gains (changes in the top half of the heatmap) are more spread out than drops (changes in the bottom half).
+* In Test cricket, gains and drops in ratings are both spread out over the -6% to +10% range.
+  > We do not see any bright spots except the expected one at 1%.
 * In limited overs cricket, both gains and drops are more concentrated at lower percentages compared to Test cricket.
   * In ODIs, most gains are below +5%, and most drops are above -3%. The drops in particular are even more densely packed for ODI batsmen, where we see few below -2% and hardly any below -2.5%.
-    > This is likely why we saw so many changes at -1.5% for ODI batsmen in figure 4.3.
+    > This is likely why we saw so many changes between -1.7% and -1.1% for ODI batsmen in figure 4.3.
   * In T20Is, we see a range similar to that for ODI bowlers.
 
-In summary, we have seen that the percentage rating drop for missed matches was changed in 2022. It increased from 0.5% to 1% for ODIs and decreased from 2% to 1% for T20Is. These changes have not been retroactively applied to past ratings.
+In summary, we have seen that the percentage rating drop for missed matches has always been 1% for Test cricket, but was changed in 2022 when it increased from 0.5% to 1% for ODIs and decreased from 2% to 1% for T20Is.
 
-We also see that limited-overs gains and drops are highly concentrated at lower percentages, with ODI batsmen seeing particularly small single-day drops as a percentage of rating. This discrepancy might lead to inflated ratings for players with longer tenures.
-> A moving average should react in the same way to good and bad performances, even when recent performances are weighed highly.
+> We note that these changes have not been retroactively applied to past ratings.
+
+We also see that limited-overs gains and drops are highly concentrated at lower percentages, with ODI batsmen seeing particularly small single-day drops as a percentage of rating.
+> This discrepancy might lead to inflated ratings for players with longer tenures.
 
 With that extensive look at single-day changes wrapped up, let us now move on to all-rounders (who we have conveniently ignored so far).
 
