@@ -1346,7 +1346,7 @@ Table 5.3 below shows the results of the same combinations of batting and bowlin
 
 > **Table 5.3**: All-rounder ratings for selected combinations of batting and bowling ratings, using classic, average and GM formulae.
 
-This formula produces fair results, and also produces zero values as expected.
+This formula produces fair results, and also produces zero ratings as expected.
 
 Let us now look at how the original and new formulae compare. Figure 5.2 below shows combinations for all possible batting and bowling ratings between 0 and 1000 and their resulting all-rounder ratings using both the classic formula and our geometric mean (GM) formula.
 
@@ -1383,7 +1383,7 @@ We see now just how unfair the classic formula really is.
   > The only exception is when one of the ratings is theoretically 1000, in which case the all-rounder rating would be exactly the other rating.
 * One low rating completely overwhelms the other.
   > For example, if one rating is 100 the all-rounder rating can only be between 0 and 100.
-* More than half the graph area (half of all possible combinations) has a rating below 200. In fact, the median all-rounder rating of all 10,000 possible combinations of batting and bowling ratings is only 186, and 90% of all possible ratings are less than 587.
+* More than half of the graph area (half of all possible combinations) has a rating below 200. In fact, the median all-rounder rating of all 10,000 possible combinations of batting and bowling ratings is only 186, and 90% of all possible combinations are less than 587.
 
 The geometric mean (GM) formula is much more fair:
 * We see just how much brighter most of the graph is in comparison.
@@ -1392,10 +1392,10 @@ The geometric mean (GM) formula is much more fair:
   >
   > In fact, it is always closer to the smaller one like it should be for all-rounders.
 * Equal batting and bowling ratings produce the same all-rounder rating every time.
-  > For example, if a player has batting and bowling ratings of 700 each, he will have the exact same all-rounder rating.
+  > For example, if a player has batting and bowling ratings of 700 each, he will have the exact same all-rounder rating of 700.
 * One low rating does not overwhelm the other.
   > Even if one rating is only 100, the all-rounder rating can be as high as 316. If one rating is 500, the all-rounder rating can be as high as 707. 
-* The median all-rounder rating of all possible combinations of batting and bowling ratings is 432, and 90% of all possible ratings are less than 766, both very reasonable ratings.
+* The median all-rounder rating of all possible combinations of batting and bowling ratings is 432, and 90% of all possible combinations are less than 766, both very reasonable ratings.
 
 In summary, the GM formula produces all-rounder ratings that are more spread out over the 0-1000 range, and more representative of a player's individual batting and bowling ratings.
 
