@@ -36,7 +36,7 @@ The ICC does not disclose the algorithms used for calculating players’ ratings
 We do not have any details about the rating algorithm, so we cannot rebuild current or historical ratings data ourselves.
 > Let’s assume that there is a complex set of calculations involved that are backed by strong statistical methods, and that the ratings are calculated and published accurately and in good faith.
 
-We can, however, do the next best thing. These ratings have been calculated back in time all the way to the first international games in each format. The ICC makes all-time best ratings, as well as date-specific top 100 ratings, for both batting and bowling and for each format available publicly. With some computer internet magic, we were able to obtain a full history of ratings for every day going back to the year 1901.
+We can, however, do the next best thing. These ratings have been calculated back in time all the way to the first international matches in each format. The ICC makes all-time best ratings, as well as date-specific top 100 ratings, for both batting and bowling and for each format available publicly. With some computer internet magic, we were able to obtain a full history of ratings for every day going back to the year 1901.
 
 Our dataset contains ratings for each format on every day in the following time periods:
 | Format | Start Date | End Date |
@@ -57,7 +57,7 @@ We would like to point out the following limitations of our dataset:
 ## Understanding the Data
 We have a large dataset spanning 124 years. Let us trim it down to only the useful bits first.
 
-First, we remove those dates when there was no change in ratings per format, that is, no international games were played in that format or the ratings weren’t updated on those days for other reasons. Table 0.1 below shows the total number of days remaining per decade in each format.
+First, we remove those dates when there was no change in ratings per format, that is, no international matches were played in that format or the ratings weren’t updated on those days for other reasons. Table 0.1 below shows the total number of days remaining per decade in each format.
 
 ### Table 0.1
 <details>
@@ -122,7 +122,7 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 
   * On the horizontal axis (bottom scale) is time. There is one green bar for every year.
   * On the vertical axis (left scale) is the number of days when there was a change in ratings. The taller a bar, the more days in that year had a change in ratings.
-    > The height of bars should approximately match the total number of games played in each year, assuming that no two matches ended on the same day, and at least one player involved had a top 100 rank.
+    > The height of bars should approximately match the total number of matches played in each year, assuming that no two matches ended on the same day, and at least one player involved had a top 100 rank.
 </details>
 
 <details><summary> View Figure 0.1 </summary><br>
@@ -691,9 +691,9 @@ Figure 3.1 below shows animated graphs of the distribution of yearly averaged ra
 | ODIs | 1983 | 2023 |
 | T20Is | 2011 | 2024 |
 
-> We start at these years because not enough games were played before these respective start years in each format (see figure 0.1), and the number of players with ratings above 500 had not stabilised (see figure 1.1).
+> We start at these years because not enough matches were played before these respective start years in each format (see figure 0.1), and the number of players with ratings above 500 had not stabilised (see figure 1.1).
 >
-> We end in 2023 for Tests and ODIs because there haven’t been enough games in 2024 in those formats as of this writing.
+> We end in 2023 for Tests and ODIs because there haven’t been enough matches in 2024 in those formats as of this writing.
 
 ### Figure 3.1
 
@@ -919,8 +919,8 @@ This is a line chart that shows day-by-day ratings over time, similar to the fig
 
 #### Observations
 Example: Don Bradman’s rating during 1929-1932:
-* Bradman's rating went up to 603 in the four games he played during 1928-29.
-  > Bradman scored two hundreds in those four games.
+* Bradman's rating went up to 603 in the four matches he played during 1928-29.
+  > Bradman scored two hundreds in those four matches.
 * It then went up only 157 points from 603 to 760 during Australia’s tour of England in the summer of 1930.
   > Bradman scored a hundred, two double hundreds and a triple hundred in seven innings.
   >
@@ -936,9 +936,9 @@ We identify the following patterns about early career ratings:
 * Rashid Khan and Jasprit Bumrah both reached top rankings in only 6 months in T20Is, but Aiden Markram and Suryakumar Yadav took 1-1.5 years to get there.
   > Very early days for limited-overs players are not shown because their ratings were lower than the top 100 ranks.
 
-We notice that all players, batsmen and bowlers, across all three formats and throughout history start their career with a low rating and slowly build up towards a stable rating. This happens regardless of a player’s actual performances during their first few games.
+We notice that all players, batsmen and bowlers, across all three formats and throughout history start their career with a low rating and slowly build up towards a stable rating. This happens regardless of a player’s actual performances during their first few matches.
 
-We also notice that the time it takes to lose this early-career penalty seems to depend not on calendar time, but on the number of matches played. In Test cricket, it takes more than a year to play enough matches to get to the top. In limited-overs games, it can be done in less than a year.
+We also notice that the time it takes to lose this early-career penalty seems to depend not on calendar time, but on the number of matches played. In Test cricket, it takes more than a year to play enough matches to get to the top. In limited-overs matches, it can be done in less than a year.
   > In the case of T20I bowlers in figure 4.1 above, the 2016 T20 World Cup significantly accelerated the process.
 
 > Our best guess about why we see these patterns:
@@ -950,7 +950,7 @@ We also notice that the time it takes to lose this early-career penalty seems to
 
 ## You snooze, you lose
 It is said that player ratings measure a player’s current and recent form. Part of it is due to the changing moving average as a player puts in good or bad performances, but an equally important part is selection on the national team.
-  > If a player misses games for their national team, they start to slowly lose rating points.
+  > If a player misses matches for their national team, they start to slowly lose rating points.
 
 Let us now look at some examples of these rating drops. Figure 4.2 shows ratings for some notable players during periods of absence from international cricket.
 
@@ -986,16 +986,16 @@ This graph shows player ratings over time similar to figure 4.1, but players are
 > **Figure 4.2**: Ratings of selected player(s) during periods of inactivity with optional comparisons to ratings of some other players at the time.
 
 #### Observations
-As expected, players’ ratings decrease after each game that they missed for their national team. We see the following patterns:
-* For Warner and Smith, we have plotted the drop in ratings for each player after every missed game. Starting 2018-04-01, we notice that the ratings do not drop by the same amounts after each game for either player.
-  > Smith’s ratings drop by 9 for most games but also by 8 and 10 once each. Warner’s ratings drop by 8 for most games but also by 7 and 9 once each.
+As expected, players’ ratings decrease after each match that they missed for their national team. We see the following patterns:
+* For Warner and Smith, we have plotted the drop in ratings for each player after every missed match. Starting 2018-04-01, we notice that the ratings do not drop by the same amounts after each match for either player.
+  > Smith’s ratings drop by 9 for most matches but also by 8 and 10 once each. Warner’s ratings drop by 8 for most matches but also by 7 and 9 once each.
   > 
   > The +/- 1 range of values for each player are likely because the ratings are getting rounded to the nearest integer after each match.
   * Smith’s rating drops may be larger because his rating is higher. It is possible that both players are losing the same percentage of their ratings after each match.
     > This percentage seems to be 1% per match, but we can’t say this conclusively right now.
 * The graph with Tendulkar, Dravid and Ganguly shows how a player loses rating points over longer periods, and only when their team plays a match.
   > Ganguly loses rating points only when Tendulkar and Dravid’s rating also show a change.
-  * Ganguly’s rating went from 576 in Oct 2005 to 469 in Dec 2026, dropping by 2-3 after every missed game. During this time, India played 41 ODIs without him.
+  * Ganguly’s rating went from 576 in Oct 2005 to 469 in Dec 2026, dropping by 2-3 after every missed match. During this time, India played 41 ODIs without him.
     > Starting at 576, if we decrement 0.5% of the rating at the time of each match for 41 matches, we get exactly 469: $576*(0.995^{41})=469$.
 * The graph with Kohli, Sharma and Pant shows Pant losing rating points during his absence due to injury, but also Kohli and Sharma losing rating points during their long rest period for the entirety of 2023.
   * Kohli's rating dropped from 650 to 516 and Sharma's dropped from 579 to 460, while India played 23 T20Is without them in 2023.
@@ -1004,10 +1004,10 @@ As expected, players’ ratings decrease after each game that they missed for th
   > * $579*(0.99^{23})=460$
   >
   > We note that Kohli and Sharma lost rating points not because they were injured or out-of-form, but merely because they were rested.
-  * Pant’s rating dropped from 406 in Dec 2022 to 371 in Aug 2023, by 3-4 in each game, after which he dropped below Rank 100. India played 9 matches during this period.
+  * Pant’s rating dropped from 406 in Dec 2022 to 371 in Aug 2023, by 3-4 in each match, after which he dropped below Rank 100. India played 9 matches during this period.
     > Once again, the drop is exactly 1% per match: $406*(0.99^9)=371$.
 
-In summary, players lose rating points in a format when they miss a game for their national team in that format. They lose ratings not just due to injury or getting dropped, but also when they are rested. We have evidence that players’ ratings drop by 1% per missed match in some situations and by 0.5% in others.
+In summary, players lose rating points in a format when they miss a match for their national team in that format. They lose ratings not just due to injury or getting dropped, but also when they are rested. We have evidence that players’ ratings drop by 1% per missed match in some situations and by 0.5% in others.
 
 ## An Imbalance
 Let us now see how all single-day changes in ratings are distributed. Take a look at figure 4.3.
@@ -1055,7 +1055,7 @@ This is a histogram, similar to the ones we saw in sections 2 and 3.
   > This might be because a lot more rating points are lost due to missed matches as we saw above, compared to gains which only occur after matches played and only if the player’s performance was good enough to result in a gain.
 * We see that Test cricket has a much wider range of single-day gains and drops compared to limited-over formats.
 * Very few single-day drops are 50+, and almost none are 100+ across formats. On the other hand, quite a few gains are 50+, and a small number are 100+ gains across formats as well.
-  > The large gains might be due to big jumps in rating points after each game early in players' careers like we saw in figure 4.1. However, we are only looking at single-day changes where the rating on the previous day was at least 500, so those large gains should have minimal effect.
+  > The large gains might be due to big jumps in rating points after each match early in players' careers like we saw in figure 4.1. However, we are only looking at single-day changes where the rating on the previous day was at least 500, so those large gains should have minimal effect.
 * The interval(s) with the most changes are -3 to -7 for Tests and ODIs and -3 to -12 for T20Is.
   > This might be due to the 0.5% and 1% respective drops per match we noticed above in figure 4.2.
 
@@ -1111,7 +1111,7 @@ This is a similar histogram as above, with the following changes:
     >
     > A reminder that only days with ratings changes when the previous rating was 500+ are included here.
 
-In summary, we have clear evidence that rating drops due to missed games are 0.5%, 1.0% or 2.0%, with no clear indication of why there are different values for drops between (and even within) formats. We’re more certain now that gains in general are larger than drops, even if the intervals for drops due to missed matches are ignored.
+In summary, we have clear evidence that rating drops due to missed matches are 0.5%, 1.0% or 2.0%, with no clear indication of why there are different values for drops between (and even within) formats. We’re more certain now that gains in general are larger than drops, even if the intervals for drops due to missed matches are ignored.
 
 ## Turn on the Heat
 To fully unravel the mystery of rating point gains and drops, we will now plot the same distribution, but with changes grouped by year in a heatmap. Take a look at figure 4.5 below.
@@ -1750,8 +1750,8 @@ We believe that this process can produce significantly better results than what 
 
 ## Summary
 * In Chapter 1, we showed that the number of players above certain rating thresholds can vary widely across formats and time, and that it is incorrect to make interpretations about a player’s standing based on their rating.
-* In Chapter 2, we showed that the ratings follow a generally decreasing trend, with about 50% of all players below a rating of 250. We also identified sudden changes to ODI bowlers’ ratings in 2008-09.
-* In Chapter 3, we showed that there are large inconsistencies in rating distributions for batsmen and bowlers at the top end of the rating scale, and that these inconsistencies exist in all three formats.
+* In Chapter 2, we showed that the ratings follow a generally decreasing trend, with about 50% of all players below a rating of 250. We also identified a sudden change to ODI bowlers’ ratings in 2008-09.
+* In Chapter 3, we showed that there are large inconsistencies in rating distributions for batsmen and bowlers at the top end of the rating scale, and that these inconsistencies exist in all three formats. Limited-overs bowlers, in particular, have much lower ratings than others.
 * In Chapter 4, we showed that single-day gains in ratings are generally larger than drops. We also showed that players lose rating points for all missed matches, even when they are rested. We then found out how the percentage of rating points lost per missed match is different by format, and how it has changed over the years. 
 * In Chapter 5, we identified shortcomings in the way all-rounders’ ratings are calculated, and proposed a new formula that addresses all of these shortcomings while maintaining the key properties of the original.
 * In Chapter 6, we showed how rescaling the ratings into a normal distribution can solve almost all problems we have identified in earlier chapters, and also listed the exact process the ICC can follow to significantly improve the reliability and longevity of player ratings.
@@ -1765,16 +1765,16 @@ These recommendations are based on our findings in this report. They are listed 
 This is our single biggest concern with the ratings system as it exists today.
 
 It isn’t the 1990s anymore. Today, players don’t just miss matches because they are out-of-form and dropped, but also because their workload and availability is actively managed by their boards. Consider the following examples from 2024:
-* Many players, especially from associate nations, often prioritise participation in overseas leagues ahead of national duties. Dutch cricketers Colin Ackermann and Roelof van der Merwe both chose to play the T20 Blast league in England instead of the 2024 T20 World Cup, and lost points for missing games for the Netherlands.
+* Many players, especially from associate nations, often prioritise participation in overseas leagues ahead of national duties. For example, Dutch cricketers Colin Ackermann and Roelof van der Merwe both chose to play the T20 Blast league in England instead of the 2024 T20 World Cup, and lost points for missing international games for the Netherlands.
 * In July 2024, India sent its international team for a T20I series in Zimbabwe. India never intended to send the best players from their 2024 T20 World Cup winning squad on that tour, but all those players lost rating points for missing games in the Zimbabwe series nonetheless.
 * Jasprit Bumrah, inarguably the best bowler in the World today, is rested regularly to prevent injury. Even as the Player of the Series in the T20 World Cup 2024, Bumrah finished the tournament at a Rating of only 640 and at Rank 12 among T20I bowlers.
 
 The practice of penalising players 0.5 - 2% of rating points for missing a game is clearly outdated, and it needs to go away. We suggest the following alternative approach:
-* Stop deducting rating points for missed games completely. Let players maintain their rating from their last appearance.
+* Stop deducting rating points for missed games completely. Let players maintain their rating from their previous appearance when they play their next international match.
 * If a player hasn’t played at least 50% of their team’s games in a moving window of the past one year (or the last 20-30 games played by the team), simply remove them from the rankings list.
 * Continue updating their ratings like usual for their future innings but without including them on the rankings list.
 * If and when the player meets the criteria of 50% of their team’s games in the future, start including them in the rankings list again.
-* Maintain a separate “Inactive players” list where ratings for these players can be viewed. If a player hasn’t played any games in the last 1-2 years, completely remove them from all ratings lists.
+* Maintain a separate “Inactive players” list where ratings for these players can be viewed. If a player hasn’t played any games in the last 1-2 years, remove them from all ratings lists.
 
 We believe that this method solves the problems created due to the challenges of the modern game, while also allowing the removal of players from the list that have been dropped from the team or have retired without announcement. Additionally, it also removes the need for penalising players early in their careers.
 
@@ -1792,7 +1792,7 @@ The current formula for all-rounder ratings assigns very low ratings to all-roun
 
 In Chapter 5 we have shown that using a geometric mean (GM) of batting and bowling ratings can produce much more intuitive ratings for all-rounders, while still maintaining the key properties of the original formula.
 
-We understand that the current formula is simple enough to be calculated on a piece of paper, but if the rating algorithms for batting and bowling are so complex that players have to check your website for their ratings anyway, having a very simple formula for combining batting and bowling ratings serves little purpose.
+We understand that the current formula is simple enough to be calculated on a piece of paper, but if the rating algorithms for batting and bowling are so complex that players have to check the website for their ratings anyway, having a very simple formula for combining batting and bowling ratings serves little purpose.
 
 We strongly recommend that the ICC adopts the GM formula that we have proposed to bring all-rounders’ ratings at-par with those for batsmen and bowlers.
 
@@ -1807,18 +1807,19 @@ When changes are made to the algorithm, it makes all past ratings incomparable t
 We believe that if and when changes are made to the ratings algorithm, those changes should be applied retroactively to past ratings. We understand that the nature of the game changes over time. ODI bowlers in 1984, for example, weren’t as concerned about their economy rates as bowlers in 2024 are. However, having two separate rating algorithms for different time periods makes it pointless to know about or interpret historical ratings, especially given that the ICC publishes an official list of All-time best ratings for each format.
 
 ### 5. Balance single-day rating gains and drops
-We noticed in Chapter 4 that single-day rating gains are, in general, larger than single-day rating drops. This is true even after we remove the 0.5%, 1% and 2% drops due to missed matches, and filter out changes where the previous-day rating was below 500. The drops are particularly small for ODI batsmen, where few single-day drops were below 2%. Moving averages should not work this way, so we are curious about why this happens.
+We noticed in Chapter 4 that single-day rating gains are, in general, larger than single-day rating drops. This is true even after we remove the 0.5%, 1% and 2% drops due to missed matches, and filter out changes where the previous day's rating was below 500. The drops are particularly small for ODI batsmen, where few single-day drops are below 2%. Moving averages should not work this way, so we are curious about why this happens.
 
 We believe that the rating gain from a “good” performance should balance the rating drop from a “bad” performance. Otherwise, a player who only performs “okay” on average will keep gaining rating points merely due to tenure.
 
-Perhaps we are wrong and the hidden rating algorithm really balances things out, or perhaps this is what makes the moving average “sophisticated”, but we don’t have any visibility into the algorithm to figure that out ourselves. It would be great if the ICC could give us an assurance backed by data that the ratings aren’t favouring tenured players unfairly.
+> [!NOTE]
+> Perhaps we are wrong and the hidden rating algorithm really balances things out, or perhaps this is what makes the moving average “sophisticated”, but we don’t have any visibility into the algorithm to figure that out ourselves. It would be great if the ICC could give us an assurance backed by data that the ratings aren’t favouring tenured players unfairly.
 
 ### 6. Rescale the ratings to a normal distribution
 We mention this last because it would require the most amount of effort.
 
-The current ratings do not seem to follow any predictable distribution and, as we have shown in our report, are inconsistent between batting and bowling, across formats and time. For example, a rating of 800 could indicate a top-5 ranked ODI batsman, a legendary once-in-a-decade ODI bowler (since 2008), or a mythical ODI all-rounder that cannot really exist.. And these interpretations would be different if we were looking at the same ratings during the 1990s.
+The current ratings do not seem to follow any predictable distribution and, as we have shown in our report, are inconsistent between batting and bowling, across formats and across time. For example, a rating of 800 could indicate a top-5 ranked ODI batsman, a legendary once-in-a-decade ODI bowler (since 2008), or a mythical ODI all-rounder that cannot really exist.. And these interpretations would be different if we were looking at the same ratings during the 1990s.
 
-In Chapter 6 we have shown that rescaling the ratings into a more-or-less normal distribution using an off-the-shelf algorithm (YJ transform) can change the ratings from an absolute to a relative scale.
+In Chapter 6 we have shown that rescaling the ratings into a normal-like distribution can change the ratings from an absolute to a relative scale.
 
 We have also shown how this rescaled rating distribution can create significantly consistent results across formats and time, while also allowing ratings to be interpreted as the top or bottom X% of players reliably.
 
