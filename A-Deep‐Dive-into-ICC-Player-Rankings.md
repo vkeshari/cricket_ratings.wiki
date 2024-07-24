@@ -1695,10 +1695,10 @@ Figure 6.4 below shows three graphs, one each for the regular and rescaled norma
 
 #### Observations
 We note the following in the first two graphs:
-* The intervals at each rating threshold are much tighter in the rescaled distribution. Even the black lines span only 11 percentage points at most, vs 20+ in the original graph.
+* The intervals at each rating threshold are much tighter in the rescaled distribution. Even the black lines span only 11 percentage points at most (vs 20+ in the original graph).
 * The averages lie along a slight curve in the original graph, but on the rescaled graph they lie on a mostly straight line in the middle which curves along the edges.
   > Interestingly, they actually curve in the opposite direction of what a cumulative distribution function for a normal distribution would in the bottom right, but it only really impacts the lower end of ratings so it doesn’t concern us much.
-* We notice that all players in the rescaled graph have ratings above 150, and 98% on average have a rating above 200.
+* All players in the rescaled graph have ratings above 150, and 98% on average have a rating above 200.
   > This is similar to what we saw in the distribution in figure 6.1 above.
 * On average, 49% of players have ratings above 500, with even the 80% interval confined between 47% and 51%.
   > This allows us to claim that a player with rating 500 is almost guaranteed to be in the top 50% of players.
@@ -1715,7 +1715,7 @@ In summary, we see that the rescaled distribution gives us a deterministic inter
 
 In addition, since each years’ rating distribution is being individually rescaled, it transforms the rating scale from an absolute one to a relative one on a yearly basis. This solves three issues we saw in earlier sections:
 * Players across generations are now rated in comparison to their contemporaries at all times.
-  > Even if the nature of the game changes over time, a 500+ will always put players in the top 50%, an 800+ will always put players in the top 10%, and similarly for other ratings.
+  > Even if the nature of the game changes over time, a 500+ rating will always put players in the top 50%, an 800+ rating will always put players in the top 10%, and similarly for other ratings.
 * If there is a sudden change in the rating algorithm, like we are pretty sure there was for ODI bowlers in 2008-09, ratings are still rescaled to the full 0-1000 range and follow a normal distribution.
   > This allows us to compare an ODI bowler from 1998 to one from 2018, something we cannot do now.
 * Since ratings for batsmen, bowlers and all-rounders in all three formats now have the same distribution, players can be cross-compared in an objective way.
@@ -1730,15 +1730,16 @@ However, we have barely scratched the surface here. We would like to point the f
 * We have only looked at a small window of 1952-1992 and only for test bowlers.
 * We only have visibility into the list of ratings on each date after the “sophisticated moving average” has been calculated. We do not have any visibility into the inning-by-inning r-scores awarded to each player.
 
-If we can improve the ratings this much with so little data and an off-the-shelf transformation algorithm, imagine how much better the ICC can do with all the detailed inning-by-inning data that they have.
+If we can improve the ratings this much with so little data and with an off-the-shelf transformation algorithm, imagine how much better the ICC can do with all the detailed inning-by-inning data that they have.
 
 In fact, here is a list of steps the ICC should consider taking to leverage their granular data to build an even better rating system:
 1. Continue assigning r-scores to players in each inning on a scale of 0 to 1000 in the same way as now.
 1. Take all the inning-by-inning r-scores from, say, the last 5 years to create a dataset of all r-scores awarded to all players in all matches, per format and for batting and bowling each (six total).
 1. Assign weights to each data point based on how recent the match was, either by time, or by match number.
-1. Transform these six datasets into standard normal distributions, and create mappings of what value on the standard normal distribution each inning-by-inning score between 0 and 1000 translates to, interpolating where necessary.
-1. For every new inning played, calculate the score like you currently do and then map it to its corresponding “sigma-score” on the standard normal distribution.
-1. Use a “sophisticated moving average” of these sigma-scores to assign the player a sigma-rating on the standard normal distribution.
+1. Transform these six datasets into standard normal distributions, and create mappings of what value on the standard normal distribution each inning-by-inning r-score between 0 and 1000 translates to, interpolating where necessary.
+   > Let's call the mapped scores on the standard normal distributions **Sigma-scores**.
+1. For every new inning played, calculate the r-score like you currently do and then map it to its corresponding sigma-score on the standard normal distribution.
+1. Use a “sophisticated moving average” of these sigma-scores to assign the player an overall sigma-rating on the standard normal distribution.
 1. Rescale this sigma-rating to the 0-1000 range with mean at 500 and an appropriate standard deviation to get a player’s final rating.
 1. Every one year, repeat steps 2-4 to create a new baseline distribution and mapping between r-scores and sigma-scores.
    > The lull in international cricket during the IPL every year might be the best time to do this.
