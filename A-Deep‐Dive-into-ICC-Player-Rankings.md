@@ -1841,6 +1841,6 @@ All the code used to gather, analyse and visualise ratings data can be found [ri
 
 If you have questions, feedback or ideas, head over to [Discussions](https://github.com/vkeshari/cricket_ratings/discussions).
 
-For business enquiries, you can contact us [here](mailto:xyz@xyz.xyz).
+For business enquiries, you can contact us [here](mailto:cricketratings2024@gmail.com).
 
 We hope that all our hard work will spark a constructive dialogue about the current state of the ratings system and result in long-term improvements to the ratings algorithm and to public data visibility.
