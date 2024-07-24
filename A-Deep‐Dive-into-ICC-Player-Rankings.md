@@ -1160,7 +1160,7 @@ This is a heatmap. It shows the same data as figure 4.4, but split into years.
 We now see why we were seeing different values of percentage drops in figures 4.2 - 4.4.
 > The bright horizontal lines in figure 4.5 just below zero show these drops.
 
-* It is clear that the ICC has changed the percentage drop value due to missed matches during 2021-22 for limited-overs formats.
+* It is clear that in 2021-22, the ICC changed the percentage drop value due to missed matches in limited-overs formats.
   * For Test cricket, we see that the percentage drop has always been 1%.
   * For ODIs, the percentage drop used to be 0.5% until 2021. It was changed to 1% starting in 2022.
     > This is why we saw two different peaks for ODI batsmen and bowlers in figure 4.3.
@@ -1183,7 +1183,7 @@ We also see that limited-overs gains and drops are highly concentrated at lower 
 
 > The discrepancy between single-day gains and drops might lead to inflated ratings for players with longer tenures.
 
-With that extensive look, let's wrap up our analysis of single-day changes wrapped up.
+With that extensive look at gains and drops, let's wrap up our discussion of single-day changes.
 
 -------------------------------
 
@@ -1197,18 +1197,19 @@ $$AllrounderRating = \frac{BattingRating*BowlingRating}{1000}$$
 > [!NOTE]
 > Unlike batting and bowling ratings, all-rounder ratings from past years have not been made publicly available, so we will need to build them ourselves. Unfortunately, this means that our all-rounder ratings list can only be guaranteed to be complete if we have a full list of all international players for both batting and bowling ratings on the same dates. Test cricket in the 1930s is the only decade that fits this criteria.
 
-Let us now look at what all-rounders’ ratings look like.
-
 ## The Allrounder Problem
-All-rounder ratings from the 1930s are shown in figure 5.1 below.
+Test All-rounder ratings from the 1930s are shown in figure 5.1 below.
 
 ### Figure 5.1
 
 <details><summary> About this Figure </summary><br>
 
-This is the same graph that we saw in figure 2.2: It shows the average distribution of batting and bowling distributions during the 1930s, but we have also added all-rounder ratings using the above formula. We also plot the 50th, 75th and 90th percentiles on the all-rounder graph for comparison, just like in figure 2.2.
-* On the horizontal axis (bottom scale), we have made the intervals smaller. They are now each 50 rating points wide, so the intervals are 0-50, 51-100, 101-150, … 951-1000.
-* The vertical axis (left scale) is much larger for all-rounders because of just how many players have ratings in the 0-100 range.
+This is the same graph that we saw in figure 2.2: It shows the average distribution of batting and bowling ratings during the 1930s. We also plot the 50th, 75th and 90th percentiles on the all-rounder graph for comparison, just like in figure 2.2.
+
+We make the following changes:
+* We have added all-rounder ratings using the above formula as the third graph.
+* On the horizontal axis (bottom scale), we have made the intervals smaller. They are now each 50 rating points wide.
+  > The intervals are 0-50, 51-100, 101-150, … 951-1000.
 </details>
 
 <details><summary> Show Figure 5.1 </summary><br>
@@ -1227,25 +1228,29 @@ This is the same graph that we saw in figure 2.2: It shows the average distribut
 > **Figure 5.1**: Distribution of average Test cricket ratings in the 1930s (years 1930 to 1939) for batsmen, bowlers and all-rounders.
 
 #### Observations
-The rating distribution for all-rounders looks nothing like that for batsmen and bowlers. We had earlier identified some common trends for batsmen and bowlers (e.g. the percentiles appear at similar locations and the distribution follows a similar decreasing trend). None of those trends apply to all-rounders.
+The rating distribution for all-rounders looks nothing like that for batsmen and bowlers.
+  > We had earlier identified some common trends for batsmen and bowlers (e.g. the percentiles appear at similar locations and the distribution follows a similar decreasing trend). None of those trends apply to all-rounders.
 
 We see that all-rounders have very low ratings in general. For example, 82% of all-rounders have a rating below 100.
-* It may seem fair at first because very few players are good all-rounders. However, we see that only 27% batsmen and only 31% bowlers have ratings below 100. Even if we assume that all the worst batsmen and all the worst bowlers have no overlap, that’s still only 58% of total players.
-* 35% batsmen and 43% bowlers each have a rating below 150, or overall 78% assuming no overlap, which is still less than the number of all-rounders below rating 100.
-* The percentiles also lie at very low ratings.
-* The median rating (p50) is only 20.
-  > How can half of all players have an all-rounder rating below 20? The median rating for batsmen and bowlers are 210 and 190 respectively, and this is not even close.
-* 75% of all players have an all-rounder rating below 70, vs 370 each for batsmen and bowlers
-* 90% of all players have an all-rounder rating below 160, vs 590 and 550 for batsmen and bowlers respectively.
+  > It may seem fair at first because very few players are good all-rounders. However, we see that only 27% batsmen and only 31% bowlers have ratings below 100. Even if we assume that all the worst batsmen and all the worst bowlers have no overlap, that’s still only 58% of total players.
+  >
+  > Moreover, 35% batsmen and 43% bowlers each have a rating below 150, or overall 78% assuming no overlap, which is still less than the number of all-rounders below rating 100.
+* The percentiles also lie at very low ratings for all-rounders.
+  * The median rating (p50) is only 20.
+    > How can half of all players have an all-rounder rating below 20? The median rating for batsmen and bowlers are 210 and 190 respectively, and this is not even close.
+    >
+    > A reminder that we have removed zero ratings from these graphs. 50% of all-rounder ratings really do lie between 1 and 20.
+  * 75% of all players have an all-rounder rating below 70, vs 370 each for batsmen and bowlers
+  * 90% of all players have an all-rounder rating below 160, vs 590 and 550 for batsmen and bowlers respectively.
 
-> In case you are wondering, yes we have removed zero ratings from these graphs. 50% of all-rounder ratings really do lie between 1 and 20.
-
-In summary, we find that all-rounder ratings are extremely low compared to batsmen and bowlers. Half of all players have all-rounder ratings below 20. This makes the 0-1000 scale useless for rating all-rounders.
+In summary, we find that all-rounder ratings are extremely low compared to batsmen and bowlers. Half of all players have all-rounder ratings below 20.
+  > This makes the 0-1000 scale useless for rating all-rounders.
 
 ## A Strange Formula
 So why are all-rounder ratings so low? The answer lies in the formula used.
+  > Take the following example: A player has a batting rating of 500 and bowling rating of 500. Without doing the math, what do you think the all-rounder rating should be?
 
-Take the following example: A player has a batting rating of 500 and bowling rating of 500. What do you think the all-rounder rating is? Table 5.1 below shows some combinations of batting and bowling ratings and the resulting all-rounder rating.
+Table 5.1 below shows some combinations of batting and bowling ratings and the resulting all-rounder ratings.
 
 ### Table 5.1
 
@@ -1267,20 +1272,23 @@ Take the following example: A player has a batting rating of 500 and bowling rat
 > **Table 5.1**: All-rounder ratings for selected combinations of batting and bowling ratings.
 
 > [!NOTE]
-> Batting and bowling ratings in the above table are interchangeable, e.g., the result for $900 * 100$ is the same as that for $100 * 900$.
+> Batting and bowling ratings in the above table are interchangeable. For example, the following results are the same:
+>
+>  $\frac{900*100}{1000}=90$
+>
+>  $\frac{100*900}{1000}=90$
 
 We now see the problem with this formula.
-* Ratings of 200 each for batting and bowling (median values) only results in an all-rounder rating of 40.
-* Ratings of 500 each result in an all-rounder rating of only 250.
-  > Does this look like a “good, solid” all-rounder rating out of 1000?
+* Ratings of 200 each (approximate median values) for batting and bowling result in an all-rounder rating of only 40.
+* "Good, solid ratings" of 500 each result in an all-rounder rating of only 250.
+  > Does 250 feel like a “good, solid” all-rounder rating out of 1000?
 * Ratings of 900 and 500 result in an all-rounder rating of only 450.
   > Imagine being one of the best batsmen in the World and a “good, solid” bowler as well. Is it fair for this player to have an all-rounder rating of only 450?
-* Same batsman but he does not bowl. 900 and 0. All-rounder rating of zero?
+* Same batsman as above but he does not bowl. Ratings 900 and 0. All-rounder rating of zero.
   > That’s fair, actually, since he isn’t an all-rounder if he doesn’t bowl.
 
-All of these are non-intuitive results, and are likely to be more confusing than helpful.
-
-Clearly, this formula can use some change. Let’s see if we can do better.
+Most of these are non-intuitive results, and are likely to be more confusing than helpful.
+  > Clearly, this formula can use some change. Let’s see if we can do better.
 
 ## A Better Formula
 
