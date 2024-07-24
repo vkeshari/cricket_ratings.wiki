@@ -1837,7 +1837,10 @@ We humbly request the ICC to make more ratings data publicly available for downl
 # Thank You for Reading
 With that, we wrap up our report on ICC’s player rankings. We have learned a lot about the rating system and identified several shortcomings with the current algorithm. We have also suggested several improvements to the ICC to make the player ratings more reliable.
 
-All the code used to gather, analyse and visualise data can be found right here on GitHub.
-If you have questions, you can contact us at `__________________`.
+All the code used to gather, analyse and visualise ratings data can be found [right here on GitHub](https://github.com/vkeshari/cricket_ratings).
+
+If you have questions, feedback or ideas, head over to [Discussions](https://github.com/vkeshari/cricket_ratings/discussions).
+
+For business enquiries, you can contact us [here](mailto:xyz@xyz.xyz).
 
 We hope that all our hard work will spark a constructive dialogue about the current state of the ratings system and result in long-term improvements to the ratings algorithm and to public data visibility.
