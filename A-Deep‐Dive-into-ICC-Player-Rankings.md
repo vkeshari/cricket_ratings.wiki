@@ -1400,11 +1400,11 @@ The geometric mean (GM) formula is much more fair:
 In summary, the GM formula produces all-rounder ratings that are more spread out over the 0-1000 range, and more representative of a player's individual batting and bowling ratings.
 
 ## Adjusted Distribution
-Let us now look at the distributions for test cricket in the 1930s as in figure 5.1, but also include all-rounders’ ratings with our recommended GM formula. Take a look at figure 5.3 below.
+Let us now look at the distributions for test cricket in the 1930s just like in figure 5.1, but also include all-rounders’ ratings with our recommended GM formula. Take a look at figure 5.3 below.
 
 ### Figure 5.3
 <details><summary> About this Figure </summary><br>
-This is the same graph as in figure 5.1, but with two all-rounder graphs. The first one uses the classic formula for all-rounder ratings, same as in figure 5.1, and the second one uses the GM formula.
+These are the same graphs as in figure 5.1, but with two graphs for all-rounders. The third graph uses the classic formula for all-rounder ratings, and the fourth one uses the GM formula.
 </details>
 
 <details><summary> Show Figure 5.3 </summary>
@@ -1432,12 +1432,11 @@ We see that our new all-rounder distribution looks very similar to batting and b
 * The 50th, 75th and 90th percentiles, while lower than those for batting and bowling, are still spaced out somewhat equally and at high enough ratings.
 * Overall, all-rounder ratings are lower than individual batting and bowling ratings, like they should be, but not so low that 90% players are lumped into ratings below 160 like with the classic formula.
 
-In summary, we believe that our recommended GM formula is much more intuitive than the one being used currently. At the same time, it produces a more fair distribution that resembles those for batting and bowling while still allowing exceptional all-rounders to shine with high ratings.
+In summary, our recommended GM formula is much more intuitive than the one being used currently. At the same time, it produces a more fair distribution that resembles those for batting and bowling while still allowing exceptional all-rounders to shine with high ratings.
 
 ## The Best Ever All-Rounders
 Finally, since we have defined a new rating formula for all-rounders, we list the top 10 best-ever ratings for all-rounders in each format according to our GM formula in tables 5.4 to 5.6 below.
-
-> We note that apart from a couple of reorderings at very close ratings, these are the same list of best-ever all-rounders in each format as we get with the current formula, but with ratings more representative of each player’s individual batting and bowling ratings at the time.
+  > We note that apart from a couple of reorderings at very close ratings, these are the same rankings of best-ever all-rounders in each format as we get with the current formula, but with ratings more representative of each player’s individual batting and bowling ratings at the time.
 
 ### Table 5.4
 The Best-Ever Test All-Rounders
