@@ -1556,13 +1556,13 @@ Each of batting, bowling and allrounder(GM) graphs are accompanied by the result
 #### Observations
 The rescaled distributions are not perfectly (or even nearly) normal in shape. They maintain their local variances but just look flatter.
 * The large concentration of players at lower rankings (0-200) has now been spread out to roughly the 0-500 range. For example, the 1-50 interval for bowlers with height 23 in the original distribution is now spread out between 150 and 300.
-* There are hardly any players with ratings below 150 or above 900 in the rescaled batting and bowling graphs.
-  > This is a property of the normal distribution: Ratings become rarer as we move away from the middle value.
 * The median is now located right in the middle at ~500.
   > In other words, half the players have ratings below 500 and the other half above 500.
   >
   > 500 is now the rating of the “average, middle-of-the-pack” player, exactly what it intuitively suggests.
 * The higher percentiles, too, are at similar ratings in all three graphs: ~650 for p75 and ~780 for p90.
+* There are hardly any players with ratings below 150 or above 900 in the rescaled batting and bowling graphs.
+  > This is a property of the normal distribution: Ratings become rarer as we move away from the middle value.
 
 In summary, the rescaled ratings have a flatter distribution with median in the middle at 500. While numerically normally distributed, the distribution retains its local variances.
 
@@ -1597,13 +1597,13 @@ We notice the following.
 * The percentiles also move all over the place in the original graph, but are remarkably consistent in the rescaled normal version.
   > This makes it possible to say, for example, that a player with rating above 780 is likely to be in the top 10% of players.
 * There are hardly any players below a rating of 200 in the rescaled normal graph, and none below 150 at all.
- > This is similar to what we saw in figure 6.1 above: A property of the normal distribution.
-* On the other side of the scale, we see that in the rescaled normal graph many players are in the 800-900 rating range and sometimes above 900 as well.
+  > This is similar to what we saw in figure 6.1 above: A property of the normal distribution.
+* On the other side of the scale, we see that in the rescaled normal graph there are always some players are in the 800-900 rating range and sometimes there are players above 900 as well.
   > This is because the original distribution was more concentrated at lower ratings and more spread out at higher ratings.
   >
   > This also works in our favor, because we do want players at high ratings to continue to be spread out beyond 900+ so that we can identify and rank the best players.
 
-Overall, we find that the new rescaled distributions maintain their consistency across years. As opposed to the original distributions, the percentiles now appear at consistent ratings even on an year-by-year basis.
+Overall, we find that the new rescaled distributions maintain their consistency across years. Unlike the original distributions, the percentiles now appear at consistent ratings even on an year-by-year basis.
 
 # Where are the percentiles?
 Let us now look at how the percentiles are distributed, similar to figure 2.4. Here, we will plot the percentiles on both the original and rescaled normal versions of the yearly average rating distributions for comparison.
