@@ -933,6 +933,9 @@ Example: Don Bradman’s rating during 1929-1932:
   >
   > It is clear to us that there was some kind of early-career penalty applied to Bradman's ratings in the first 3-4 years of his career.
 
+> [!NOTE]
+> Note that cricket ratings did not exist in the 1930s when Bradman was playing. We use his example only to demonstrate how ratings for even the greatest players do not match their actual performances in the early stage of their careers.
+
 We identify the following patterns about early career ratings:
 * Both Bradman and Warne took 2-3 years to get to the top in Test cricket.
 * MS Dhoni, Kevin Pietersen and Shaun Pollock all took 1-2 years to get to the top in ODIs.
@@ -1185,7 +1188,7 @@ In summary, we found that the percentage rating drop for missed matches has alwa
 We also noted that limited-overs gains and drops are highly concentrated at lower percentages, with ODI batsmen seeing particularly small single-day drops as a percentage of rating.
 
 ## Mystery Balance
-We have mentioned more than once in this chapter that single-day gains are larger than drops. Let us now take a closer look at these differences.
+We have noticed more than once in this chapter that single-day gains are larger than drops. Let us now take a closer look at this difference.
 
 Table 4.1 below shows a summary of all single-day gains and drops in all formats.
 
@@ -1193,23 +1196,23 @@ Table 4.1 below shows a summary of all single-day gains and drops in all formats
 
 <details><summary> Show Table 4.1 </summary><br>
 
-| Format | Type | Gain/Drop | No. of <br> Changes | Average <br> Change | Median <br> Change | Total <br> Change |
+| Format | Type | Change | No. of <br> Changes | Average <br> Change | Median <br> Change | Total <br> Change |
 | :-- | :-- | :-- | --: | --: | --: | --: |
-| Test | Batting | Gain | 8 080 | 27.23 | 20 | 219 978 |
+| Test | Batting | Gain | 8 080 | +27.23 | +20 | +219 978 |
 | Test | Batting | Drop | 14 688 | -14.84 | -10 | -217 919 |
-| Test | Bowling | Gain | 4 592 | 26.65 | 19 | 122 360 |
+| Test | Bowling | Gain | 4 592 | +26.65 | +19 | +122 360 |
 | Test | Bowling | Drop | 9 082 | -11.97 | -7 | -108 693 |
-| ODI | Batting | Gain | 13 501 | 13.22 | 9 | 178 458 |
+| ODI | Batting | Gain | 13 501 | +13.22 | +9 | +178 458 |
 | ODI | Batting | Drop | 27 206 | -6.15 | -5 | -167 334 |
-| ODI | Bowling | Gain | 10 080 | 13.70 | 11 | 138 092 |
+| ODI | Bowling | Gain | 10 080 | +13.70 | +11 | +138 092 |
 | ODI | Bowling | Drop | 23 135 | -5.51 | -3 | -127 458 |
-| T20I | Batting | Gain | 1 898 | 21.63 | 14 | 41 046 |
+| T20I | Batting | Gain | 1 898 | +21.63 | +14 | +41 046 |
 | T20I | Batting | Drop | 4 291 | -10.60 | -10 | -45 496 |
-| T20I | Bowling | Gain | 2 293 | 17.54 | 14 | 40 210 |
+| T20I | Bowling | Gain | 2 293 | +17.54 | +14 | +40 210 |
 | T20I | Bowling | Drop | 4 180 | -9.60 | -10 | -40 131 |
 </details>
 
-> **Table 4.1**: Summary of single-day changes for all formats.
+> **Table 4.1**: Summary of single-day changes in all formats.
 > Only changes where the previous day's rating was at least 500 are included.
 
 #### Observations
@@ -1218,7 +1221,7 @@ We note the following:
 * The average gains are 1.5x ~ 2.5x larger than drops in every format.
 * The total change for gains and drops are almost equal in some formats (Test Batsmen and T20I Bowlers), and within +/-10% of each other in other formats.
 
-In summary, we find that even though there is an imbalance in the total number of gains and drops and in the percentage of rating points gained or lost in each change, the total number of rating points gained and lost over time are mysteriously balanced.
+In summary, we find that even though there is an imbalance in the total number of gains and drops and in the rating points gained or lost in each change, the total number of rating points gained and lost over time are mysteriously balanced.
   > We don't understand what causes this mystery balance, but it alleviates our earlier concerns about the imbalance between gains and drops.
 
 What happens if we now remove the drops due to missed matches? Let's find out.
@@ -1226,42 +1229,42 @@ What happens if we now remove the drops due to missed matches? Let's find out.
 We don't know exactly which drops are due to missed matches.
   > For example, a test bowler may lose 1% of rating points because they missed a match, or because their r-score for that match was lower than their existing rating.
 
-We will therefore make an educated guess. Let's take all drops in the rating intervals containing 0.5%, 1% or 2% (depending on format and year) from figure 2.3 and sample them down to the average counts of their adjacent intervals.
+We will therefore make a guess. Let's take all drops in the rating intervals containing 0.5%, 1% or 2% (depending on format and year) from figure 4.4 and sample them down to the average counts of their adjacent intervals.
   > We are left with what should be a representative sample of drops from played matches in those intervals.
   >
   > The results aren't perfect, but they are good enough to make sense of aggregate numbers.
 
 Table 4.2 below shows the same single-day change data as in Table 4.1, but for likely played matches only.
-  > Note that the gains are the same as in Table 4.1 and only values for drops have changed.
+  > Note that the gains in table 4.2 are the same as in table 4.1. Only values for drops have changed.
 
 ### Table 4.2
 
 <details><summary> Show Table 4.2 </summary><br>
 
-| Format | Type | Gain/Drop | No. of <br> Changes | Average <br> Change | Median <br> Change | Total <br> Change |
+| Format | Type | Change | No. of <br> Changes | Average <br> Change | Median <br> Change | Total <br> Change |
 | :-- | :-- | :-- | --: | --: | --: | --: |
-| Test | Batting | Gain | 8 080 | 27.23 | 20 | 219 978 |
+| Test | Batting | Gain | 8 080 | +27.23 | +20 | +219 978 |
 | Test | Batting | Drop | 10 096 | -18.76 | -17 | -189 384 |
-| Test | Bowling | Gain | 4 592 | 26.65 | 19 | 122 360 |
+| Test | Bowling | Gain | 4 592 | +26.65 | +19 | +122 360 |
 | Test | Bowling | Drop | 4 553 | -17.50 | -15 | -79 657 |
-| ODI | Batting | Gain | 13 501 | 13.22 | 9 | 178 458 |
+| ODI | Batting | Gain | 13 501 | +13.22 | +9 | +178 458 |
 | ODI | Batting | Drop | 18 905 | -7.32 | -7 | -138 389 |
-| ODI | Bowling | Gain | 10 080 | 13.70 | 11 | 138 092 |
+| ODI | Bowling | Gain | 10 080 | +13.70 | +11 | +138 092 |
 | ODI | Bowling | Drop | 13 492 | -7.09 | -6 | 95 615 |
-| T20I | Batting | Gain | 1 898 | 21.63 | 14 | 41 046 |
+| T20I | Batting | Gain | 1 898 | +21.63 | +14 | +41 046 |
 | T20I | Batting | Drop | 2 287 | -11.06 | -8 | -25 303 |
-| T20I | Bowling | Gain | 2 293 | 17.54 | 14 | 40 210 |
+| T20I | Bowling | Gain | 2 293 | +17.54 | +14 | +40 210 |
 | T20I | Bowling | Drop | 1 803 | -9.57 | -7 | -17 263 |
 </details>
 
-> **Table 4.2**: Summary of single-day changes for all formats from likely played matches.
+> **Table 4.2**: Summary of single-day changes from likely played matches in all formats.
 > Only changes where the previous day's rating was at least 500 are included.
 
 #### Observations
 We note the following:
 * The number of changes for gains and drops are roughly balanced now.
 * Total changes are no longer balanced, as expected.
-* Both average and median values for gains are larger than drops, as we noticed in figures 4.2 - 4.5 above.
+* Both average and median values for gains are larger than drops, as we noticed in figures 4.3 - 4.5 above.
   * In Test cricket, the average gains are ~1.5x larger than average drops.
   * In limited-overs formats, the average gains are ~2x larger than average drops.
   * The average gains and drops are almost identical between batting and bowling in Tests and ODIs.
@@ -1863,7 +1866,9 @@ The practice of penalising players 0.5 - 2% of rating points for missing a game 
 * If a player hasn’t played at least 50% of their team’s games in a moving window of the past one year (or the last 20-30 games played by the team), simply remove them from the rankings list.
 * Continue updating their ratings like usual for their future innings but without including them on the rankings list.
 * If and when the player meets the criteria of 50% of their team’s games in the future, start including them in the rankings list again.
-* Maintain a separate “Inactive players” list where ratings for these players can be viewed. If a player hasn’t played any games in the last 1-2 years, remove them from all ratings lists.
+* Maintain a separate “Inactive players” list where ratings for these players can be viewed. If a player hasn’t played any games for their team in the last 1-2 years, remove them from all ratings lists.
+
+Some adjustments may need to be made to the rating algorithm to balance rating point gains and drops again (as seen in Chapter 4).
 
 We believe that this method solves the problems created due to the challenges of the modern game, while also allowing the removal of players from the list that have been dropped from the team or have retired without announcement. Additionally, it also removes the need for penalising players early in their careers.
 
@@ -1887,7 +1892,7 @@ We strongly recommend that the ICC adopts the GM formula that we have proposed t
 
 ### 4. Apply changes retroactively
 During our investigation we found the following changes in the ratings algorithm:
-* In 2021-22 the ICC changed the percentage of rating points lost per missed game from 0.5% for ODIs and 2% for T20Is to 1% for each, bringing them at par with Test cricket.
+* In 2021-22 the ICC changed the percentage of rating points lost per missed match from 0.5% for ODIs and 2% for T20Is to 1% for each, bringing them at par with Test cricket.
 * In 2008, there was a sudden drop in ODI bowlers’ ratings, likely due to a change in algorithm for scoring ODI bowlers’ performances.
 * We have also spotted some more gradual but substantial changes in the top Test batsmen’s ratings between 1994-2008, and in ODI batsmen’s ratings during 2002-2010 that might have been due to a change in the algorithm.
 
