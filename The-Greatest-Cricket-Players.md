@@ -81,13 +81,16 @@ To be considered one of the greatest, a player should meet the following criteri
 > This is why Sachin Tendulkar (IND) is remembered as a GOAT today but Kevin Pietersen (ENG) isn't.
 
 ## GOAT vs the Competition
-Speaking of Sachin Tendulkar, here's how he compared to the competition.
+Speaking of Sachin Tendulkar (IND), here's how he compared to the competition.
 
 Figure 1 below shows Tendulkar's ODI batting ratings for the 22-year period span of his career (1991-2012). Ratings for seven other top ODI batsmen are also plotted for comparison.
 
 _Figure 1 goes here_
 
-Note how Tendulkar hardly ever had the top rating among ODI batsmen. Table 1 below shows a summary.
+Note how Tendulkar hardly ever had the top rating among ODI batsmen.
+  > Even his best-ever rating of 887 (on 1998-11-13) came at a time when Brian Lara (WI) had an identical rating of 886.
+
+Table 1 below shows a summary of top-rated players from figure 1 compared to Tendulkar.
 
 | Years | Top Player(s) |
 | ---: | :--- |
@@ -103,7 +106,7 @@ Note how Tendulkar hardly ever had the top rating among ODI batsmen. Table 1 bel
 >
 > There were other top-ranked players like Mike Hussey (AUS), Sanath Jayasuriya (SL), AB de Villiers (SA) and many more during this period, but we have only shown the 7 players that were at the top for the longest time.
 
-It doesn't look great for Tendulkar until you consider this fact:
+All this doesn't look great for Tendulkar until you consider this fact:
 
 Sachin was among the World's Top 5 ODI batsmen for a total of 3878 calendar days during this time.
   > That's more than 10 total years during his 22-year career!
