@@ -101,7 +101,7 @@ Note how Tendulkar hardly ever had the top rating among ODI batsmen. Table 1 bel
 
 > **Table 1**: Summary of players who had a higher ODI batting rating than Sachin Tendulkar from 1991 to 2012.
 >
-> There were other top-ranked players like Mike Hussey (AUS), Sanath Jayasuriya (SL), AB de Villiers (SA) and many others during this period, but we have only shown the 7 players that were at the top for the longest time.
+> There were other top-ranked players like Mike Hussey (AUS), Sanath Jayasuriya (SL), AB de Villiers (SA) and many more during this period, but we have only shown the 7 players that were at the top for the longest time.
 
 It doesn't look great for Tendulkar until you consider this fact:
 
