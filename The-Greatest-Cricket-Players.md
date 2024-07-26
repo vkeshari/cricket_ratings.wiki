@@ -103,9 +103,8 @@ Note how Tendulkar hardly ever had the top rating among ODI batsmen. Table 1 bel
 >
 > There were other top-ranked players like Mike Hussey (AUS), Sanath Jayasuriya (SL), AB de Villiers (SA) and many others during this period, but we have only shown the 7 players that were at the top for the longest time.
 
-This doesn't look great for Tendulkar until you consider this:
-
-Sachin was among the World's top 5 ODI batsmen for a total of 3878 calendar days during this time.
+It doesn't look great for Tendulkar until you consider this fact:
+* Sachin was among the World's Top 5 ODI batsmen for a total of 3878 calendar days during this time.
   > That's more than 10 total years during his 22-year career!
 
-This is an example of the kind of greatness we are trying to uncover in our analysis that a list of best-ever ratings never can.
+> This is an example of the kind of greatness we are trying to uncover in our analysis that a list of best-ever ratings never can.
