@@ -5,7 +5,9 @@
 
 ## What are Player Rankings?
 
-The ICC maintains and publishes a list of batting, bowling and all-rounder rankings for each format on their [Rankings Website](https://www.icc-cricket.com/rankings). Players are assigned ratings on a scale of 0 to 1000 based on their recent performances, and then ranked in decreasing order of rating. These ratings (and therefore rankings) are updated regularly: usually at least once a week per format when international cricket is played in that format. At any given time, the top 100 ranked batsmen, bowlers and all-rounders and their ratings in each format can be viewed on the rankings website.
+The ICC maintains and publishes a list of batting, bowling and all-rounder rankings for each format on their [Rankings Website](https://www.icc-cricket.com/rankings). Players are assigned ratings on a scale of 0 to 1000 based on their recent performances, and then ranked in decreasing order of rating.
+
+These ratings (and therefore rankings) are updated regularly: usually at least once a week per format when international cricket is played in that format. At any given time, the top 100 ranked batsmen, bowlers and all-rounders and their ratings in each format can be viewed on the rankings website.
 
 ## Background
 
@@ -35,7 +37,9 @@ In his 7-year long ODI career:
 
 Overall, while Garner did achieve a best-ever rating of 940, he was an outstanding top-rated bowler for only 2 out of 7 years (or ~30%) of his ODI career.
 
-> Moreover, 900+ ratings were all too common for ODI bowlers in the 1980s. Due to changes in the rating algorithm for ODI bowlers since then, today's top ODI bowlers rarely achieve a rating above 800. This makes it impossible to compare today's Bumrah to yesterday's McGrath.
+> Moreover, 900+ ratings were all too common for ODI bowlers in the 1980s. Due to changes in the rating algorithm for ODI bowlers since then, today's top ODI bowlers rarely achieve a rating above 800.
+>
+> This makes it impossible to compare today's Bumrah to yesterday's McGrath.
 
 Clearly, the ICC's ranking based on best-ever ratings can use some improvement.
 
@@ -49,7 +53,9 @@ We are defining greatness in terms of players' ratings only.
 
 Cricket is so, so much more than that.
 
-> However, most articles about top players that we have read online (including those from reputed websites) are either completely subjective or they have used less sophisticated numbers like averages and strike rates in their analysis. Ratings already account for many shortcomings of these basic statistics, by taking into account several factors about a match such as playing conditions and opposition strength.
+> However, most articles about top players that we have read online (including those from reputed websites) are either completely subjective or they have used less sophisticated numbers like averages and strike rates in their analysis.
+>
+> Ratings already account for many shortcomings of these basic statistics, by taking into account several factors about a match such as playing conditions and opposition strength.
 
 With all our insights about the nuances of the ratings system from our deep-dive, we can use the 100+ years of ratings data at our disposal to create what we believe is a much more thorough all-time ranking system.
 

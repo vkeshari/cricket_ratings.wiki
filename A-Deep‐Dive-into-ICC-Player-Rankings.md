@@ -2,7 +2,9 @@
 
 ## What are Player Rankings?
 
-The ICC maintains and publishes a list of batting, bowling and all-rounder rankings for each format on their [Rankings Website](https://www.icc-cricket.com/rankings). Players are assigned ratings on a scale of 0 to 1000 based on their recent performances, and then ranked in decreasing order of rating. These ratings (and therefore rankings) are updated regularly: usually at least once a week per format when international cricket is played in that format. At any given time, the top 100 ranked batsmen, bowlers and all-rounders and their ratings in each format can be viewed on the rankings website.
+The ICC maintains and publishes a list of batting, bowling and all-rounder rankings for each format on their [Rankings Website](https://www.icc-cricket.com/rankings). Players are assigned ratings on a scale of 0 to 1000 based on their recent performances, and then ranked in decreasing order of rating.
+
+These ratings (and therefore rankings) are updated regularly: usually at least once a week per format when international cricket is played in that format. At any given time, the top 100 ranked batsmen, bowlers and all-rounders and their ratings in each format can be viewed on the rankings website.
 
 > [!NOTE]
 > Note that player rankings are independent from team rankings, which are also published by the ICC on the same website. Team rankings are used to determine qualification for certain tournaments including World Cups.
@@ -34,9 +36,12 @@ The ICC does not disclose the algorithms used for calculating players’ ratings
 
 # Our Dataset
 We do not have any details about the rating algorithm, so we cannot rebuild current or historical ratings data ourselves.
-> Let’s assume that there is a complex set of calculations involved that are backed by strong statistical methods, and that the ratings are calculated and published accurately and in good faith.
+  > Let’s assume that there is a complex set of calculations involved that are backed by strong statistical methods, and that the ratings are calculated and published accurately and in good faith.
 
-We can, however, do the next best thing. These ratings have been calculated back in time all the way to the first international matches in each format. The ICC makes all-time best ratings, as well as date-specific top 100 ratings, for both batting and bowling and for each format available publicly. With some computer internet magic, we were able to obtain a full history of ratings for every day going back to the year 1901.
+We can, however, do the next best thing.
+  > These ratings have been calculated back in time all the way to the first international matches in each format. The ICC makes all-time best ratings, as well as date-specific top 100 ratings, for both batting and bowling and for each format available publicly.
+
+With some computer internet magic, we were able to obtain a full history of ratings for every day going back to the year 1901.
 
 Our dataset contains ratings for each format on every day in the following time periods:
 | Format | Start Date | End Date |
