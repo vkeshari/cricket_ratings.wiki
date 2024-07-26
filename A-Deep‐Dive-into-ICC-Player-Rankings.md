@@ -479,7 +479,9 @@ This is the same histogram as figure 2.1, with the following changes:
 * Percentiles are now plotted at increments of 10.
   > This is averaged interval data, so we can’t make more precise estimates about where those percentiles lie.
 * The total number of players on each date has been normalised to 100 before averaging the counts for each interval over those dates.
-  > Normalisation is just a fancy way of saying that if there were, say, 50 total players on a date, we counted each player twice on that date so that the graph thinks that there were a total of 100 players instead. If there were 40 players on another date, we counted each player 2.5 times on that date to make the total 100. If there were 30 players, each player 3.33 times. If there were 60 players, each player 1.67 times. And similarly for every date. The final averaged histogram, then, has equal contribution from each date and it also shows interval counts assuming a total of 100 players.
+  > Normalisation is just a fancy way of saying that if there were, say, 50 total players on a date, we counted each player twice on that date so that the graph thinks that there were a total of 100 players instead. If there were 40 players on another date, we counted each player 2.5 times on that date to make the total 100. If there were 30 players, each player 3.33 times. If there were 60 players, each player 1.67 times. And similarly for every date.
+  >
+  > The final averaged histogram, then, has equal contribution from each date and it also shows interval counts assuming a total of 100 players.
 * Skewness and Excess Kurtosis for the distribution are also shown in the upper right corner.
   > Skewness is a measure of symmetry. Perfectly symmetrical distributions have skewness 0.
   >
