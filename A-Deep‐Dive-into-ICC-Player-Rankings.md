@@ -1666,10 +1666,13 @@ The rescaled distributions are not perfectly (or even nearly) normal in shape. T
   >
   > 500 is now the rating of the “average, middle-of-the-pack” player, exactly what it intuitively suggests.
 * The higher percentiles, too, are at similar ratings in all three graphs: ~650 for p75 and ~780 for p90.
-* There are hardly any players with ratings below 150 or above 900 in the rescaled batting and bowling graphs.
+* The skewness has also been reduced to near-zero in all rescaled graph.
+* We note that there are hardly any players with ratings below 150 or above 900 in the rescaled batting and bowling graphs.
   > This is a property of the normal distribution: Ratings become rarer as we move away from the middle value.
+  >
+  > However, we note that Kurtosis is about -1 in each rescaled graph, indicating that outliers are less frequent than they would be in a normal distribution.
 
-In summary, the rescaled ratings have a flatter distribution with median in the middle at 500. While numerically normally distributed, the distribution retains its local variances.
+In summary, the rescaled ratings have a flatter distribution with median in the middle at 500. While numerically normally distributed, the distribution retains its local variances with fewer outliers.
 
 ## Test Bowling 1952-1992
 Let us take another look at test bowling in the forty year period 1952-1992, but instead of the average distributions by decade we will look at yearly average distributions for each year in the time period, and compare them to their rescaled normal versions.
@@ -1699,16 +1702,18 @@ We notice the following.
 * The yearly average distributions in the graphs change by a lot each year, both in the original and rescaled normal graphs.
   * In the original graph, the players move all over the place, concentrated at lower ratings in some years and spread out across the rating scale in others.
   * However, in the rescaled normal graph they are always centrally located around rating 500 and only the average counts of the intervals changes between years.
+* Skewness is anywhere between 0.28 and 1.01 in the original graphs, but is always between 0 and 0.2 in the rescaled graphs.
 * The percentiles also move all over the place in the original graph, but are remarkably consistent in the rescaled normal version.
   > This makes it possible to say, for example, that a player with rating above 780 is likely to be in the top 10% of players.
-* There are hardly any players below a rating of 200 in the rescaled normal graph, and none below 150 at all.
-  > This is similar to what we saw in figure 6.1 above: A property of the normal distribution.
-* On the other side of the scale, we see that in the rescaled normal graph there are always some players are in the 800-900 rating range and sometimes there are players above 900 as well.
-  > This is because the original distribution was more concentrated at lower ratings and more spread out at higher ratings.
-  >
-  > This also works in our favor, because we do want players at high ratings to continue to be spread out beyond 900+ so that we can identify and rank the best players.
+* There is an imbalance in outliers between lower and higher ratings in the rescaled graphs, similar to figure 6.1 above.
+  * There are hardly any players below a rating of 200 in the rescaled normal graph, and none below 150 at all.
+    > This is similar to what we saw in figure 6.1 above: A property of the normal distribution but with fewer outliers (negative kurtosis)
+  * On the other side of the scale, we see that in the rescaled normal graph some players are always in the 800-900 rating range and sometimes there are players above 900 as well.
+    > This is because the original distribution was more concentrated at lower ratings and more spread out at higher ratings.
+    >
+    > This works in our favor, because we do want players at high ratings to continue to be spread out beyond 900+ so that we can identify and rank the best players.
 
-Overall, we find that the new rescaled distributions maintain their consistency across years. Unlike the original distributions, the percentiles now appear at consistent ratings even on an year-by-year basis.
+Overall, we find that the new rescaled distributions maintain their consistency across years. Unlike the original distributions, skewness has been reduced to close to zero and the percentiles also appear at consistent ratings even on an year-by-year basis.
 
 # Where are the percentiles?
 Let us now look at how the percentiles are distributed, similar to figure 2.4. Here, we will plot the percentiles on both the original and rescaled normal versions of the yearly average rating distributions for comparison.
