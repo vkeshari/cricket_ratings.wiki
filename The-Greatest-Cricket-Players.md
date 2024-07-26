@@ -20,7 +20,6 @@ In this report, we will utilise all the insights we have gained from ratings dat
 To the best of our knowledge, this is the most detailed and statistically thorough report ever written on the topic. We hope you will enjoy it.
 
 ## Motivation
-
 The ICC publishes a list of Best-ever Ratings for batsmen and bowlers in every format, but they merely list the top ratings achieved by each player at any time during their career regardless of their ratings during the span of their careers, or the ratings of their competition during that time.
 
 For example: The best-ever ODI bowler of all time according to the ICC's list is Joel Garner (WI), who achieved a career-best rating of 940 on 1985-04-17. This is a great achievement, but we need to look at it in context. In his 7-year long ODI career:
@@ -34,11 +33,32 @@ Moreover, 900+ ratings were all too common for ODI bowlers in the 1980s. Due to 
 
 Clearly, the ICC's ranking based on best-ever ratings can use some improvement.
 
+And in this report we're going to do exactly that.
+
 ## The Limitations of Ratings
-This should go without saying, but ratings do not tell the full story about a player's performance. A player's rating is just a number between 0 and 1000 that indicates their current form based on the moving average of a secretive formula used by the ICC.
+
+We are defining greatness in terms of players' ratings only.
+
+> This should go without saying, but ratings do not tell the full story about a player's career. A player's rating is just a number between 0 and 1000 that indicates their current form based on the moving average of a secretive formula used by the ICC.
 
 Cricket is so, so much more than that.
 
-However, most articles of top players that we have read online including those from reputed websites are either completely subjective, or they have used less sophisticated numbers like averages and strike rates in their analysis.
+> However, most articles about top players that we have read online (including those from reputed websites) are either completely subjective or they have used less sophisticated numbers like averages and strike rates in their analysis. Ratings already account for many shortcomings of these basic statistics, by taking into account several factors about a match such as playing conditions and opposition strength.
 
-Assuming player ratings to be the ground-truth for performance, and making some adjustments and aggregations over time, we believe that we have come up with the most rigorously defined all-time rankings for players in each format.
+With all our insights about the nuances of the ratings system from our deep-dive, we can use the 100+ years of ratings data at our disposal to create what we believe is a much more thorough all-time ranking system.
+
+We will do the following:
+* First, we will assume that a player's ratings are the ground-truth for their form and performance.
+* Then, we will make adjustments and aggregations over time to the ratings data to account for the flaws in the ratings system that we have identified in our deep-dive.
+* Finally, we will apply a rigorously defined criteria to our ratings data to identify the greatest players of all time in each format.
+
+> So, as long as we all agree that the ratings system is far from perfect, that greatness is subjective, and that this is just a silly list-making exercise, let's dive right into it.
+
+# Greatness
+
+## What makes a player "Great"?
+To be considered one of the greatest, a player should meet the following criteria:
+1. They must have been the best (or one of the best) players in the World at some point in their career,
+1. They must have outperformed most of the competition at some point in their career, and
+1. They must have done both of the above for a longer period of time than others.
+
