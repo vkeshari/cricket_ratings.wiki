@@ -484,8 +484,8 @@ This is the same histogram as figure 2.1, with the following changes:
   > Skewness is a measure of symmetry. Perfectly symmetrical distributions have skewness 0.
   >
   > In our ratings data: the higher the skewness, the more the players are concentrated on the left side of the distribution (at lower ratings).
-  >
-  > Don't worry about Kurtosis. We have plotted it for informational purposes only and won't be discussing it.
+  
+  > Excess Kurtosis is a measure of outliers. We have plotted it here for informational purposes only and won't be discussing it until chapter 6.
 </details>
 
 <details><summary> View Figure 2.2 </summary><br>
