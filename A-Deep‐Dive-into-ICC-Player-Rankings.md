@@ -953,7 +953,7 @@ We identify the following patterns about early career ratings:
 * Both Bradman and Warne took 2-3 years to get to the top in Test cricket.
 * MS Dhoni, Kevin Pietersen and Shaun Pollock all took 1-2 years to get to the top in ODIs.
 * Rashid Khan and Jasprit Bumrah both reached top rankings in only 6 months in T20Is, but Aiden Markram and Suryakumar Yadav took 1-1.5 years to get there.
-  > Very early days for limited-overs players are not shown because their ratings were lower than the top 100 ranks.
+  > Very early days for limited-overs players are not shown because the players' ratings were lower than the top 100 ranks.
 
 We notice that all players, batsmen and bowlers, across all three formats and throughout history start their career with a low rating and slowly build up towards a stable rating. This happens regardless of a player’s actual performances during their first few matches.
 
@@ -965,7 +965,7 @@ We also notice that the time it takes to lose this early-career penalty seems to
 > * We think that this average might be calculated on at least a minimum number of innings, with recent innings likely weighed higher. If less than the minimum number of innings have been played, the moving average assumes zero ratings for the remaining innings.
 > * The moving average therefore stays low until enough innings have been played to match the minimum number of innings.
 >
-> This is just a guess though.
+> This is just a guess though. It is also possible that a damping factor is intentionally applied to players' ratings for the first few games of their careers.
 
 ## You Snooze, You Lose
 It is said that player ratings measure a player’s current and recent form. Part of it is due to the changing moving average as a player puts in good or bad performances, but an equally important part is selection on the national team.
