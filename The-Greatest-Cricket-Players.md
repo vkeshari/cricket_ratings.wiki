@@ -49,8 +49,8 @@ With all our insights about the nuances of the ratings system from our deep-dive
 
 We will do the following:
 * First, we will assume that a player's ratings are the ground-truth for their form and performance.
-* Then, we will make adjustments and aggregations over time to the ratings data to account for the flaws in the ratings system that we have identified in our deep-dive.
-* Finally, we will apply a rigorously defined criteria to our ratings data to identify the greatest players of all time in each format.
+* Then, we will make adjustments and aggregations over time to the ratings data to account for some of the flaws in the ratings system that we identified in our deep-dive.
+* Finally, we will apply a rigorously defined criteria to our adjusted and aggregated ratings data to identify the greatest players of all time in each format.
 
 > So, as long as we all agree that the ratings system is far from perfect, that greatness is subjective, and that this is just a silly list-making exercise, let's dive right into it.
 
