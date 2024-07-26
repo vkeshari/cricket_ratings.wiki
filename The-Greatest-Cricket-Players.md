@@ -6,7 +6,7 @@
 In our report on [ICC Player Rankings](https://www.icc-cricket.com/rankings), we took a deep-dive into historical ratings data. We looked at how the ratings data is distributed and how it changes over time. We then identified several quirks of the algorithm that can affect players' ratings in unexpected ways. Finally, we proposed several improvements to the ratings system to make it more reliable and better adapted to the modern game.
 
 > [!TIP]
-> If you are mathematically-inclined and interested in knowing more about our findings, we encourage you to read the [[full report on our deep-dive | A Deep Dive into ICC Player Rankings]].
+> If you are mathematically-inclined and interested in knowing more about player ratings, we encourage you to read the [[full report on our deep-dive | A Deep‐Dive into ICC Player Rankings]].
 > > We know you're reading, Mike Hussey. Just click the link already.
 
 In this report, however, we will take a more casual and light-hearted approach to analysing all the ratings data we have collected and ask ourselves a simple question: **Who are the greatest players of all time?**
