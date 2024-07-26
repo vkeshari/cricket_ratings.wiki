@@ -53,7 +53,7 @@ We are defining greatness in terms of players' ratings only.
 
 Cricket is so, so much more than that.
 
-> However, most articles about top players that we have read online (including those from reputed websites) are either completely subjective or they have used less sophisticated numbers like averages and strike rates in their analysis.
+> Most articles about top players that we have read online (including those from reputed publications) are either completely subjective or they have used less sophisticated numbers like averages and strike rates in their analysis.
 >
 > Ratings already account for many shortcomings of these basic statistics, by taking into account several factors about a match such as playing conditions and opposition strength.
 
@@ -74,3 +74,36 @@ To be considered one of the greatest, a player should meet the following criteri
 1. They must have outperformed most of the competition at some point in their career, and
 1. They must have done both of the above for a longer period of time than others.
 
+> We want to emphasise point 3 above: In our opinion, it is not enough for a player to achieve a top rating that is much higher than their contemporaries one or two times or for a short period in their careers.
+>
+> **It is consistency and longevity that make a player great**.
+>
+> This is why Sachin Tendulkar (IND) is remembered as a GOAT today but Kevin Pietersen (ENG) isn't.
+
+## GOAT vs the Competition
+Speaking of Sachin Tendulkar, here's how he compared to the competition.
+
+Figure 1 below shows Tendulkar's ODI batting ratings for the 22-year period span of his career (1991-2012). Ratings for seven other top ODI batsmen are also plotted for comparison.
+
+_Figure 1 goes here_
+
+Note how Tendulkar hardly ever had the top rating among ODI batsmen. Table 1 below shows a summary.
+
+| Years | Top Player(s) |
+| ---: | :--- |
+| 1991-1992 | Dean Jones (AUS) was ranked higher |
+| 1993-1998 | Brian Lara (WI) was ranked higher |
+| 1999-2001 | Michael Bevan (AUS) was ranked higher |
+| 2002-2004 | Tendulkar jostled for top position with others |
+| 2005-2007 | Adam Gilchrist (AUS) and Ricky Ponting (AUS) were both ranked higher|
+| 2008-2010 | MS Dhoni (IND) was ranked higher |
+| 2011-2012 | Hashim Amla (SA) was ranked higher |
+
+> **Table 1**: Summary of players who had a higher ODI batting rating than Sachin Tendulkar from 1991 to 2012.
+>
+> There were other top-ranked players like Mike Hussey (AUS), Sanath Jayasuriya (SL), AB de Villiers (SA) and many others during this period, but we have only shown the 7 players that were at the top for the longest time.
+
+However, Sachin was among the World's top 5 ODI batsmen for a total of 3878 calendar days during this time.
+  > That's more than 10 total years during his 22-year career!
+
+This is an example of the kind of greatness we are trying to uncover in our analysis that a list of best-ever ratings never can.
