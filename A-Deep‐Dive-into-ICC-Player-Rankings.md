@@ -718,6 +718,8 @@ This is the same histogram that we saw in figures 2.2 and 2.3, with the followin
   > Some examples of percentile fractions:
   >  * Example 1: If the middle value is at a rating of 600, pf50 is $\frac{600-500}{1000-500} = 0.2$.
   >  * Example 2: If the upper quartile is at a rating of 720, pf75 is $\frac{720-500}{1000-500} = 0.44$.
+  
+  > Similarly, the skew and kurtosis are also shown for informational purposes onle. They do not give us any statistical insights into the data.
 
 > Note that we are still looking at averages over all days of a year in each graph, and the player counts are normalised to 100 as usual.
 </details>
@@ -773,7 +775,7 @@ This is the same type of interval graph as figure 2.5, with the following differ
   > “500+ players” here means players with a rating above 500.
   >
   > In other words, of all the players that have a rating above 500 in each year, what percentage on average in each year have a rating above the rating threshold on the left?
-* For each rating threshold on the left, the intervals in the graph represent the same statistics as in figure 2.5 (also shown on the legend in the upper right).
+* For each rating threshold on the left, the intervals in the graph represent the same statistics as in figure 2.5 (also shown in the upper right as legend).
 
 > Note: Data from the year 2020 has been excluded from this graph.
 </details>
@@ -1771,7 +1773,7 @@ Figure 6.4 below shows three graphs, one each for the regular and rescaled norma
 * The first graph is the same interval graph as figure 2.5.
 * The second graph has all the same parameters but with the underlying distribution rescaled to a normal distribution like in figure 6.2 above.
 * The third graph zooms into the top-left corner (500-1000 rating range and 0% ~ 50% range of players) of the second graph, with rating thresholds at steps of 20 each similar to the interval graphs that we saw in figure 3.2.
-* The statistics represented by various intervals in all three graphs are the same as in earlier sections, and are also shown in the legend on the upper right.
+* The statistics represented by various intervals in all three graphs are the same as in earlier sections, and are also shown in the upper right as legend.
 </details>
 
 <details><summary> Show Figure 6.4 </summary><br>
