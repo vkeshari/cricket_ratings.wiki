@@ -1,1 +1,32 @@
-_Work in progress_
+> [!WARNING]
+> THIS REPORT IS A **WORK IN PROGRESS**
+
+# Introduction
+
+In our report on [ICC Player Rankings](https://www.icc-cricket.com/rankings), we took a deep-dive into historical ratings data. We looked at how the ratings data is distributed and how it changes over time. We then identified several quirks of the algorithm that can affect players' ratings in unexpected ways. Finally, we proposed several improvements to the ratings system to make it more reliable and better adapted to the modern game.
+
+> [!TIP]
+> If you are mathematically-inclined and interested in knowing more about our findings, we encourage you to read the [full report on our deep-dive | A Deep Dive into ICC Player Rankings].
+> > We know you're reading, Mike Hussey. Just click the link already.
+
+In this report, however, we will take a more casual and light-hearted approach to analysing all the ratings data we have collected and ask ourselves a simple question: **Who are the greatest players of all time?**
+  > To the best of our knowledge, this is the most detailed and statistically thorough report ever written on the topic. We hope you will enjoy it.
+
+## Motivation
+
+The ICC publishes a list of Best-ever Ratings for batsmen and bowlers in every format, but they merely list the top ratings achieved by each player at any time during their career regardless of their ratings during the span of their careers, or the ratings of their competition during that time.
+
+For example: The best-ever ODI bowler of all time according to the ICC's list is Joel Garner (WI), who achieved a rating of 940 on 1985-04-17. This is a great achievement, but we need to look at it in context. During his 7-year long ODI career:
+* Garner was the top-rated bowler in the World for only 2 years between 1987-1989.
+* Dennis Lillee (AUS) had a higher rating than Garner for 3 years between 1980-1983.
+* Richard Hadlee (NZ) had a higher rating than Garner for 1 year (1983), and neck-in-neck with Garner for another 1 year (1984).
+Overall, while Garner did achieve a best-ever rating of 940, he was the top-rated bowler for only 2 years or ~30% of his ODI career.
+
+Moreover, 900+ ratings were all too common for ODI bowlers in the 1980s, but due to changes in the rating algorithm for ODI bowlers in 2008-09 today's top ODI bowlers rarely achieve a rating above 800. This makes it impossible to compare today's Bumrah to yesterday's McGrath.
+
+Clearly, the ICC's ranking based on best-ever ratings can use some improvement.
+
+## The Limitations of Ratings
+This should go without saying, but ratings do not tell the full story about a player's performance. A player's rating is just a number between 0 and 1000 that indicates their current form based on the moving average of a secretive formula used by the ICC, and cricket is so, so much more than that.
+
+However, most articles of top players that we have read online including those from reputed websites have used even less sophisticated numbers like averages, strike rates in their analysis.

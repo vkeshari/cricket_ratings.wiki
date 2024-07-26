@@ -1187,7 +1187,7 @@ In summary, we found that the percentage rating drop for missed matches has alwa
 
 We also noted that limited-overs gains and drops are highly concentrated at lower percentages, with ODI batsmen seeing particularly small single-day drops as a percentage of rating.
 
-## Mystery Balance
+## A Mystery Balance
 We have noticed more than once in this chapter that single-day gains are larger than drops. Let us now take a closer look at this difference.
 
 Table 4.1 below shows a summary of all single-day gains and drops in all formats.
@@ -1229,7 +1229,7 @@ What happens if we now remove the drops due to missed matches? Let's find out.
 We don't know exactly which drops are due to missed matches.
   > For example, a test bowler may lose 1% of rating points because they missed a match, or because their r-score for that match was lower than their existing rating.
 
-We will therefore make a guess. Let's take all drops in the rating intervals containing 0.5%, 1% or 2% (depending on format and year) from figure 4.4 and sample them down to the average counts of their adjacent intervals.
+We will therefore make a guess. Let's take all drops in the rating interval(s) containing 0.5%, 1% or 2% (depending on format and year) from figure 4.4, then sample them down to the average counts of their adjacent intervals.
   > We are left with what should be a representative sample of drops from played matches in those intervals.
   >
   > The results aren't perfect, but they are good enough to make sense of aggregate numbers.
@@ -1250,7 +1250,7 @@ Table 4.2 below shows the same single-day change data as in Table 4.1, but for l
 | ODI | Batting | Gain | 13 501 | +13.22 | +9 | +178 458 |
 | ODI | Batting | Drop | 18 905 | -7.32 | -7 | -138 389 |
 | ODI | Bowling | Gain | 10 080 | +13.70 | +11 | +138 092 |
-| ODI | Bowling | Drop | 13 492 | -7.09 | -6 | 95 615 |
+| ODI | Bowling | Drop | 13 492 | -7.09 | -6 | -95 615 |
 | T20I | Batting | Gain | 1 898 | +21.63 | +14 | +41 046 |
 | T20I | Batting | Drop | 2 287 | -11.06 | -8 | -25 303 |
 | T20I | Bowling | Gain | 2 293 | +17.54 | +14 | +40 210 |
