@@ -480,6 +480,12 @@ This is the same histogram as figure 2.1, with the following changes:
   > This is averaged interval data, so we can’t make more precise estimates about where those percentiles lie.
 * The total number of players on each date has been normalised to 100 before averaging the counts for each interval over those dates.
   > Normalisation is just a fancy way of saying that if there were, say, 50 total players on a date, we counted each player twice on that date so that the graph thinks that there were a total of 100 players instead. If there were 40 players on another date, we counted each player 2.5 times on that date to make the total 100. If there were 30 players, each player 3.33 times. If there were 60 players, each player 1.67 times. And similarly for every date. The final averaged histogram, then, has equal contribution from each date and it also shows interval counts assuming a total of 100 players.
+* Skewness and Excess Kurtosis for the distribution are also shown in the upper right corner.
+  > Skewness is a measure of symmetry. Perfectly symmetrical distributions have skewness 0.
+  >
+  > In our ratings data: the higher the skewness, the more the players are concentrated on the left side of the distribution (at lower ratings).
+  >
+  > Don't worry about Kurtosis. We have plotted it for informational purposes only and won't be discussing it.
 </details>
 
 <details><summary> View Figure 2.2 </summary><br>
@@ -496,7 +502,7 @@ This is the same histogram as figure 2.1, with the following changes:
 
 #### Observations
 * We can now see that the decreasing trend in the previous graph was not an anomaly for that date. There really are a lot more players at low ratings than at high ratings.
-  > On first glance, the averaged counts for ratings seem to be following a geometric distribution (exponential distribution on the continuous scale). More on this later.
+  > On first glance, the averaged counts for ratings seem to be following a half-normal distribution (with skewness close to 1). More on this later.
 * The distribution is flatter for batsmen than for bowlers, that is, more bowlers have lower ratings and fewer bowlers have higher ratings compared to batsmen.
   * The median rating (p50) is about ~200.
     > In other words, half of all players on average had a rating above this value in the 1930s.
@@ -518,7 +524,7 @@ Figure 2.3 below shows the distribution for bowlers during the four decades betw
 
 <details><summary> About this Figure </summary><br>
 
-* This is the same graph as figure 2.2 but only for bowlers.
+* These graphs are similar to figure 2.2 but for bowlers only.
 * The aggregated periods are the 1930s, 1950s, 1960s, 1970s and 1980s.
 
 > Note that even though the actual total number of bowlers went up during these decades as more countries started playing test cricket, each of our graphs is still normalised to 100 players similar to figure 2.2, so they can be compared to each other without making adjustments for total player count.
@@ -551,6 +557,7 @@ We see that the graphs for each decade look very similar
   * The median (p50) is at an average rating of ~220 with range 190 ~ 260 during these decades.
   * The upper quartile (p75) is at an average rating of ~430 with range 370 ~ 500.
   * The top decile (p90) is at an average rating of ~650 with range 550 ~ 720.
+  * The skewness changes by quite a lot between decades. It is as low as 0.52 in the 1970s.
 * There is an odd bump in interval counts at around a rating of 300, that we also saw in the batting graph for the 1930s.
   > We don’t know what causes this bump, but its presence in almost every graph is interesting. It might be due to an underlying quirk in the rating algorithm.
 
