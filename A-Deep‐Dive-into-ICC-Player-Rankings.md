@@ -1339,7 +1339,8 @@ We make the following changes:
   > It may seem fair at first because very few players are good all-rounders. However, we see that only 27% batsmen and only 31% bowlers have ratings below 100. Even if we assume that all the worst batsmen and all the worst bowlers have no overlap, that’s still only 58% of total players.
   >
   > Moreover, 35% batsmen and 43% bowlers each have a rating below 150, or overall 78% assuming no overlap, which is still less than the number of all-rounders below rating 100.
-* The percentiles also lie at very low ratings for all-rounders.
+* The skewness for all-rounders is twice as large as the batting and bowling distributions, and much higher than any other distribution we have seen in sections 2 and 3.
+* All the percentiles also lie at very low ratings for all-rounders.
   * The median rating (p50) is only 20.
     > How can half of all players have an all-rounder rating below 20? The median rating for batsmen and bowlers are 210 and 190 respectively, and this is not even close.
     >
@@ -1347,7 +1348,7 @@ We make the following changes:
   * 75% of all-rounders have a rating below 70, vs 370 each for batsmen and bowlers
   * 90% of all-rounders have a rating below 160, vs 590 and 550 for batsmen and bowlers respectively.
 
-In summary, we find that all-rounder ratings are extremely low compared to batsmen and bowlers. Half of all all-rounders have ratings below 20.
+In summary, we find that all-rounder ratings are extremely low compared to batsmen and bowlers with abnormally high skewness. Half of all all-rounders have ratings below 20.
   > This makes the 0-1000 scale useless for rating all-rounders.
 
 ## A Strange Formula
@@ -1533,9 +1534,10 @@ We see that our new all-rounder distribution looks very similar to batting and b
 * There is a smaller number of players in the 1-50 bucket, but otherwise we see the same decreasing trend.
 * The highest count in an interval is 18, which is between 15 and 23 (highest counts for batting and bowling intervals respectively).
 * The 50th, 75th and 90th percentiles, while lower than those for batting and bowling, are still spaced out somewhat equally and at high enough ratings.
+* At 0.89, the skewness is ~10% less than those for batting and bowling, but is still in the usual range that we saw in sections 2 and 3.
 * Overall, all-rounder ratings are lower than individual batting and bowling ratings, like they should be, but not so low that 90% players are lumped into ratings below 160 like with the classic formula.
 
-In summary, our recommended GM formula is much more intuitive than the one being used currently. At the same time, it produces a more fair distribution that resembles those for batting and bowling while still allowing exceptional all-rounders to shine with high ratings.
+In summary, our recommended GM formula is much more intuitive than the one being used currently. At the same time, it produces a more fair distribution that closely resembles those for batting and bowling while still allowing exceptional all-rounders to shine with higher ratings.
 
 ## The Best Ever All-Rounders
 Finally, since we have defined a new rating formula for all-rounders, we list the top 10 best-ever ratings for all-rounders in each format according to our GM formula in tables 5.4 to 5.6 below.
