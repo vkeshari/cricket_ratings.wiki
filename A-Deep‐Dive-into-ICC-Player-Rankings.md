@@ -719,7 +719,7 @@ This is the same histogram that we saw in figures 2.2 and 2.3, with the followin
   >  * Example 1: If the middle value is at a rating of 600, pf50 is $\frac{600-500}{1000-500} = 0.2$.
   >  * Example 2: If the upper quartile is at a rating of 720, pf75 is $\frac{720-500}{1000-500} = 0.44$.
   
-  > Similarly, the skew and kurtosis are also shown for informational purposes onle. They do not give us any statistical insights into the data.
+  > Similarly, the skew and kurtosis are also shown for informational purposes only. They do not give us any statistical insights into the data.
 
 > Note that we are still looking at averages over all days of a year in each graph, and the player counts are normalised to 100 as usual.
 </details>
@@ -862,13 +862,15 @@ In summary, all six graphs follow different trends.
 
 ### A Note on Distributions
 > [!NOTE]
-> We had earlier noticed that the full range of ratings in figures 2.2 and 2.3 seemed to follow a geometric distribution (or exponential on the continuous scale). Since the geometric distribution is “memoryless”, we should have seen roughly the same distribution in the 500-1000 range of ratings as well.
+> We had earlier noticed that the full range of ratings during the 1930s in figure 2.2 seemed to follow a half-normal distribution with skewness close to 1.
 >
-> We do not see that distribution here in any format, even when we aggregate by decade or by multiple decades at a time. We thereby conclude that the ratings do not follow a geometric distribution.
+> In the decadal average graphs for test bowlers in figure 2.3 we saw that skewness was ~0.75 in most decades and as low as 0.52 in the 1970s.
+>
+> The graphs in figure 3.1, while only plotted on the ratings range of 500-1000, show a wide variation in distribution and skewness between years.
 > 
 > We tried fitting many other distributions to the data on both the full range of ratings in figures 2.2 and 2.3, and the 500-1000 range here. Many distributions from beta to gamma to lognormal to half-logistic fit graphs from different years and all with similar Kolmogorov-Smirnov test statistic, but we did not find a clear winner that can fit the graphs from most years.
 >
-> We conclude that the ratings, while they clearly follow a decreasing trend, do not follow any particular distribution.
+> We conclude that the ratings, while they clearly follow a decreasing trend with positive skewness, do not follow any particular distribution.
 
 -----------------------------------
 
