@@ -345,7 +345,7 @@ These graphs are similar to figure 2.2 above, but instead of counting days when 
   > * ODI Bowlers: Glenn McGrath (AUS), Muttiah Muralidaran (SL), Wasim Akram (PAK)
   > * T20I Batsmen: Aaron Finch (AUS), Mohammad Rizwan (PAK), Alex Hales (ENG)
   > * T20I Bowlers: Adil Rashid (ENG), Wanindu de Silva (SL), Saeed Ajmal (PAK)
-  > 
+
   > All these players show big jumps in the number of days they were at Rank 1 vs Top 3 ranks. Tendulkar, in particular, was among the top 3 ranks for 8x as many days (809) as he was at Rank 1 (101)!
 
 In summary, looking at players who were at the top 3 ranks is more fair to players with long careers who were one of the best in the world throughout.
@@ -360,7 +360,9 @@ In summary, looking at players who were at the top 3 ranks is more fair to playe
 
 <details><summary> About this Figure </summary><br>
 
-These graphs show the top 20 ranked ODI batsmen six months apart on 1999-01-01 and 1999-07-01 respectively. Rating values above 700 are also shown.
+These graphs show the top 20 ranked ODI batsmen six months apart on 1999-01-01 and 1999-07-01 respectively.
+
+Rating values above 700 are also shown.
 </details>
 
 <details><summary> Show Figure 2.3.1 </summary><br>
