@@ -337,13 +337,15 @@ These graphs are similar to figure 2.2 above, but instead of counting days when 
   > However, the two exceptional limited-over bowlers from figures 2.1 and 2.3 still outperform the competition: Shaun Pollock (SA) in ODIs and Rashid Khan (AFG) in T20Is. Similarly, Babar Azam (PAK) stays a class apart among T20I batsmen.
   >
   > This is an indication of just how exceptional these players really are.
-* Several players are now elevated from their previous positions, indicating that they were hiding in the shadows of the top ranked players (at ranks 2 and 3) for most of their careers. Some notable examples:
-  * Test Batsmen: Sachin Tendulkar (IND), Brian Lara (WI), Steve Waugh (AUS)
-  * Test Bowlers: Glenn McGrath (AUS), Shaun Pollock (SA), James Anderson (ENG)
-  * ODI Batsmen: Virat Kohli (IND), Sachin Tendulkar (IND), Ricky Ponting (AUS)
-  * ODI Bowlers: Glenn McGrath (AUS), Muttiah Muralidaran (SL), Wasim Akram (PAK)
-  * T20I Batsmen: Aaron Finch (AUS), Mohammad Rizwan (PAK), Alex Hales (ENG)
-  * T20I Bowlers: Adil Rashid (ENG), Wanindu de Silva (SL), Saeed Ajmal (PAK)
+* Several players are now elevated from their previous positions, indicating that they were hiding in the shadows of the top ranked players (at ranks 2 and 3) for most of their careers.
+  > Some notable examples:
+  > * Test Batsmen: Sachin Tendulkar (IND), Brian Lara (WI), Steve Waugh (AUS)
+  > * Test Bowlers: Glenn McGrath (AUS), Shaun Pollock (SA), James Anderson (ENG)
+  > * ODI Batsmen: Virat Kohli (IND), Sachin Tendulkar (IND), Ricky Ponting (AUS)
+  > * ODI Bowlers: Glenn McGrath (AUS), Muttiah Muralidaran (SL), Wasim Akram (PAK)
+  > * T20I Batsmen: Aaron Finch (AUS), Mohammad Rizwan (PAK), Alex Hales (ENG)
+  > * T20I Bowlers: Adil Rashid (ENG), Wanindu de Silva (SL), Saeed Ajmal (PAK)
+  > 
   > All these players show big jumps in the number of days they were at Rank 1 vs Top 3 ranks. Tendulkar, in particular, was among the top 3 ranks for 8x as many days (809) as he was at Rank 1 (101)!
 
 In summary, looking at players who were at the top 3 ranks is more fair to players with long careers who were one of the best in the world throughout.
