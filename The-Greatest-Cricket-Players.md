@@ -154,7 +154,7 @@ Figure 2.1 below shows batsmen and bowlers in all three formats who were ranked 
 
 <details><summary> About this Figure </summary><br>
 
-This graph shows the players that stayed at Rank 1 for the longest number of calendar days in their career. There is one graph each for batsmen and bowlers and in all three formats.
+These graphs shows the players that stayed at Rank 1 for the longest number of calendar days in their career. There is one graph each for batsmen and bowlers and for all three formats.
 * On the horizontal axis (bottom scale) are players, ordered by total number of calendar days at Rank 1.
 * On the vertical axis (left scale) are the total number of days each player spent at Rank 1.
   > The higher the bar, the more calendar days that player spent at Rank 1.
@@ -196,7 +196,7 @@ This graph shows the players that stayed at Rank 1 for the longest number of cal
 * In ODIs: Viv Richards (WI), Brian Lara (WI) are ahead of the pack in batting and Curtly Ambrose (WI) and Shaun Pollock (SA) in bowling.
   > All four of these players were at Rank 1 for 5+ years.
 * In T20Is: Babar Azam (PAK) and Virat Kohli (IND) outperform the competition in batting, while Rashid Khan (AFG) alone does it in bowling.
-  > Kohli and Azam were at Rank 1 for ~2.7 total calendar years.
+  > Kohli and Azam were at Rank 1 for ~2.7 total calendar years each.
   > 
   > Khan alone was at Rank 1 for ~4 total calendar years, almost 2x the time of the next best Samuel Badree (WI). Khan is the biggest outliers among the competition in all six graphs.
 
@@ -234,7 +234,7 @@ Figure 2.2 below shows the updated results.
 
 <details><summary> About this Figure </summary><br>
 
-This graph is similar to figure 2.1 above, but instead of calendar days, only days when there was a global change in ratings are counted.
+These graphs are similar to figure 2.1 above, but instead of calendar days, only days when there was a global change in ratings are counted.
 </details>
 
 <details><summary> Show Figure 2.2 </summary><br>
@@ -294,7 +294,7 @@ While the changes in the way we count days has made it more fair for players who
 Clearly, neither solution is perfect, but let's continue working with figure 2.2 for now since it solves more problems than it creates.
   > **We will address this problem decisively in Chapter 3.**
 
-> [!NOTE]
+> [!IMPORTANT]
 > For the rest of this report, we will only be considering data from those days when there was a change in ratings.
 
 ## One of the Best for the Most Games
@@ -308,7 +308,7 @@ Figure 2.3 below shows players by the number of days they spent in the top 3 ran
 
 <details><summary> About this Figure </summary><br>
 
-This graph is similar to figure 2.2 above, but instead of counting days when each player was ranked 1st we count days when each player was in the top 3 ranks.
+These graphs are similar to figure 2.2 above, but instead of counting days when each player was ranked 1st we count days when each player was in the top 3 ranks.
 </details>
 
 <details><summary> Show Figure 2.3 </summary><br>
@@ -336,5 +336,70 @@ This graph is similar to figure 2.2 above, but instead of counting days when eac
 > **Figure 2.3**: Players who were ranked 1st, 2nd or 3rd for the most number of days with global ratings change. There is one graph each for batting and bowling ratings in each format (Tests, ODIs, T20Is).
 
 #### Observations
+* We note that most graphs now look flatter than before, indicating that many players reach the same level of long-term performance among the top 3 ranks.
+  > However, the two exceptional limited-over bowlers from figures 2.1 and 2.3 still outperform the competition: Shaun Pollock (SA) in ODIs and Rashid Khan (AFG) in T20Is. Similarly, Babar Azam (PAK) stays a class apart among T20I batsmen.
+  >
+  > This is an indication of just how exceptional these players really are.
+* Several players are now elevated from their previous positions, indicating that they were hiding in the shadows of the top ranked players (at ranks 2 and 3) for most of their careers. Some notable examples:
+  * Test Batsmen: Sachin Tendulkar (IND), Brian Lara (WI), Steve Waugh (AUS)
+  * Test Bowlers: Glenn McGrath (AUS), Shaun Pollock (SA), James Anderson (ENG)
+  * ODI Batsmen: Virat Kohli (IND), Sachin Tendulkar (IND), Ricky Ponting (AUS)
+  * ODI Bowlers: Glenn McGrath (AUS), Muttiah Muralidaran (SL), Wasim Akram (PAK)
+  * T20I Batsmen: Aaron Finch (AUS), Mohammad Rizwan (PAK), Alex Hales (ENG)
+  * T20I Bowlers: Adil Rashid (ENG), Wanindu de Silva (SL), Saeed Ajmal (PAK)
+  > All these players show big jumps in the number of days they were at Rank 1 vs Top 3 ranks. Tendulkar, in particular, was among the top 3 ranks for 8x as many days (809) as he was at Rank 1 (101)!
+
+In summary, looking at players who were at the top 3 ranks is more fair to players with long careers who were one of the best in the world throughout.
 
 #### Limitations
+* The obvious question jumps out at us first: Why consider only the top 3 ranked players?
+  > For example, if we look at the top 5 ranked players we get even flatter graphs, and players like Javed Miandad (PAK), Shane Warne (AUS) and Chaminda Vaas (SL) join the top 10 list.
+* The other question in our minds is: What does it even mean to be among the top 3 ranked players (or top 5 for that matter) if we're not looking at the ratings of those players?
+  > Take a look at figure 2.3.1 below as an example.
+
+#### Figure 2.3.1
+
+<details><summary> About this Figure </summary><br>
+
+These graphs show the top 20 ranked ODI batsmen six months apart on 1999-01-01 and 1999-07-01 respectively. Rating values above 700 are also shown.
+</details>
+
+<details><summary> Show Figure 2.3.1 </summary><br>
+
+  * <details><summary> ODI Batsmen: 1999-01-01  </summary><br>
+      <img src="images/bar/topplayers/500_1000_20_odi_batting_1999_1.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Batsmen: 1999-07-01  </summary><br>
+      <img src="images/bar/topplayers/500_1000_20_odi_batting_1999_7.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 2.3.1**: Top 20 ranked ODI batsmen on 1999-01-01 and 1999-07-01.
+
+We note the following:
+* On 1999-01-01, the top 3 ODI batsmen had similar ratings.
+  > Tendulkar, Lara and Bevan all had ratings between 876 and 887. The next best player on that date (Hansie Cronje) was 100+ points behind at 771.
+  >
+  > On this date, it makes sense to consider the top 3 players as "among the best".
+* On 1999-07-01, only six months later, only Bevan stood alone at the top with a rating of 882.
+  > The next 3 best players (Klusener, Tendulkar, Lara) had ratings between 794 and 808.
+  >
+  > On this date, it makes sense to only one player as "among the best". If we only looked at the top 3 players, we will unfairly count Klusener and Tendulkar along with Bevan while leaving Lara behind (even though Lara had almost the same rating as the two).
+
+> This is not a cherry-picked example. This happens all the time. As we saw in figure 1.1, ratings can change frequently. On some days, one or two players stand out. On other days, several players can be bunched up at the top with similar ratings.
+
+The solution, of course, is to not have a fixed number of players considered as "among the best" on each day, but look at the actual ratings on that day to determine who to include.
+
+More specifically, when we look at ratings on each day, we first want to select the players who meet both criteria 1 and 2 (they were one of the best and outperformed the competition), as defined in Chapter 1. Then, we want to find players who satisfy criteria 3 (met criteria 1 and 2 for the most number of days) from among the selected players on each day.
+
+> [!NOTE]
+> By the way, we are not trying to hand-craft a technique to bring Tendulkar, or Bradman, to the top of our list. We use their examples only to point out the quirks of ratings and rankings because of their legendary status and universal admiration in the world of cricket.
+
+## Summary of Chapter 2
+We have learned the following:
+* If we count all calendar days, it unfairly benefits players active at times of little or no cricket. If we only count days when ratings changes, we unfairly benefir players who just happened to be playing at a time when more cricket was played. We need to find a middle-ground that solves this problem.
+* We cannot count only the top 1, or top 3 or top 5 ranked players on each day. We need to look at the actual ratings of each player and select those players at the top who have similar ratings. Only then can we aggregate over time for each selected player.
+
+-------------------------------------
+
+Chapter 3: The Best Top-Rated Players
