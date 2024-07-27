@@ -294,9 +294,6 @@ While the changes in the way we count days has made it more fair for players who
 Clearly, neither solution is perfect, but let's continue working with figure 2.2 for now since it solves more problems than it creates.
   > **We will address this problem decisively in Chapter 3.**
 
-> [!IMPORTANT]
-> For the rest of this report, we will only be considering data from those days when there was a change in ratings.
-
 ## One of the Best for the Most Games
 We have only looked at players at Rank 1 so far.
   > As we saw with Tendulkar's ODI ratings in figure 1.1, being Rank 1 isn't everything.
@@ -384,13 +381,15 @@ We note the following:
 * On 1999-07-01, only six months later, only Bevan stood alone at the top with a rating of 882.
   > The next 3 best players (Klusener, Tendulkar, Lara) had ratings between 794 and 808.
   >
-  > On this date, it makes sense to only one player as "among the best". If we only looked at the top 3 players, we will unfairly count Klusener and Tendulkar along with Bevan while leaving Lara behind (even though Lara had almost the same rating as the two).
+  > On this date, it makes sense to only consider one player as "among the best". If we looked at the top 3 players, we will unfairly count Klusener and Tendulkar along with Bevan while leaving Lara behind (even though Lara had almost the same rating as the other two).
 
 > This is not a cherry-picked example. This happens all the time. As we saw in figure 1.1, ratings can change frequently. On some days, one or two players stand out. On other days, several players can be bunched up at the top with similar ratings.
 
 The solution, of course, is to not have a fixed number of players considered as "among the best" on each day, but look at the actual ratings on that day to determine who to include.
 
-More specifically, when we look at ratings on each day, we first want to select the players who meet both criteria 1 and 2 (they were one of the best and outperformed the competition), as defined in Chapter 1. Then, we want to find players who satisfy criteria 3 (met criteria 1 and 2 for the most number of days) from among the selected players on each day.
+More specifically, when we look at ratings on each day:
+* We first want to select the players who meet both criteria 1 and 2 on that day (they were one of the best and outperformed the competition), as defined in Chapter 1.
+* Then, we want to find players who satisfy criteria 3 (met criteria 1 and 2 for the most number of days) from among the selected players on each day.
 
 > [!NOTE]
 > By the way, we are not trying to hand-craft a technique to bring Tendulkar, or Bradman, to the top of our list. We use their examples only to point out the quirks of ratings and rankings because of their legendary status and universal admiration in the world of cricket.
@@ -400,6 +399,6 @@ We have learned the following:
 * If we count all calendar days, it unfairly benefits players active at times of little or no cricket. If we only count days when ratings changes, we unfairly benefir players who just happened to be playing at a time when more cricket was played. We need to find a middle-ground that solves this problem.
 * We cannot count only the top 1, or top 3 or top 5 ranked players on each day. We need to look at the actual ratings of each player and select those players at the top who have similar ratings. Only then can we aggregate over time for each selected player.
 
--------------------------------------
+-------------------------------
 
-Chapter 3: The Best Top-Rated Players
+Chapter 3: Making Ratings Count
