@@ -155,7 +155,7 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
   > We will skip the year 2020 in most of our longer-period analyses.
 
 > [!TIP]
-> Collapse the figures after you are done with them. There are 90+ total graphs in this report and they will clutter the page if not collapsed.
+> Collapse the figures after you are done with them. There are 90+ total graphs in this report and they will clutter the page if left opened.
 
 ## What to expect
 In each section and subsection below, you will see graphs and their accompanying explanations similar to figure 0.1 above. This will be followed by observations that we made from the graph, and any conclusions depending on what we were looking for in the graph.

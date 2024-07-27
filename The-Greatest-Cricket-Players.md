@@ -66,7 +66,12 @@ We will do the following:
 
 > So, as long as we all agree that the ratings system is far from perfect, that greatness is subjective, and that this is just a silly list-making exercise, let's dive right into it.
 
-# Greatness
+> [!TIP]
+> Some wide-format graphs may not render in a legible size on smartphones. It is recommended to read this report on a computer or tablet.
+
+----------------------
+
+# Chapter 1: Greatness
 
 ## What makes a player "Great"?
 To be considered one of the greatest, a player should meet the following criteria:
@@ -81,34 +86,144 @@ To be considered one of the greatest, a player should meet the following criteri
 > This is why Sachin Tendulkar (IND) is remembered as a GOAT today but Kevin Pietersen (ENG) isn't.
 
 ## GOAT vs the Competition
-Speaking of Sachin Tendulkar (IND), here's how he compared to the competition.
+Speaking of Sachin Tendulkar, here's how his rankings compare to the competition.
 
-Figure 1 below shows Tendulkar's ODI batting ratings for the 22-year period span of his career (1991-2012). Ratings for seven other top ODI batsmen are also plotted for comparison.
+Figure 1.1 below shows Tendulkar's ODI batting ratings for the 22-year period span of his career (1991-2012). Ratings for seven other top ODI batsmen are also plotted for comparison.
 
-_Figure 1 goes here_
+### Figure 1.1
 
+<details><summary> About this Figure </summary><br>
+
+This graph shows ODI battings ratings for Sachin Tendulkar (in blue) and seven other batsmen between 1991 and 2012.
+* On the horizontal axis (bottom scale) is time. Ratings for each player on each date are plotted.
+* On the vertical axis (left scale) are ratings.
+  > Note that the ratings scale starts at 500 since we are only looking at the top batsmen.
+</details>
+
+<details><summary> Show Figure 1.1 </summary><br>
+
+  * <details><summary> ODI Batsmen: Sachin vs Competition </summary><br>
+      <img src="images/line/comparison/INDTendulkar_AUSJones_SAAmla_WILara_INDDhoni_AUSBevan_AUSGilchrist_AUSPonting_odi_batting_1991_2013.png" width = 960 height = 540>
+    </details>
+</details>
+
+> **Figure 1.1**: ODI batting ratings for Sachin Tendulkar (IND) compared to seven top competitors during 1991-2012.
+>
+> There were other top-ranked players like Mike Hussey (AUS), Sanath Jayasuriya (SL), AB de Villiers (SA) and many more for short periods during this time. We have only shown the 7 players that were at the top for the longest time for comparison.
+
+#### Observations
 Note how Tendulkar hardly ever had the top rating among ODI batsmen.
   > Even his best-ever rating of 887 (on 1998-11-13) came at a time when Brian Lara (WI) had an identical rating of 886.
 
-Table 1 below shows a summary of top-rated players from figure 1 compared to Tendulkar.
+Table 1.1 below shows a summary of top-rated players from figure 1.1 compared to Tendulkar.
 
 | Years | Top Player(s) |
 | ---: | :--- |
-| 1991-1992 | Dean Jones (AUS) was ranked higher |
-| 1993-1998 | Brian Lara (WI) was ranked higher |
-| 1999-2001 | Michael Bevan (AUS) was ranked higher |
+| 1991-1992 | Dean Jones (AUS) was top-ranked |
+| 1993-1998 | Brian Lara (WI) was top-ranked |
+| 1999-2001 | Michael Bevan (AUS) was top-ranked |
 | 2002-2004 | Tendulkar jostled for top position with others |
-| 2005-2007 | Adam Gilchrist (AUS) and Ricky Ponting (AUS) <br> were both ranked higher|
-| 2008-2010 | MS Dhoni (IND) was ranked higher |
-| 2011-2012 | Hashim Amla (SA) was ranked higher |
+| 2005-2007 | Adam Gilchrist (AUS) and Ricky Ponting (AUS) <br> were both top-ranked|
+| 2008-2010 | MS Dhoni (IND) was top-ranked |
+| 2011-2012 | Hashim Amla (SA) was top-ranked |
 
-> **Table 1**: Summary of players who had a higher ODI batting rating than Sachin Tendulkar from 1991 to 2012.
->
-> There were other top-ranked players like Mike Hussey (AUS), Sanath Jayasuriya (SL), AB de Villiers (SA) and many more during this period, but we have only shown the 7 players that were at the top for the longest time.
+> **Table 1.1**: Summary of players who had a higher ODI batting rating than Sachin Tendulkar from 1991 to 2012.
 
 All this doesn't look great for Tendulkar until you consider this fact:
 
 Sachin was among the World's Top 5 ODI batsmen for a total of 3878 calendar days during this time.
   > That's more than 10 total years during his 22-year career!
 
-This is an example of the kind of greatness we are trying to uncover in our analysis that a list of best-ever ratings never can.
+This is the kind of greatness we are trying to uncover in our analysis that a list of best-ever ratings never can.
+  > Let's build towards it step-by-step.
+
+-----------------------------------
+
+# Chapter 2: The Top-Ranked Players
+Our first steps towards finding the greatest players is to find players that were ranked amongst the best in the World for the longest time.
+
+## The Best for the Longest
+Let's begin by looking at only the top-ranked player on each day.
+
+Figure 2.1 below shows batsmen and bowlers in all three formats who were ranked 1st for the most number of days.
+
+### Figure 2.1
+
+<details><summary> About this Figure </summary><br>
+
+This graph shows the players that stayed at Rank 1 for the longest number of calendar days in their career. There is one graph each for batsmen and bowlers and in all three formats.
+* On the horizontal axis (bottom scale) are players, ordered by total number of calendar days at Rank 1.
+* On the vertical axis (left scale) are the total number of days each player spent at Rank 1.
+  > The higher the bar, the more calendar days that player spent at Rank 1.
+  
+  > Bars for players are colored the same as their national teams.
+</details>
+
+<details><summary> Show Figure 2.1 </summary><br>
+
+  * <details><summary> Test Batsmen  </summary><br>
+      <img src="images/bar/timeattop/test_batting_unfiltered_top1_20.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers  </summary><br>
+      <img src="images/bar/timeattop/test_bowling_unfiltered_top1_20.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Batsmen  </summary><br>
+      <img src="images/bar/timeattop/odi_batting_unfiltered_top1_20.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Bowlers  </summary><br>
+      <img src="images/bar/timeattop/odi_bowling_unfiltered_top1_20.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Batsmen  </summary><br>
+      <img src="images/bar/timeattop/t20_batting_unfiltered_top1_20.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Bowlers  </summary><br>
+      <img src="images/bar/timeattop/t20_bowling_unfiltered_top1_20.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 2.1**: Players who were ranked 1st for the longest calendar time. There is one graph each for batting and bowling ratings in each format (Tests, ODIs, T20Is).
+
+#### Observations
+
+
+#### Limitations
+
+## The Best for the Most Games
+
+### Figure 2.2
+
+<details><summary> About this Figure </summary><br>
+
+This graph is similar to figure 2.1 above, but instead of calendar days, only days when there was a global change in ratings are counted.
+</details>
+
+<details><summary> Show Figure 2.2 </summary><br>
+
+  * <details><summary> Test Batsmen  </summary><br>
+      <img src="images/bar/timeattop/test_batting_top1_20.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers  </summary><br>
+      <img src="images/bar/timeattop/test_bowling_top1_20.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Batsmen  </summary><br>
+      <img src="images/bar/timeattop/odi_batting_top1_20.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Bowlers  </summary><br>
+      <img src="images/bar/timeattop/odi_bowling_top1_20.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Batsmen  </summary><br>
+      <img src="images/bar/timeattop/t20_batting_top1_20.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Bowlers  </summary><br>
+      <img src="images/bar/timeattop/t20_bowling_top1_20.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 2.2**: Players who were ranked 1st for the longest number of days with global ratings change. There is one graph each for batting and bowling ratings in each format (Tests, ODIs, T20Is).
+
+#### Observations
+
+
+#### Limitations
+
+
