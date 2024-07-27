@@ -189,43 +189,48 @@ This graph shows the players that stayed at Rank 1 for the longest number of cal
 > **Figure 2.1**: Players who were ranked 1st for the longest calendar time. There is one graph each for batting and bowling ratings in each format (Tests, ODIs, T20Is).
 
 #### Observations
-* Test Batsmen
-  * Don Bradman (AUS) and Jack Hobbs (ENG), the two great batsmen from the early 20th century stand out on with more than 16 total calendar years each at Rank 1.
-  * Steve Smith (AUS) is the only current player in the top 10, with 4+ total calendar years at the Rank 1.
-* Test Bowlers
-  * Bill O'Reilly (AUS) is far ahead of the competition with almost 10 total calendar years at Rank 1. Aubrey Faulkner (SA) and Maurice Tate (ENG) from the early 20th century also both spent 5+ total calender years each at Rank 1.
-  * Dale Steyn (SA) stands out as the only modern Test bowler with 6+ total calendar years at Rank 1.
-* ODI Batsmen
-  * Viv Richards (WI) and Brian Lara (WI), two great limited-overs batsmen who dominated ODI cricket until the mid-1990s, spent 5+ total calendar years each at Rank 1.
-  * Contemporary players like Virat Kohli (IND) and AB deVilliers (SA) also spent 3+ total calendar years each at Rank 1.
-* ODI Bowlers
-  * Two bowlers stand out: Curtly Ambrose (WI) and Shaun Pollock (SA) both spent 5+ total calendar years at Rank 1.
-  * Joel Garner (WI), Richard Hadlee (NZ) and Dennis Lillee (AUS), the three great bowlers from the 1980s who we looked at in the introduction, all spent 2+ total calendar years at Rank 1.
-* T20I Batsmen
-  * Babar Azam (PAK) and Virat Kohli (IND), the two great batsmen of the current generation, lead the pack with almost 3 total calendar years each at Rank 1.
-  * Kevin Pietersen (ENG) and Brendon McCullum (NZ) from the early days of T20Is are also in the top 5.
-* T20I Bowlers
-  * Rashid Khan (AFG) stands out with almost 4 total calendar years at Rank 1, which is twice as long as the next two on the list: Samuel Badree (WI) and Daniel Vettori (NZ).
-  * Most players in the top 10 are from the early years of T20Is.
+* In Test cricket: Don Bradman (AUS), Len Hutton (ENG) and Bill o'Reilly (AUS) dominate the charts.
+  > Bradman and Hobbs were both at Rank 1 in Test batting ratings for more than 16 total calendar years each!
+  >
+  > Bill o'Reilly was at Rank 1 in Test bowling ratings for about 10 total calendar years.
+* In ODIs: Viv Richards (WI), Brian Lara (WI) are ahead of the pack in batting and Curtly Ambrose (WI) and Shaun Pollock (SA) in bowling.
+  > All four of these players were at Rank 1 for 5+ years.
+In T20Is: Babar Azam (PAK) and Virat Kohli (IND) outperform the competition in batting, while Rashid Khan (AFG) alone does it in bowling.
+  > Kohli and Azam were at Rank 1 for ~2.7 total calendar years.
+  > 
+  > Khan alone was at Rank 1 for ~4 total calendar years, almost 2x the time of the next best Samuel Badree (WI). Khan is the biggest outliers among the competition in all six graphs.
 
 #### Limitations
-We note that players from the early days of each format seem to dominate these charts. The reason is simple: There is a lot more cricket being played today and that gives more players the opportunity to rise to the top more frequently.
+We note that players from the early days of each format seem to dominate these charts.
+  > The reason is simple: There is a lot more cricket being played today and that gives more players the opportunity to rise to the top more frequently.
 
 Consider Don Bradman's example. During his 20-year long career (1928-1948):
 * Bradman played only 52 test matches.
   > Sachin Tendulkar, for comparison, played 200 test matches in 24 years (1989-2013).
 * At the time when Bradman was playing cricket, an average of only 8 test matches were played every year worldwide.
-  > 50+ test matches were played in the year 2003 alone.
+  > By contrast, 50+ test matches were played in the year 2003 alone.
   
-  > Similarly, only 10 ~ 25 ODIs were played per year worldwide during 1975-85, but 140+ were played in 2007. ODI cricket is in decline again today, with only ~30 games played in 2018.
-* Bradman was the top-ranked batsman in 1939 when World War 2 broke out. No international cricket was played until 1946.
-  > Is it fair to count those years for Bradman?
-  
-  > Virat Kohli similarly stayed at Rank 1 in ODIs for all of 2020 when little cricket was played due to COVID.
+  > Similarly, only 10 ~ 25 ODIs were played per year worldwide during 1975-85, but 140+ were played in 2007.
+* Bradman was the top-ranked batsman in 1939 when World War 2 broke out. No international cricket was played while he stayed at Rank 1 until 1946. Jack Hobbs was similarly Rank 1 during World War 1.
+  > Is it fair to count those periods of little or no cricket for these players?
+  >
+  > What about 2018 and 2020 when few ODI games were played and Virat Kohli was ranked 1st among ODI batsmen?
 
-Let's try to account for these limitations next.
+In summary, if we count the total number of calendar days that a player was at Rank 1, players who were active during periods of little or no cricket gain an unfair advantage over others.
+
+We will try to account for this limitation next.
 
 ## The Best for the Most Games
+To address the above limitations, let's define a new criteria for counting the total number of days that a player was at Rank 1:
+
+We will only count those days for a player when there was some change in ratings globally.
+  > In other words, there must have been at least one completed international game on a date somewhere in the World (after which ratings were updated) for the date to be counted for a player in that format.
+
+> This includes days when the player's own national team did not play any games, with the following rationale:
+>
+> If there was any international cricket completed on a date that led to a change in ratings in a format, then some player somewhere in the World had a chance to outperform the current top-ranked player(s) in that format and take their position.
+
+Figure 2.2 below shows the updated results.
 
 ### Figure 2.2
 
@@ -259,8 +264,41 @@ This graph is similar to figure 2.1 above, but instead of calendar days, only da
 > **Figure 2.2**: Players who were ranked 1st for the longest number of days with global ratings change. There is one graph each for batting and bowling ratings in each format (Tests, ODIs, T20Is).
 
 #### Observations
+We see, right away, just how much smaller the total number of days become in each format.
 
+* Since there is only one rating change after every 5-day test match, we see a massive reduction in the total number of days at Rank 1 for top players.
+  > For example, Don Bradman's total number of days are only 93 now: a 68x reduction vs figure 2.1!
+  >
+  > That Bradman is still only 7th on the list among test batsmen in spite of only playing 52 games in his career is a testament to his exceptional talent. He is the only player from the early 20th century to stay in the top 10 in spite of how little cricket was played back then.
+
+  > Garry Sobers (WI), Viv Richards (WI) and Steve Smith (AUS) have 21x, 15x and 10x reductions in total no. of days respectively, reflecting the gradual increase in the amount of cricket played during Bradman's, Sobers', Richards' and Smith's eras.
+
+* The reduction in the number of days is less for ODI cricket, and it also reflects the amount of games played in each player's era.
+  > For example, Viv Richards (WI), active during the 1980s, sees a 9x reduction whereas AB de Villiers (SA), a modern legend of the ODI game, sees only a 3x reduction.
+* Brian Lara (WI) now leads the charts with 497 days at Rank 1, with Michael Bevan (AUS) and AB deVilliers (SA) not far behind at 419 and 398.
+
+* Two limited-over bowlers far outperform the competition: Shaun Pollock (SA) in ODIs and Rashid Khan (AFG) in T20Is.
+  > Pollock was at Rank 1 for ~1.9x days vs Curtly Ambrose (WI), the closest competition.
+  >
+  > Once again, Khan outperforms the competition by the most among the 6 graphs: He was ar Rank 1 for ~2.7x days vs Sunil Narine (WI).
+
+* Babar Azam (PAK) still leads the pack for T20I batsmen, but Brian Lara (WI) gets slightly ahead of Viv Richards (WI) to take the lead among ODI batsmen.
+
+We see that the top players on our charts are now those who survived at Rank 1 for the longest time, and did so at times of more competition (when more games were played so there was a higher chance to topple them).
 
 #### Limitations
+While the changes in the way we count days has made it more fair for players who survived among tougher competition, we see that recent players now tend to be over-represented on our list.
+  > Except Bradman, no other player from before 1950 is left in the top 10 in Test cricket.
+  >
+  > Similarly, Viv Richards, Dean Jones and Joel Garner are the only ODI players from the 1980s left in the top 10 in ODIs.
 
+  > Should we penalise players if not enough cricket was played in their eras? Would Bradman have stayed at the top of his game if he played four times as many test matches like Tendulkar did?
 
+Clearly, neither solution is perfect, but let's go with figure 2.2 since it solves more problems than it creates.
+  > **We will address this problem decisively in Chapter 3.**
+
+We have only looked at players at Rank 1 so far.
+  > As we saw with Tendulkar's ODI ratings in figure 1.1, being Rank 1 isn't everything.
+We now want to look at the longevity of all players at the top of the ratings chart.
+
+## One of the Best for the Most Games
