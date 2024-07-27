@@ -353,8 +353,7 @@ In summary, looking at players who were at the top 3 ranks is more fair to playe
 #### Limitations
 * The obvious question jumps out at us first: Why consider only the top 3 ranked players?
   > For example, if we look at the top 5 ranked players we get even flatter graphs, and players like Javed Miandad (PAK), Shane Warne (AUS) and Chaminda Vaas (SL) join the top 10 list.
-* The other question in our minds is: What does it even mean to be among the top 3 ranked players (or top 5 for that matter) if we're not looking at the ratings of those players?
-  > Take a look at figure 2.3.1 below as an example.
+* The other question in our minds is: What does it even mean to be among the top 3 ranked players (or top 5 for that matter) if we're not looking at the ratings of those players? Take a look at figure 2.3.1 below as an example.
 
 #### Figure 2.3.1
 
@@ -382,8 +381,8 @@ We note the following:
   > Tendulkar, Lara and Bevan all had ratings between 876 and 887. The next best player on that date (Hansie Cronje) was 100+ points behind at 771.
   >
   > On this date, it makes sense to consider the top 3 players as "among the best".
-* On 1999-07-01, only six months later, only Bevan stood alone at the top with a rating of 882.
-  > The next 3 best players (Klusener, Tendulkar, Lara) had ratings between 794 and 808.
+* On 1999-07-01, only six months later, Bevan stood alone at the top with a rating of 882.
+  > The next 3 best players (Klusener, Tendulkar, Lara) were ~80 points behind with ratings between 794 and 808.
   >
   > On this date, it makes sense to only consider one player as "among the best". If we looked at the top 3 players, we will unfairly count Klusener and Tendulkar along with Bevan while leaving Lara behind (even though Lara had almost the same rating as the other two).
 
@@ -400,7 +399,7 @@ More specifically, when we look at ratings on each day:
 
 ## Summary of Chapter 2
 We have learned the following:
-* If we count all calendar days, it unfairly benefits players active at times of little or no cricket. If we only count days when ratings changes, we unfairly benefir players who just happened to be playing at a time when more cricket was played. We need to find a middle-ground that solves this problem.
+* If we count all calendar days, it unfairly benefits players active at times of little or no cricket. If we only count days when ratings change, we unfairly benefit players who just happened to be active at a time when more cricket was played. We need to find a middle-ground that solves this problem.
 * We cannot count only the top 1, or top 3 or top 5 ranked players on each day. We need to look at the actual ratings of each player and select those players at the top who have similar ratings. Only then can we aggregate over time for each selected player.
 
 -------------------------------
