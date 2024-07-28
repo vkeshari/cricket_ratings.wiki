@@ -399,9 +399,13 @@ More specifically, when we look at ratings on each day:
 
 ## Summary of Chapter 2
 We have learned the following:
-* If we count all calendar days, it unfairly benefits players active at times of little or no cricket. If we only count days when ratings change, we unfairly benefit players who just happened to be active at a time when more cricket was played. We need to find a middle-ground that solves this problem.
-* We cannot count only the top 1, or top 3 or top 5 ranked players on each day. We need to look at the actual ratings of each player and select those players at the top who have similar ratings. Only then can we aggregate over time for each selected player.
+1. **The Day-Counting Problem**: If we count all calendar days, it unfairly benefits players active at times of little or no cricket. If we only count days when ratings change, we unfairly benefit players who just happened to be active at a time when more cricket was played. We need to find a middle-ground that solves this problem.
+1. **The Player-Selection Problem**: We cannot count only the top 1, or top 3 or top 5 ranked players on each day. We need to look at the actual ratings of each player and select those players at the top who have similar ratings. Only then can we aggregate over time for each selected player.
 
--------------------------------
+---------------------------------
 
-Chapter 3: Making Ratings Count
+# Chapter 3: Solving the Limitations
+We mentioned two problems above in our summary of Chapter 2. Let's solve each of them now. 
+
+## Solving the Day-Counting Problem
+

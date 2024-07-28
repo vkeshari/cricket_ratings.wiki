@@ -356,14 +356,15 @@ So what rating threshold actually makes a top 10 player? Or top 5? Or the top pl
   | T20I | Bowling | 650 | 675 |
 
 * We see a drop in ratings for all three ranks of ODI bowlers around 2008, similar to that in figure 1.2. The top rating dropped from 850+ to ~750, along with corresponding drops in Ranks 5 and 10, and these ratings have stayed there since then.
-  > Did the ICC make an unannounced change in the way they calculate ODI bowlers' ratings in 2008? The change seems to have made it harder for ODI bowlers to get ratings at the top end of the rating scale.
+  > Turns out this was due to the retirement of Shaun Pollock on 2008-02-04, who finished his ODI career at 894 points. The next best, Shane Bond, took over the top-ranked spot the next day with only 754 points. Similarly, all other ranks moved up by one. This is why the drop is so large at Rank 1 but barely noticeable for Rank 10.
+  >
+  > However, this does not explain why no other ODI bowler has been able to get ratings that high since then.
 * Similarly, we see an increase in Test batting ratings during 1994-2008, and a temporary drop in top ODI batting ratings during 2002-2010. However, these are more gradual changes.
   > These might be explained away by the changing balance between bat and bowl in international cricket.
 
 In summary:
 * T20I rating thresholds at both ranks are lower than those for Test cricket and ODIs.
-* Bowling ratings thresholds are lower than batting ratings across formats. They are especially low for T20I and ODI bowlers.
-* In 2008, there was a possible change in algorithm for ODI bowlers' ratings, which resulted in lower top ratings for them in subsequent years.
+* Bowling ratings thresholds are lower than batting ratings across formats. They have been especially low for T20I and ODI bowlers since 2008-09.
 
 ----------------------------
 
@@ -685,7 +686,7 @@ We make the following observations:
 > [!NOTE]
 > A reminder that all these values have been derived from test bowlers’ ratings between 1952-1992 so they will not generalise to all types and formats and in years outside of this time period, but these are the best estimates we could get with our dataset.
 
-> We wish that we had data on the full range of ratings from 0 to 1000 for more decades and in more formats to do a more comprehensive analysis of its distribution, especially for more recent years and also for ODIs and T20Is. Unfortunately, that would have to wait until the ICC makes more ratings data publicly available, if ever. For now, let’s move on to the next section.
+We wish that we had data on the full range of ratings from 0 to 1000 for more decades and in more formats to do a more comprehensive analysis of its distribution, especially for more recent years and also for ODIs and T20Is. Unfortunately, that would have to wait until the ICC makes more ratings data publicly available, if ever. For now, let’s move on to the next section.
 
 -----------------------------
 
@@ -762,9 +763,10 @@ This is the same histogram that we saw in figures 2.2 and 2.3, with the followin
   > In some years, the distributions are almost flat.
 * The percentile fractions also move all over the ratings scale.
   > When we look at the graph of distribution of percentile fractions across years similar to figure 2.4 above (we don’t show it here), we notice that there is a huge overlap between pf50, pf75 and pf90 values.
-* Once again, we notice the abrupt shift to the left (towards lower ratings) for ODI bowlers during 2008-09.
+* Once again, we notice the abrupt shift to the left (towards lower ratings) for ODI bowlers during around 2008.
+  > Before 2008, pf90 was 0.45 ~ 0.50. Since 2008, pf90 has been only 0.30 ~ 0.40.
 * The distribution for T20I bowlers is almost fully concentrated in the left for every year.
-  > This again reinforces our earlier observation that T20I bowlers (together with ODI bowlers after 2008) are rated unfairly and never have a chance of matching the ratings of the best batsmen.
+  > This again reinforces our earlier observation that limited-overs bowlers since 2008 are rated unfairly and never have a chance of matching the ratings of the best batsmen.
 
 In summary, we did not find any consistent pattern in the distribution of ratings in the 500-1000 range, except that they generally follow a decreasing trend. We noticed once again that limited-overs bowlers since 2008 do not achieve high ratings like batsmen do.
 
@@ -842,12 +844,10 @@ This is the same type of interval graph as figure 2.5, with the following differ
 * ODIs
   * The averages for ODI bowlers follows a steeper curve than for ODI batsmen.
     > This confirms again that ODI bowlers have lower ratings on average than ODI batsmen.
-  * ODI batsmen and bowlers have similar widths for 50% and 80% intervals. However, the full range of average yearly ratings is much wider for ODI bowlers than for batsmen.
-    > This is likely due to the sudden drop in ODI bowlers’ ratings in 2008 that we noticed earlier.
+  * ODI batsmen and bowlers have similar widths for 50% and 80% intervals. However, the full range of average yearly ratings (black lines outside grey intervals) is much wider for ODI bowlers than for batsmen.
+    > This may partly be due to the drop in ODI bowlers’ ratings in 2008 that we noticed earlier, and partly due to a large number of ODI bowlers with high ratings in the early years of ODIs (see years 1983-87 in figure 1.3).
   * The average for ODI bowlers lies outside the middle 50% interval for rating thresholds 800-900, and almost on the right edge of the middle 50% interval for 740-800.
-    > This is likely another consequence of the ratings drop in 2008.
-  * There is a large number of outliers (wider black lines outside grey intervals) for ODI bowlers.
-    > This may partly be due to the above reason and partly due to a large number of ODI bowlers with high ratings in the early years of ODIs (see years 1983-87 in figure 1.3).
+    > This is likely another consequence of the ratings drop since 2008.
 * T20Is
   * All intervals are wider for batsmen and narrower for bowlers in T20Is. In fact, T20I bowlers seem to have the narrowest middle 50% and 80% intervals among all six graphs.
     > This means that the average yearly distribution for T20I bowlers is the most consistent, though a short span of only 14 years might explain away the consistency.
@@ -864,7 +864,7 @@ In summary, all six graphs follow different trends.
 * T20I bowlers have had the most consistency between years (narrow intervals), but the least fair distribution (steepest curve) overall.
 * Both Test and ODI batsmen have the most balanced rating distributions, with a slight decreasing trend (gentle curve of averages) and generally decent consistency (neither narrow nor wide intervals).
   > ODI batsmen’s intervals are slightly narrower but Test batsmen’s span 30 more years, so we think that they are equally balanced overall.
-* ODI bowlers and T20I batsmen both seem to suffer from outliers caused by sudden shifts in rating distributions.
+* ODI bowlers and T20I batsmen both seem to suffer from outliers caused by shifts in rating distributions.
   > The outliers are more significant and consequential for ODI bowlers due to their longer span (40 years vs only 14 for T20Is).
 
 ### A Note on Distributions
@@ -970,7 +970,7 @@ We also notice that the time it takes to lose this early-career penalty seems to
 > * We think that this average might be calculated on at least a minimum number of innings, with recent innings likely weighed higher. If less than the minimum number of innings have been played, the moving average assumes zero ratings for the remaining innings.
 > * The moving average therefore stays low until enough innings have been played to match the minimum number of innings.
 >
-> This is just a guess though. It is also possible that a damping factor is intentionally applied to players' ratings for the first few games of their careers.
+> This is just a guess though. It is equally likely that players' ratings are intentionally reduced at the beginning of their careers and allowed to gradually recover as they play more games.
 
 ## You Snooze, You Lose
 It is said that player ratings measure a player’s current and recent form. Part of it is due to the changing moving average as a player puts in good or bad performances, but an equally important part is selection on the national team.
@@ -1833,7 +1833,7 @@ In summary, we see that the rescaled distribution gives us a deterministic inter
 In addition, since each years’ rating distribution is being individually rescaled, it transforms the rating scale from an absolute one to a relative one on a yearly basis. This solves three issues we saw in earlier sections:
 * Players across generations are now rated in comparison to their contemporaries at all times.
   > Even if the nature of the game changes over time, a 500+ rating will always put players in the top 50%, an 800+ rating will always put players in the top 10%, and similarly for other ratings.
-* If there is a sudden change in the rating algorithm, like we are pretty sure there was for ODI bowlers in 2008-09, ratings are still rescaled to the full 0-1000 range and follow a normal distribution.
+* If there is a change in the rating algorithm (like there could have been for ODI bowlers around 2008-09), ratings are still rescaled to the full 0-1000 range and follow a normal distribution.
   > This allows us to compare an ODI bowler from 1998 to one from 2018, something we cannot do now.
 * Since ratings for batsmen, bowlers and all-rounders in all three formats now have the same distribution, players can be cross-compared in an objective way.
   > It also now helps us identify, for example, a player-of-the-year and the best players of all time across formats.
@@ -1866,8 +1866,8 @@ We believe that this process can produce significantly better results than what 
 # Chapter 7: Summary and Recommendations
 
 ## Summary
-* In Chapter 1, we showed that the number of players above certain rating thresholds can vary widely across formats and time, and that it is incorrect to make interpretations about a player’s standing based on their rating.
-* In Chapter 2, we showed that the ratings follow a generally decreasing trend, with about 50% of all players below a rating of 250. We also identified a sudden change to ODI bowlers’ ratings in 2008-09.
+* In Chapter 1, we showed that the number of players above certain rating thresholds can vary widely across formats and time, and that it is incorrect to make interpretations about a player’s standing based on their rating. We also identified a drop in ODI bowlers’ ratings since 2008-09 that continues to present-day.
+* In Chapter 2, we showed that the ratings follow a generally decreasing trend, with about 50% of all players below a rating of 250.
 * In Chapter 3, we showed that there are large inconsistencies in rating distributions for batsmen and bowlers at the top end of the rating scale, and that these inconsistencies exist in all three formats. Limited-overs bowlers, in particular, have much lower ratings than others.
 * In Chapter 4, we showed that single-day gains in ratings are generally larger than drops. We also showed that players lose rating points for all missed matches, even when they are rested. We then found out how the percentage of rating points lost per missed match is different by format, and how it has changed over the years. 
 * In Chapter 5, we identified shortcomings in the way all-rounders’ ratings are calculated, and proposed a new formula that addresses all of these shortcomings while maintaining the key properties of the original.
@@ -1898,7 +1898,7 @@ Some adjustments may need to be made to the rating algorithm to balance rating p
 We believe that this method solves the problems created due to the challenges of the modern game, while also allowing the removal of players from the list that have been dropped from the team or have retired without announcement. Additionally, it also removes the need for penalising players early in their careers.
 
 ### 2. Limited-overs bowling ratings need a revision
-We have noticed several times during our investigation that ratings for bowlers in limited-over formats is much lower than those for batsmen and Test bowlers. ODI bowlers had a sudden drop in ratings in the year 2008. T20I bowlers have always had lower ratings than batsmen.
+We have noticed several times during our investigation that ratings for bowlers in limited-over formats is much lower than those for batsmen and Test bowlers. ODI bowlers had a drop in ratings since 2008-09. T20I bowlers have always had lower ratings than batsmen.
 * The top-ranked ODI bowler has had an average rating of only 725 ~ 750 since 2010, while the top ODI batsman has had an average rating of 860 ~ 880 during the same period.
 * The top-ranked T20I bowler has had an average rating of 750 ~ 790 since 2010, while the top T20I batsman has had an average rating of 860 ~ 880 during the same period.
 
@@ -1916,14 +1916,13 @@ We understand that the current formula is simple enough to be calculated on a pi
 We strongly recommend that the ICC adopts the GM formula that we have proposed to bring all-rounders’ ratings at-par with those for batsmen and bowlers.
 
 ### 4. Apply changes retroactively
-During our investigation we found the following changes in the ratings algorithm:
+During our investigation we found the following likely changes in the ratings algorithm:
 * In 2021-22 the ICC changed the percentage of rating points lost per missed match from 0.5% for ODIs and 2% for T20Is to 1% for each, bringing them at par with Test cricket.
-* In 2008, there was a sudden drop in ODI bowlers’ ratings, likely due to a change in algorithm for scoring ODI bowlers’ performances.
-* We have also spotted some more gradual but substantial changes in the top Test batsmen’s ratings between 1994-2008, and in ODI batsmen’s ratings during 2002-2010 that might have been due to a change in the algorithm.
+* Since 2008-09, there has been a drop in ODI bowlers’ ratings that might have been due to a change in algorithm. We have also spotted some more gradual but substantial changes in the top Test batsmen’s ratings between 1994-2008, and in ODI batsmen’s ratings during 2002-2010 that might have been due to a changes in the algorithm.
 
 When changes are made to the algorithm, it makes all past ratings incomparable to current ratings. For example, it makes no sense to us that Joel Garner, the top ODI bowler of all time (according to ratings), had a best-ever rating of 940 when today’s top ODI bowlers barely touch the 750+ mark.
 
-We believe that if and when changes are made to the ratings algorithm, those changes should be applied retroactively to past ratings. We understand that the nature of the game changes over time. ODI bowlers in 1984, for example, weren’t as concerned about their economy rates as bowlers in 2024 are. However, having two separate rating algorithms for different time periods makes it pointless to know about or interpret historical ratings, especially given that the ICC publishes an official list of All-time best ratings for each format.
+We believe that if and when changes are made to the ratings algorithm, those changes should be applied retroactively to past ratings. We understand that the nature of the game changes over time. ODI bowlers in 1984, for example, weren’t as concerned about their economy rates as bowlers in 2024 are and this might be what's causing the difference in ratings. However, if the top-rated players from different time periods have a rating difference of 100+ points it becomes pointless to know about or interpret historical ratings in the context of today's players.
 
 ### 5. Rescale the ratings to a normal distribution
 We mention this last because it would require the most amount of effort.
