@@ -83,7 +83,7 @@ First, we remove those dates when there was no change in ratings per format, tha
 | 2000s | 419 | 1191 | 77 |
 | 2010s | 386 | 948 | 583 |
 | 2020s | 143 | 400 | 537 |
-| TOTAL | 2293 | 3863 | 1197 |
+| **TOTAL** | **2293** | **3863** | **1197** |
 </details>
 
 > **Table 0.1**: No. of days of rating changes by decade for each format.
@@ -127,7 +127,10 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 
   * On the horizontal axis (bottom scale) is time. There is one green bar for every year.
   * On the vertical axis (left scale) is the number of days when there was a change in ratings. The taller a bar, the more days in that year had a change in ratings.
-    > The height of bars should approximately match the total number of matches played in each year, assuming that no two matches ended on the same day, and at least one player involved had a top 100 rank.
+    > The height of bars should approximately equal the total number of matches played in each year, assuming that:
+    > * No two matches concluded on the same day,
+    > * At least one player involved had a top 100 rank, and
+    > * No player retirements were reflected in ratings outside of days with concluded matches.
 </details>
 
 <details><summary> View Figure 0.1 </summary><br>
@@ -151,7 +154,7 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 * Note how little Test cricket was played in the years before 1950, and how much of it was played after 1990. The same can be seen for ODIs as well.
   > This can be explained by more teams gaining full member status over the years and more frequent international tours since the advent of air travel.
 * Test cricket peaked in 2002, and ODIs in 2023.
-* 1970 and 2020 were the worst years for Test cricket, and 2018 and 2020 wwere the worst for ODIs.
+* 1970 and 2020 were the worst years for Test cricket, and 2018 and 2020 were the worst for ODIs.
   > We will skip the year 2020 in most of our longer-period analyses.
 
 > [!TIP]
@@ -1378,7 +1381,7 @@ Table 5.1 below shows some combinations of batting and bowling ratings and the r
 | 900 | 500 | 450 |
 | 750 | 750 | 563 |
 | 1000 | 500 | 500 |
-| Any Rating | 0 | 0 |
+| _Any Rating_ | 0 | 0 |
 </details>
 
 > **Table 5.1**: All-rounder ratings for selected combinations of batting and bowling ratings.
