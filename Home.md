@@ -1,4 +1,4 @@
-# Cricket Ratings Report
+# Cricket Ratings Report 2024
 
 ## A Deep Dive into ICC Player Rankings
 
