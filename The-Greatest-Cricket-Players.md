@@ -378,15 +378,15 @@ We note the following:
 * On 1999-01-01, the top 3 ODI batsmen had similar ratings.
   > Tendulkar, Lara and Bevan all had ratings between 876 and 887. The next best player on that date (Hansie Cronje) was 100+ points behind at 771.
   >
-  > On this date, it makes sense to consider the top 3 players as "among the best".
+  > On this date, it makes sense to consider the top 3 players as _"among the best"_.
 * On 1999-07-01, only six months later, Bevan stood alone at the top with a rating of 882.
   > The next 3 best players (Klusener, Tendulkar, Lara) were 80 ~ 90 points behind with ratings between 794 and 808.
   >
-  > On this date, it makes sense to only consider one player as "among the best". If we did consider the top 3 players, we will unfairly count Klusener and Tendulkar while leaving Lara behind (even though he had almost the same rating as the other two).
+  > On this date, it makes sense to only consider one player as _"among the best"_. If we did consider the top 3 players, we will unfairly count Klusener and Tendulkar while leaving Lara behind (even though he had almost the same rating as the other two).
 
 > This is not a cherry-picked example. This happens all the time. As we saw in figure 1.1, ratings can change frequently. On some days, one or two players stand out. On other days, several players can be bunched up at the top with similar ratings.
 
-The solution, of course, is to not have a fixed number of players considered as "among the best" on each day, but look at the actual ratings on that day to determine who to include.
+The solution, of course, is to not have a fixed number of players considered as _"among the best"_ on each day, but look at the actual ratings on that day to determine who to include.
 
 More specifically, when we look at ratings on each day:
 * We first want to select the players who meet both criteria 1 and 2 of Greatness (see Chapter 1) on that day. That is, they were one of the best and outperformed the competition.
@@ -515,12 +515,12 @@ Table 3.1 below shows the exact calendar years we will be considering in our ana
 
 <details><summary> View Table 3.1 </summary>
 
-| Format | Included Years | Excluded Years |
-| :-- | --: | --: |
-| Test Classic | 1901 - 1950 | 1913 - 1920 <br> 1940 - 1945 |
-| Test Modern | 1951 - 2023 | 1970 |
-| ODIs | 1982 - 2023 | 2018 |
-| T20Is | 2009 - 2023 | 2011 |
+| Format | Included Years | Excluded Years | Total Years |
+| :-- | --: | --: | --: |
+| Test Classic | 1901 - 1950 | 1913 - 1920 <br> 1940 - 1945 | 38 |
+| Test Modern | 1951 - 2023 | 1970 | 72 |
+| ODIs | 1982 - 2023 | 2018 | 41 |
+| T20Is | 2009 - 2023 | 2011 | 14 |
 </details>
 
 > **Table 3.1**: Calendar years included and excluded based on the total number of rating changes in each year.
@@ -549,11 +549,11 @@ Instead, we will simply take the maximum rating that a player achieved in a cale
 > If a player achieved a high rating, they demonstrated that they were a player of that caliber at some point in the year. Even if they lost rating points before or after that due to being rested or due to league commitments, we want to recongnise their highest rating in the year as representative of their overall performance in that year.
 
 ### Solution to the Day-Counting Problem
-We have come up with the following methodology for counting "days" that a player spent as "among the best" in the World.
+We have come up with the following methodology for counting the amount of time that a player spent as among the best in the World.
 
 1. Take each player's maximum rating in a calendar year.
-1. Count the number of calendar years (from Table 3.1) in which the player was "among the best" based on their maximum rating in each year.
-1. Rank players by the total number of calendar years that they spent as "among the best".
+1. Count the number of calendar years (from Table 3.1) in which the player was _"among the best"_ based on their maximum rating in each year.
+1. Rank players by the total number of calendar years that they spent as _"among the best"_.
 
 Now let's move on to the next problem: How do we determine which players were among the best in each calendar year?
 
@@ -562,6 +562,47 @@ In figure 2.3.1, we showed that the number of players at the top of the ratings 
 
 Now that we have decided to aggregate each players' ratings by calendar year, let's take a more detailed look at how the number of players at the top changes by year after aggregation.
 
-Figure 3.3 below shows the ratings of the top 5 batsmen and bowlers in every year by format as defined in table 3.1.
+Figure 3.3 below shows the ratings of the top 10 batsmen and bowlers in every year by format as defined in table 3.1.
 
 ### Figure 3.3
+
+<details><summary> About this Figure </summary><br>
+
+  These graphs show ratings for the top 10 batsmen and bowlers in each year included in Table 3.1. The top 10 players for a year are determined after taking the maximum rating for each player in that year.
+  * On the horizontal axis (bottom scale) are years.
+  * On the vertical axis (left scale) are ratings.
+    > Note that in all graphs except Test Classic, the ratings scale starts at 500.
+  * Ratings are shown in different colours for whoever the top 10 players after aggregation every year were.
+    * The colours for each rank are consistent between years.
+</details>
+
+<details><summary> View Figure 3.3 </summary><br>
+
+  * <details><summary> Test Batsmen : 1901 - 1950 </summary><br>
+      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_test_batting_1901_1951.png" width = 960 height = 540>
+    </details>
+  * <details><summary> Test Bowlers : 1901 - 1950 </summary><br>
+      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
+    </details>
+  * <details><summary> Test Batsmen : 1951 - 2023 </summary><br>
+      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary> Test Bowlers : 1951 - 2023 </summary><br>
+      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_test_bowling_1951_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary> ODI Batsmen : 1982 - 2023 </summary><br>
+      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_odi_batting_1982_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary> ODI Bowlers : 1982 - 2023 </summary><br>
+      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_odi_bowling_1982_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary> T20I Batsmen : 2009 - 2023 </summary><br>
+      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Bowlers : 2009 - 2023 </summary><br>
+      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 3.3**: Ratings for top 10 maximum ratings per year for batsmen and bowlers in each format.
+> Two different graphs for batting and bowling each are shown for Test cricket for years before and after 1950.
