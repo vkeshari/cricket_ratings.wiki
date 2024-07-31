@@ -396,7 +396,7 @@ More specifically, when we look at ratings on each day:
 > By the way, we are not trying to hand-craft a technique to bring Tendulkar to the top of our list. We use his example only to point out the quirks of ratings and rankings because of his legendary status and universal admiration in the world of cricket.
 
 ## Summary of Chapter 2
-We have learned that we need to solve the following two problems:
+We have learned that in order to build the ranking system we want, we need to solve the following two problems:
 1. **The Day-Counting Problem**: If we count all calendar days, it unfairly benefits players active at times of little or no cricket. If we only count days when ratings change, we unfairly benefit players who just happened to be active at a time when more cricket was played. We need to find a middle-ground that solves this problem.
 1. **The Player-Selection Problem**: We cannot count only the top 1, or top 3 or top 5 ranked players on each day. We need to look at the actual ratings of each player and select those players at the top who have similar ratings. Only then can we aggregate over time for each selected player.
 
@@ -479,7 +479,7 @@ Figure 3.2 below shows the total number of days in each year when there was a ra
   > Note that this figure is not the same as figure 0.1 from our deep-dive on ratings. Days with all changes (ratings or ranks) were included there but only days with rating changes are included here.
 </details>
 
-<details><summary> View Figure 3.1 </summary><br>
+<details><summary> View Figure 3.2 </summary><br>
 
   * <details><summary> Test Cricket </summary><br>
       <img src="images/bar/datapoints/test_RATINGONLY_1901_2024.png" width = 960 height = 540>
@@ -492,7 +492,7 @@ Figure 3.2 below shows the total number of days in each year when there was a ra
     </details>
 </details>
 
-> **Figure 0.1**: Days with rating change in each year by format
+> **Figure 3.2**: Days with rating change in each year by format
 
 #### Observations
 We note the following:
@@ -507,7 +507,25 @@ We note the following:
   * Almost every year since 2009 had 30+ days of ratings change.
     > 2011 is the only exception with only ~20 such days.
 
-In summary, it is possible to choose a year in every format after which that format has had at least a minimum number of days of ratings change in every year except one.
+In summary, it is possible to choose a year in every format after which that format has had at least a minimum number of days of ratings change in every year except one. We can exclude years with a small number of rating changes and aggregate players' ratings in all other years.
+
+Table 3.1 below shows the exact calendar years we will be considering in our analysis.
+
+### Table 3.1
+
+<details><summary> View Table 3.1 </summary>
+
+| Format | Included Years | Excluded Years |
+| :-- | --: | --: |
+| Test Classic | 1901 - 1950 | 1913 - 1920 <br> 1940 - 1945 |
+| Test Modern | 1951 - 2023 | 1970 |
+| ODIs | 1982 - 2023 | 2018 |
+| T20Is | 2009 - 2023 | 2011 |
+</details>
+
+> **Table 3.1**: Calendar years included and excluded based on the total number of rating changes in each year.
+
+Note that we have defined two different eras for Test Cricket: Classic and Modern. This is because, as we saw in figure 3.2 above, the amount of cricket played before 1950 is too low for comparison with the modern game.
 
 ### Rating Aggregation
 Now that we have defined a time window of one-year and identified which years we can use in our analysis, let's figure out how to combine each player's ratings in a time window.
@@ -534,10 +552,10 @@ Instead, we will simply take the maximum rating that a player achieved in a cale
 We have come up with the following methodology for counting "days" that a player spent as "among the best" in the World.
 
 1. Take each player's maximum rating in a calendar year.
-1. Count the number of calendar years that the player was "among the best" based on their maximum rating for each year.
+1. Count the number of calendar years (from Table 3.1) in which the player was "among the best" based on their maximum rating for each year.
 1. Rank players by the total number of calendar years that they spent as "among the best".
 
-Now let's move on to the next problem: How do we determine which players were among the best?
+Now let's move on to the next problem: How do we determine which players were among the best in each calendar year?
 
 ## The Player-Selection Problem
 

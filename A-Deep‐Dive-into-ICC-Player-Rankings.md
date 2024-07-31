@@ -65,8 +65,7 @@ We have a large dataset spanning 124 years. Let us trim it down to only the usef
 First, we remove those dates when there was no change in ratings per format, that is, no international matches were played in that format or the ratings weren’t updated on those days for other reasons. Table 0.1 below shows the total number of days remaining per decade in each format.
 
 ### Table 0.1
-<details>
-  <summary> View Table 0.1 </summary>
+<details><summary> View Table 0.1 </summary>
 
 | Decade | Test Cricket | ODIs | T20Is |
 | --: | --: | --: | --: |
@@ -91,8 +90,7 @@ First, we remove those dates when there was no change in ratings per format, tha
 Next, we remove all players that have a rating of zero from each day’s ratings. Table 0.2 below contains a summary of how many total data points we are left with in our dataset for each format and type.
 
 ### Table 0.2
-<details>
-  <summary> View Table 0.2 </summary>
+<details><summary> View Table 0.2 </summary>
 
 | Format | Type | Total Data Points |
 | :-- | :-- | --: |
