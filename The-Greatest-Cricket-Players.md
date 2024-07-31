@@ -585,22 +585,22 @@ Figure 3.3 below shows the ratings of the top 10 batsmen and bowlers in every ye
       <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Batsmen : 1951 - 2023 </summary><br>
-      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
+      <img src="images/line/topplayers/ratings/500_1000_10_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Bowlers : 1951 - 2023 </summary><br>
-      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_test_bowling_1951_2024.png" width = 960 height = 540>
+      <img src="images/line/topplayers/ratings/500_1000_10_yearly_max_test_bowling_1951_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> ODI Batsmen : 1982 - 2023 </summary><br>
-      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_odi_batting_1982_2024.png" width = 960 height = 540>
+      <img src="images/line/topplayers/ratings/500_1000_10_yearly_max_odi_batting_1982_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> ODI Bowlers : 1982 - 2023 </summary><br>
-      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_odi_bowling_1982_2024.png" width = 960 height = 540>
+      <img src="images/line/topplayers/ratings/500_1000_10_yearly_max_odi_bowling_1982_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> T20I Batsmen : 2009 - 2023 </summary><br>
-      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
+      <img src="images/line/topplayers/ratings/500_1000_10_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
     </details>
   * <details><summary> T20I Bowlers : 2009 - 2023 </summary><br>
-      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
+      <img src="images/line/topplayers/ratings/500_1000_10_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
     </details>
 </details>
 
