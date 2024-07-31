@@ -530,7 +530,7 @@ Note that we have defined two different eras for Test Cricket: Classic and Moder
 ### Rating Aggregation
 Now that we have defined a time window of one-year and identified which years we can use in our analysis, let's figure out how to combine each player's ratings in a time window.
 
-We can take the average of a player's ratings in each year. However, as we saw in Chapter 4 of our deep-dive, players lose 0.5% - 2% of rating points (depending on format and year) per match they miss for their national teams. This happens regardless of whether:
+We can take the average of a player's ratings in each year. However, as we saw in Chapter 4 of our deep-dive, players lose 0.5% - 2% of rating points (depending on format and year) for every match they miss for their national teams. This happens regardless of whether:
 * The player was dropped due to poor performance
   > For example, Sourav Ganguly (IND) during 2005-2007
 * The player was suspended due to disciplinary reasons
@@ -540,7 +540,7 @@ We can take the average of a player's ratings in each year. However, as we saw i
 * The player was rested to manage their workload
   > For example, Virat Kohli (IND) and Rohit Sharma (IND) in T20Is during 2023.
 
-In addition, top players are often rested for non-consequential series such as India's tour of Zimbabwe in July 2024 immediately following their T20 World Cup victory. It is also not uncommon for players may also make themselves unavailable for their national teams to play in overseas leagues.
+In addition, top players are often rested for non-consequential series such as India's tour of Zimbabwe in July 2024 immediately following their T20 World Cup victory. It is also not uncommon for players, especially from associate teams, to make themselves unavailable for their national teams to play in overseas leagues like the T20 Blast.
 
 For this reason, we do not want to consider the average, median or any similar statistic to indicate a player's overall rating in a year.
 
@@ -552,10 +552,16 @@ Instead, we will simply take the maximum rating that a player achieved in a cale
 We have come up with the following methodology for counting "days" that a player spent as "among the best" in the World.
 
 1. Take each player's maximum rating in a calendar year.
-1. Count the number of calendar years (from Table 3.1) in which the player was "among the best" based on their maximum rating for each year.
+1. Count the number of calendar years (from Table 3.1) in which the player was "among the best" based on their maximum rating in each year.
 1. Rank players by the total number of calendar years that they spent as "among the best".
 
 Now let's move on to the next problem: How do we determine which players were among the best in each calendar year?
 
 ## The Player-Selection Problem
+In figure 2.3.1, we showed that the number of players at the top of the ratings list can be different on different dates.
 
+Now that we have decided to aggregate each players' ratings by calendar year, let's take a more detailed look at how the number of players at the top changes by year after aggregation.
+
+Figure 3.3 below shows the ratings of the top 5 batsmen and bowlers in every year by format as defined in table 3.1.
+
+### Figure 3.3
