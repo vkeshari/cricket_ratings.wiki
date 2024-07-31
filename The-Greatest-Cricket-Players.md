@@ -37,11 +37,10 @@ In his 7-year long ODI career:
 
 Overall, while Garner did achieve a best-ever rating of 940, he was an outstanding top-rated bowler for only 2 out of 7 years (or ~30%) of his ODI career.
 
-> Moreover, 900+ ratings were all too common for ODI bowlers in the 1980s. Due to changes in the rating algorithm for ODI bowlers since then, today's top ODI bowlers rarely achieve a rating above 800.
->
-> This makes it impossible to compare today's Bumrah to yesterday's McGrath.
+Moreover, 900+ ratings were all too common for ODI bowlers in the 1980s but today's top ODI bowlers rarely achieve a rating above 800.
+  > This makes it impossible to compare today's Bumrah to yesterday's McGrath.
 
-Clearly, the ICC's ranking based on best-ever ratings can use some improvement.
+Clearly, the ICC's all-time ranking based on best-ever ratings can use some improvement.
 
 And in this report we're going to do exactly that.
 
@@ -49,18 +48,17 @@ And in this report we're going to do exactly that.
 
 We are defining greatness in terms of players' ratings only.
 
-> This should go without saying, but ratings do not tell the full story about a player's career. A player's rating is just a number between 0 and 1000 that indicates their current form based on the moving average of a secretive formula used by the ICC.
+> This should go without saying, but ratings do not tell the full story about a player's career. A player's rating at any time is just a number between 0 and 1000 that indicates their current form based on the moving average of a secretive formula used by the ICC.
 
 Cricket is so, so much more than that.
 
-> Most articles about top players that we have read online (including those from reputed publications) are either completely subjective or they have used less sophisticated numbers like averages and strike rates in their analysis.
->
-> Ratings already account for many shortcomings of these basic statistics, by taking into account several factors about a match such as playing conditions and opposition strength.
+However, most articles about top players that we have read online (including those from reputed publications) are either completely subjective or they have used less sophisticated numbers like averages and strike rates in their analysis.
+  > Ratings already account for many shortcomings of these basic statistics, by taking into account several factors about a match such as playing conditions and opposition strength.
 
 With all our insights about the nuances of the ratings system from our deep-dive, we can use the 100+ years of ratings data at our disposal to create what we believe is a much more thorough all-time ranking system.
 
 We will do the following:
-* First, we will assume that a player's ratings are the ground-truth for their form and performance.
+* First, we will assume that a player's ratings on any date are the ground-truth for their form and performance on that date.
 * Then, we will make adjustments and aggregations over time to the ratings data to account for some of the flaws in the ratings system that we identified in our deep-dive.
 * Finally, we will apply a rigorously defined criteria to our adjusted and aggregated ratings data to identify the greatest players of all time in each format.
 
@@ -109,11 +107,11 @@ This graph shows ODI battings ratings for Sachin Tendulkar (in blue) and seven o
 
 > **Figure 1.1**: ODI batting ratings for Sachin Tendulkar (IND) compared to seven top competitors during 1991-2012.
 >
-> There were other top-ranked players like Mike Hussey (AUS), Sanath Jayasuriya (SL), AB de Villiers (SA) and many more for short periods during this time. We have only shown the 7 players that were at the top for the longest time for comparison.
+> There were other top-ranked players like Mike Hussey (AUS), Sanath Jayasuriya (SL), AB de Villiers (SA) and many more for short periods during this time. We have only shown the 7 players that were at the top for the longest time here for comparison.
 
 #### Observations
 Note how Tendulkar hardly ever had the top rating among ODI batsmen.
-  > Even his best-ever rating of 887 (on 1998-11-13) came at a time when Brian Lara (WI) had an identical rating of 886.
+  > Even his best-ever rating of 887 (on 1998-11-13) came at a time when Brian Lara (WI) had a near-identical rating of 886.
 
 Table 1.1 below shows a summary of top-rated players from figure 1.1 compared to Tendulkar.
 
@@ -143,7 +141,7 @@ This is the kind of greatness we are trying to uncover in our analysis that a li
 -----------------------------------
 
 # Chapter 2: The Top-Ranked Players
-Our first steps towards finding the greatest players is to find players that were ranked amongst the best in the World for the longest time.
+Our first step towards finding the greatest players is to find players that were ranked amongst the best in the World for the longest time.
 
 ## The Best for the Longest
 Let's begin by looking at only the top-ranked player on each day.
@@ -154,13 +152,13 @@ Figure 2.1 below shows batsmen and bowlers in all three formats who were ranked 
 
 <details><summary> About this Figure </summary><br>
 
-These graphs shows the players that stayed at Rank 1 for the longest number of calendar days in their career. There is one graph each for batsmen and bowlers and for all three formats.
-* On the horizontal axis (bottom scale) are players, ordered by total number of calendar days at Rank 1.
-* On the vertical axis (left scale) are the total number of days each player spent at Rank 1.
-  > The higher the bar, the more calendar days that player spent at Rank 1.
+  These graphs show the players that stayed at Rank 1 for the longest total number of calendar days in their career. There is one graph each for batsmen and bowlers and for all three formats.
+  * On the horizontal axis (bottom scale) are players, ordered by total number of calendar days at Rank 1.
+  * On the vertical axis (left scale) are the total number of days each player spent at Rank 1.
+    > The higher the bar, the more calendar days that player spent at Rank 1.
 
-  > Bars for players are colored the same as their national teams.
-* The top 20 players with the most number of days at Rank 1 are shown on the graph, but only the top 10 are named (due to space constraints).
+    > Bars for players are coloured the same as their national teams.
+  * The top 20 players with the most number of days at Rank 1 are shown on the graph, but only the top 10 are named (due to space constraints).
 
 </details>
 
@@ -198,7 +196,7 @@ These graphs shows the players that stayed at Rank 1 for the longest number of c
 * In T20Is: Babar Azam (PAK) and Virat Kohli (IND) outperform the competition in batting, while Rashid Khan (AFG) alone does it in bowling.
   > Kohli and Azam were at Rank 1 for ~2.7 total calendar years each.
   > 
-  > Khan alone was at Rank 1 for ~4 total calendar years, almost 2x the time of the next best Samuel Badree (WI). Khan is the biggest outliers among the competition in all six graphs.
+  > Khan alone was at Rank 1 for ~4 total calendar years, almost 2x the time of the next best Samuel Badree (WI). Khan is the biggest outlier among the competition in all six graphs.
 
 #### Limitations
 We note that players from the early days of each format seem to dominate these charts.
@@ -210,11 +208,11 @@ Consider Don Bradman's example. During his 20-year long career (1928-1948):
 * At the time when Bradman was playing cricket, an average of only 8 test matches were played every year worldwide.
   > By contrast, 50+ test matches and 120+ ODIs were played in the year 2003 alone.
   
-  > Similarly, only 10 ~ 25 ODIs were played per year worldwide during 1975-85, but 140+ were played in 2007.
-* Bradman was the top-ranked batsman in 1939 when World War 2 broke out. No international cricket was played while he stayed at Rank 1 until 1946. Jack Hobbs was similarly at Rank 1 during World War 1.
+  > Similarly, only 10 ~ 25 ODIs were played per year worldwide during 1975-85 when Viv Richards was in his prime, but 140+ were played in 2007 when Ricky Ponting was.
+* Bradman was the top-ranked batsman in 1939 when World War 2 broke out. No international cricket was played while he stayed at Rank 1 until 1946. Jack Hobbs similarly stayed at Rank 1 during World War 1.
   > Is it fair to count those periods of little or no cricket for these players?
   >
-  > What about 2018 and 2020 when few ODI games were played and Virat Kohli was ranked 1st among ODI batsmen?
+  > What about 2018 and 2020 when few ODI games were played and Virat Kohli stayed at rank 1st among ODI batsmen?
 
 In summary, if we count the total number of calendar days that a player was at Rank 1, players who were active during periods of little or no cricket gain an unfair advantage over others.
 
@@ -234,7 +232,7 @@ Figure 2.2 below shows the updated results.
 
 <details><summary> About this Figure </summary><br>
 
-These graphs are similar to figure 2.1 above, but instead of calendar days, only days when there was a global change in ratings are counted.
+  These graphs are similar to figure 2.1 above, but instead of calendar days, only days when there was a global change in ratings are counted.
 </details>
 
 <details><summary> Show Figure 2.2 </summary><br>
@@ -269,7 +267,7 @@ We see, right away, just how much smaller the total number of days become in eac
   >
   > That Bradman is still only 7th on the list among test batsmen in spite of only playing 52 games in his career is a testament to his exceptional talent. He is the only player from the early 20th century to stay in the top 10 in spite of how little cricket was played back then.
 
-  > Garry Sobers (WI), Viv Richards (WI) and Steve Smith (AUS) have 21x, 15x and 10x reductions in total no. of days respectively, reflecting the gradual increase in the amount of cricket played during Bradman's, Sobers', Richards' and Smith's eras.
+  > Garry Sobers (WI), Viv Richards (WI) and Steve Smith (AUS) have 21x, 15x and 10x reductions in total no. of days respectively, reflecting the gradual increase in the amount of cricket played during their respective eras.
 
 * The reduction in the number of days is less for ODI cricket, and it also reflects the amount of games played in each player's era.
   > For example, Viv Richards (WI), active during the 1980s, sees a 9x reduction whereas AB de Villiers (SA), a modern legend of the ODI game, sees only a 3x reduction.
@@ -277,7 +275,7 @@ We see, right away, just how much smaller the total number of days become in eac
 * Two limited-over bowlers far outperform the competition: Shaun Pollock (SA) in ODIs and Rashid Khan (AFG) in T20Is.
   > Pollock was at Rank 1 for ~1.9x days vs Curtly Ambrose (WI), the closest competition.
   >
-  > Once again, Khan outperforms the competition by the most among the 6 graphs: He was ar Rank 1 for ~2.7x days vs Sunil Narine (WI).
+  > Once again, Khan outperforms the competition by the most among the 6 graphs: He was at Rank 1 for ~2.7x days vs Sunil Narine (WI).
 
 * Babar Azam (PAK) still leads the pack for T20I batsmen, but Brian Lara (WI) gets slightly ahead of Viv Richards (WI) to take the lead among ODI batsmen.
 
@@ -289,7 +287,7 @@ While the changes in the way we count days has made it more fair for players who
   >
   > Similarly, Viv Richards, Dean Jones and Joel Garner are the only ODI players from the 1980s left in the top 10 in ODIs.
 
-  > Should we penalise players if not enough cricket was played in their eras? Would Bradman have stayed at the top of his game if he played four times as many test matches like Tendulkar did?
+  > Should we penalise players if not enough cricket was played in their eras?
 
 Clearly, neither solution is perfect, but let's continue working with figure 2.2 for now since it solves more problems than it creates.
   > **We will address this problem decisively in Chapter 3.**
@@ -346,22 +344,22 @@ These graphs are similar to figure 2.2 above, but instead of counting days when 
   > * T20I Batsmen: Aaron Finch (AUS), Mohammad Rizwan (PAK), Alex Hales (ENG)
   > * T20I Bowlers: Adil Rashid (ENG), Wanindu de Silva (SL), Saeed Ajmal (PAK)
 
-  > All these players show big jumps in the number of days they were at Rank 1 vs Top 3 ranks. Tendulkar, in particular, was among the top 3 ranks for 8x as many days (809) as he was at Rank 1 (101)!
+  > All these players show big jumps in the number of days they were at Rank 1 vs Top 3 ranks. Tendulkar in ODIs, in particular, was among the top 3 ranks for 8x as many days (809) as he was at Rank 1 (101)!
 
 In summary, looking at players who were at the top 3 ranks is more fair to players with long careers who were one of the best in the world throughout.
 
 #### Limitations
 * The obvious question jumps out at us first: Why consider only the top 3 ranked players?
-  > For example, if we look at the top 5 ranked players we get even flatter graphs, and players like Javed Miandad (PAK), Shane Warne (AUS) and Chaminda Vaas (SL) join the top 10 list.
+  > For example, if we look at the top 5 ranked players we get even flatter graphs, and players like Javed Miandad (PAK), Shane Warne (AUS) and Chaminda Vaas (SL) join the top 10 lists.
 * The other question in our minds is: What does it even mean to be among the top 3 ranked players (or top 5 for that matter) if we're not looking at the ratings of those players? Take a look at figure 2.3.1 below as an example.
 
 #### Figure 2.3.1
 
 <details><summary> About this Figure </summary><br>
 
-These graphs show the top 20 ranked ODI batsmen six months apart on 1999-01-01 and 1999-07-01 respectively.
+  These graphs show the top 20 ranked ODI batsmen six months apart on 1999-01-01 and 1999-07-01 respectively.
 
-Rating values above 700 are also shown.
+  Rating values above 700 are also shown.
 </details>
 
 <details><summary> Show Figure 2.3.1 </summary><br>
@@ -382,30 +380,164 @@ We note the following:
   >
   > On this date, it makes sense to consider the top 3 players as "among the best".
 * On 1999-07-01, only six months later, Bevan stood alone at the top with a rating of 882.
-  > The next 3 best players (Klusener, Tendulkar, Lara) were ~80 points behind with ratings between 794 and 808.
+  > The next 3 best players (Klusener, Tendulkar, Lara) were 80 ~ 90 points behind with ratings between 794 and 808.
   >
-  > On this date, it makes sense to only consider one player as "among the best". If we looked at the top 3 players, we will unfairly count Klusener and Tendulkar along with Bevan while leaving Lara behind (even though Lara had almost the same rating as the other two).
+  > On this date, it makes sense to only consider one player as "among the best". If we did consider the top 3 players, we will unfairly count Klusener and Tendulkar while leaving Lara behind (even though he had almost the same rating as the other two).
 
 > This is not a cherry-picked example. This happens all the time. As we saw in figure 1.1, ratings can change frequently. On some days, one or two players stand out. On other days, several players can be bunched up at the top with similar ratings.
 
 The solution, of course, is to not have a fixed number of players considered as "among the best" on each day, but look at the actual ratings on that day to determine who to include.
 
 More specifically, when we look at ratings on each day:
-* We first want to select the players who meet both criteria 1 and 2 on that day (they were one of the best and outperformed the competition), as defined in Chapter 1.
+* We first want to select the players who meet both criteria 1 and 2 of Greatness (see Chapter 1) on that day. That is, they were one of the best and outperformed the competition.
 * Then, we want to find players who satisfy criteria 3 (met criteria 1 and 2 for the most number of days) from among the selected players on each day.
 
 > [!NOTE]
-> By the way, we are not trying to hand-craft a technique to bring Tendulkar, or Bradman, to the top of our list. We use their examples only to point out the quirks of ratings and rankings because of their legendary status and universal admiration in the world of cricket.
+> By the way, we are not trying to hand-craft a technique to bring Tendulkar to the top of our list. We use his example only to point out the quirks of ratings and rankings because of his legendary status and universal admiration in the world of cricket.
 
 ## Summary of Chapter 2
-We have learned the following:
+We have learned that we need to solve the following two problems:
 1. **The Day-Counting Problem**: If we count all calendar days, it unfairly benefits players active at times of little or no cricket. If we only count days when ratings change, we unfairly benefit players who just happened to be active at a time when more cricket was played. We need to find a middle-ground that solves this problem.
 1. **The Player-Selection Problem**: We cannot count only the top 1, or top 3 or top 5 ranked players on each day. We need to look at the actual ratings of each player and select those players at the top who have similar ratings. Only then can we aggregate over time for each selected player.
 
----------------------------------
+------------------------------------
 
 # Chapter 3: Solving the Limitations
 We mentioned two problems above in our summary of Chapter 2. Let's solve each of them now. 
 
-## Solving the Day-Counting Problem
+## The Day-Counting Problem
+More cricket is played during some periods and less during others. To balance the two, we need to find a way to aggregate a player's ratings over time windows so that players during slow and busy periods for a format get equal credit for highest ratings.
+
+The time window needs to be large enough to balance out the longest usual lull in cricket across formats (ignoring the world wars). Figure 3.1 below shows every day with a rating change in each format during three different time periods.
+
+### Figure 3.1
+
+<details><summary> About this Figure </summary><br>
+
+  These graphs show one dot for every day when there was a change in ratings during three decades across cricket history: the 1930s, the 1980s and the 2010s.
+  * On the horizontal axis (bottom scale) is time.
+    * Each decade is split into two graphs of five years each.
+  * Each day with a rating change is shown as a dot on one line each for the three formats.
+    * Each dot (or each day with a rating change) for a format indicates that some international cricket match in that format concluded on that day.
+    * Darker areas indicate more dots close to each other. This means that more international cricket was played in that period.
+      > The darkest regions are usually during ICC events like the World Cup and Champions Trophy.
+</details>
+
+<details><summary> Show Figure 3.1 </summary><br>
+
+  * <details><summary> Days with Ratings Change: 1930-1935  </summary><br>
+      <img src="images/dot/heartbeat/odi_t20_test_1930_1935.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Days with Ratings Change: 1935-1940  </summary><br>
+      <img src="images/dot/heartbeat/odi_t20_test_1935_1940.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Days with Ratings Change: 1980-1985  </summary><br>
+      <img src="images/dot/heartbeat/odi_t20_test_1980_1985.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Days with Ratings Change: 1985-1990  </summary><br>
+      <img src="images/dot/heartbeat/odi_t20_test_1985_1990.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Days with Ratings Change: 2010-2015  </summary><br>
+      <img src="images/dot/heartbeat/odi_t20_test_2010_2015.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Days with Ratings Change: 2015-2020  </summary><br>
+      <img src="images/dot/heartbeat/odi_t20_test_2015_2020.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 3.1**: Every date with a rating change for all three formats (Test cricket, ODIs and T20Is) for six 5-year windows: two each from the 1930s, 1980s and 2010s.
+
+#### Observations
+* We now see exactly how little cricket was being played in the 1930s (Bradman's era).
+* We note the following about gaps between matches in each format:
+  * In the 1930s, gaps between test matches could be as large as one year, sometimes with only 3-5 total matches played in a one-year period.
+  * In the 1980s:
+    * A lot more test cricket was being played, with gaps between matches no larger than one quarter.
+    * However, ODI cricket (in its early days at that time) had periods as large as one year when only 1 or 2 matches were played. More ODI cricket was played in the latter half of the 1980s but we still see periods of up to 6 months when only 2-3 matches were played.
+  * In the 2010s:
+    * The amount of test cricket was even higher than the 1980s. We spot four large gaps of 3-5 months each during 2011, 2014, 2015 and 2019.
+    * ODI cricket was played consistently during 2010-2015, but there was a gap of about 3 months in 2016 and a year-long gap during 2018-2019.
+    * T20I cricket had a 9-month long periods of little activity during 2011 and a similar 15-month period during 2014-2015 (split across graphs).
+In summary, there have been several time windows of low activity in each format of cricket between 3 and 12 months in every format. The total amount and frequency of cricket has gone up over time even in the longer formats over the decades, though a decline in ODIs is noticeable towards the end of the 2010s.
+  > Note that we have only shown three decades from different time periods for brevity, but we see similar patterns in all decades.
+
+We have learned that the time window we use for aggregating each player's rankings has to be at least one year long to account for the various periods of inactivity in international cricket.
+
+But which years should we include? We obviously want to exclude the years during the World Wars but as we saw in Figure 3.1 above, there have been some peacetime years with almost no cricket played (e.g. ODIs in 2018).
+
+Figure 3.2 below shows the total number of days in each year when there was a ratings change in each format.
+
+### Figure 3.2
+
+<details><summary> About this Figure </summary><br>
+
+  These graphs show the total number of days with ratings change in each year for each format.
+  * On the horizontal axis (bottom scale) is time. There is one green bar for every year.
+  * On the vertical axis (left scale) is the number of days when there was a change in ratings.
+    > The taller a bar, the more days in that year had a change in ratings.
+
+  > Note that this figure is not the same as figure 0.1 from our deep-dive on ratings. Days with all changes (ratings or ranks) were included there but only days with rating changes are included here.
+</details>
+
+<details><summary> View Figure 3.1 </summary><br>
+
+  * <details><summary> Test Cricket </summary><br>
+      <img src="images/bar/datapoints/test_RATINGONLY_1901_2024.png" width = 960 height = 540>
+    </details>
+  * <details><summary> ODIs </summary><br>
+      <img src="images/bar/datapoints/odi_RATINGONLY_1975_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20Is </summary><br>
+      <img src="images/bar/datapoints/t20_RATINGONLY_2007_2024.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 0.1**: Days with rating change in each year by format
+
+#### Observations
+We note the following:
+* Test cricket
+  * Less are less than 10 day with a ratings change in almost every year up to 1950.
+  * Almost every year after 1950 had at least 15 ~ 20 such days.
+    > 1970 is an exception with only 6 such days.
+* ODIs
+  * Almost every year since 1982 had 30+ days of ratings change.
+    > 2018 is the only exception with just under 30 such days.
+* T20Is
+  * Almost every year since 2009 had 30+ days of ratings change.
+    > 2011 is the only exception with only ~20 such days.
+
+In summary, it is possible to choose a year in every format after which that format has had at least a minimum number of days of ratings change in every year except one.
+
+### Rating Aggregation
+Now that we have defined a time window of one-year and identified which years we can use in our analysis, let's figure out how to combine each player's ratings in a time window.
+
+We can take the average of a player's ratings in each year. However, as we saw in Chapter 4 of our deep-dive, players lose 0.5% - 2% of rating points (depending on format and year) per match they miss for their national teams. This happens regardless of whether:
+* The player was dropped due to poor performance
+  > For example, Sourav Ganguly (IND) during 2005-2007
+* The player was suspended due to disciplinary reasons
+  > For example, Steve Smith (AUS) and David Warner (AUS) during 2018-2019
+* The player was injured
+  > For example, Rishabh Pant (IND) during 2023-2024
+* The player was rested to manage their workload
+  > For example, Virat Kohli (IND) and Rohit Sharma (IND) in T20Is during 2023.
+
+In addition, top players are often rested for non-consequential series such as India's tour of Zimbabwe in July 2024 immediately following their T20 World Cup victory. It is also not uncommon for players may also make themselves unavailable for their national teams to play in overseas leagues.
+
+For this reason, we do not want to consider the average, median or any similar statistic to indicate a player's overall rating in a year.
+
+Instead, we will simply take the maximum rating that a player achieved in a calendar year as their aggregated rating, with the following reationale:
+
+> If a player achieved a high rating, they demonstrated that they were a player of that caliber at some point in the year. Even if they lost rating points before or after that due to being rested or due to league commitments, we want to recongnise their highest rating in the year as representative of their overall performance in that year.
+
+### Solution to the Day-Counting Problem
+We have come up with the following methodology for counting "days" that a player spent as "among the best" in the World.
+
+1. Take each player's maximum rating in a calendar year.
+1. Count the number of calendar years that the player was "among the best" based on their maximum rating for each year.
+1. Rank players by the total number of calendar years that they spent as "among the best".
+
+Now let's move on to the next problem: How do we determine which players were among the best?
+
+## The Player-Selection Problem
 

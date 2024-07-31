@@ -126,7 +126,9 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 <details><summary> About this Figure </summary><br>
 
   * On the horizontal axis (bottom scale) is time. There is one green bar for every year.
-  * On the vertical axis (left scale) is the number of days when there was a change in ratings. The taller a bar, the more days in that year had a change in ratings.
+  * On the vertical axis (left scale) is the number of days when there was a change in ratings.
+    > The taller a bar, the more days in that year had a change in ratings.
+    > 
     > The height of bars should approximately equal the total number of matches played in each year, assuming that:
     > * No two matches concluded on the same day,
     > * At least one player involved had a top 100 rank, and
