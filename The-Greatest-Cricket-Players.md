@@ -572,37 +572,42 @@ Figure 3.3 below shows the ratings of the top 10 batsmen and bowlers in every ye
   * On the horizontal axis (bottom scale) are years.
   * On the vertical axis (left scale) are ratings.
     > Note that in all graphs except Test Classic, the ratings scale starts at 500.
-  * Ratings are shown in different colours for whoever the top 10 players after aggregation every year were.
+  * Ratings are shown in different colours for whoever the top 10 players after aggregation every year were. For all other players, the ratings are shown in grey.
     * The colours for each rank are consistent between years.
+      > For example, Rank 1 is always blue, Rank 2 Orange, and Rank 10 Cyan in every year.
+    * Top ratings for only those years included in Table 3.1 are shown.
 </details>
 
 <details><summary> View Figure 3.3 </summary><br>
 
   * <details><summary> Test Batsmen : 1901 - 1950 </summary><br>
-      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_test_batting_1901_1951.png" width = 960 height = 540>
+      <img src="images/line/topplayers/ratings/0_1000_20_ALL_yearly_max_test_batting_1901_1951.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Bowlers : 1901 - 1950 </summary><br>
-      <img src="images/line/topplayers/ratings/0_1000_20_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
+      <img src="images/line/topplayers/ratings/0_1000_20_ALL_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Batsmen : 1951 - 2023 </summary><br>
-      <img src="images/line/topplayers/ratings/500_1000_10_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
+      <img src="images/line/topplayers/ratings/500_1000_10_ALL_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Bowlers : 1951 - 2023 </summary><br>
-      <img src="images/line/topplayers/ratings/500_1000_10_yearly_max_test_bowling_1951_2024.png" width = 960 height = 540>
+      <img src="images/line/topplayers/ratings/500_1000_10_ALL_yearly_max_test_bowling_1951_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> ODI Batsmen : 1982 - 2023 </summary><br>
-      <img src="images/line/topplayers/ratings/500_1000_10_yearly_max_odi_batting_1982_2024.png" width = 960 height = 540>
+      <img src="images/line/topplayers/ratings/500_1000_10_ALL_yearly_max_odi_batting_1982_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> ODI Bowlers : 1982 - 2023 </summary><br>
-      <img src="images/line/topplayers/ratings/500_1000_10_yearly_max_odi_bowling_1982_2024.png" width = 960 height = 540>
+      <img src="images/line/topplayers/ratings/500_1000_10_ALL_yearly_max_odi_bowling_1982_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> T20I Batsmen : 2009 - 2023 </summary><br>
-      <img src="images/line/topplayers/ratings/500_1000_10_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
+      <img src="images/line/topplayers/ratings/500_1000_10_ALL_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
     </details>
   * <details><summary> T20I Bowlers : 2009 - 2023 </summary><br>
-      <img src="images/line/topplayers/ratings/500_1000_10_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
+      <img src="images/line/topplayers/ratings/500_1000_10_ALL_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
     </details>
 </details>
 
 > **Figure 3.3**: Ratings for top 10 maximum ratings per year for batsmen and bowlers in each format.
 > Two different graphs for batting and bowling each are shown for Test cricket for years before and after 1950.
+> Some years have been excluded as per Table 3.1
+>
+> Ratings for players outside of the top 10 are shown in grey.
