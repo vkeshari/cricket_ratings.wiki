@@ -619,7 +619,7 @@ Figure 3.3 below shows the ratings of the top 10 batsmen and bowlers in every ye
 We notice the following:
 * The ratings of top players are all over the place between years for every format.
   > For example, ODI bowlers used to have yearly top ratings of 850 ~ 900 up to 2008, after which the yearly top rating has barely exceeded 800.
-  * Only the yearly top test bowlers in the modern era (1951-2024) show consistency in most years.
+  * Only the yearly top test bowlers in the modern era (1951-2024) show consistency between years.
 * In some years, the second group of ranked yearly players can be significantly behind the top group of players, which makes it easy to separate them into clusters.
   > For example, there is a 100+ rating points gap in ratings of ODI bowlers during 2000-2004.
   >
@@ -628,10 +628,11 @@ We notice the following:
   > For example, six T20I batsmen in 2009 had almost equally-spaced maximum ratings between 735 ~ 775.
   >
   > Similarly, eight T20I bowlers in 2018 had very similar maximum ratings in the range 690 ~ 740, and all top 10 T20I bowlers in 2023 had maximum ratings in the range 680 ~ 725.
+
 In summary, there is no consistent yearly maximum ratings in every format except test bowlers in the modern era. There is also no easy way of separating players among the top 10 into strictly-defined clusters.
 
 The first step towards solving the player-selection problem is to normalise each player's maximum ratings in each year to the rating of the top-rated player in that year.
-  > This will ensure that we are looking at each player's standing relative to the top rating that was achieved in a calendar year, which solves the issue of inconsistent top ratings across years.
+  > This will ensure that we are looking at each player's standing in each calendar year relative to the top rating that was achieved in that year, which solves the issue of inconsistent top ratings across years.
 
 Next, we can say that all players above 95% of the top player's ratings (for example) can be considered as _"among the best"_.
 
@@ -644,8 +645,8 @@ Figure 3.4 below shows the rating ratios (vs top player in each year) of the max
   * Instead of ratings, the vertical axis (left scale) now shows the ratio of ratings vs the top-rated player in each year.
     > The top-rated player (in blue) always has a rating ratio of 1.
     
-    > Note that The minimum rating ratio shown is 0.5 for Test cricket in the classic era, and 0.7 for all other graphs.
-  * A red line shows the ratio above which players have an yearly maximum rating of more than 95% of the top-ranked player.
+    > Note that the minimum rating ratio shown is 0.5 for Test cricket in the classic era, and 0.7 for all other graphs.
+  * A red line shows the ratio above which a player's yearly maximum rating in a year was more than 95% of the highest rating in that year.
 </details>
 
 <details><summary> View Figure 3.4 </summary><br>
@@ -654,7 +655,7 @@ Figure 3.4 below shows the rating ratios (vs top player in each year) of the max
       <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_1LINES_yearly_max_test_batting_1901_1951.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Bowlers : 1901 - 1950 </summary><br>
-      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_1LINES_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_1LINES_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Batsmen : 1951 - 2023 </summary><br>
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
@@ -676,7 +677,7 @@ Figure 3.4 below shows the rating ratios (vs top player in each year) of the max
     </details>
 </details>
 
-> **Figure 3.3**: Rating ratios vs top-ranked player for the top 10 batsmen and bowlers with the maximum ratings per year in each format. The 95% ratio vs the top-ranked player is shown as a dashed red line.
+> **Figure 3.4**: Rating ratios vs top-ranked player for the top 10 batsmen and bowlers with the maximum ratings per year in each format. The 95% ratio vs the top-ranked player is shown as a dashed red line.
 > 
 > Two different graphs for batting and bowling each are shown for Test cricket for years before and after 1950.
 > Some years have been excluded as per Table 3.1
@@ -689,19 +690,22 @@ Looking at rating ratios vs the top-ranked player has made it easier to compare 
 We note the following:
 * The number of players with ratings above 95% of the top-ranked player varies by year. In some years, only the top-ranked player qualified as _"one of the best"_. In others, several players can be above 95%.
   > For example, seven Test Bowlers in 2016 had yearly maximum ratings above 95% of the top-ranked player, and six again in 2017.
-* The average number of players above the threshold of 95% is different between batsmen and bowlers and between formats.
-  > In the classic test cricekt era, we see fewer test bowlers above 95% of the respective top-ranked players.
+* The average number of players above the threshold of 95% is different between formats.
+  > In the classic era of Test cricket, we see fewer bowlers than batsmen above 95% of the respective top-ranked players.
   >
-  > Similarly, we see more players above the threshold on average in in modern era of cricket vs the classic era.
+  > Similarly, we see more players above the threshold on average in the modern era of cricket vs the classic era.
+
 In summary, there is a variable number of players above the 95% rating threshold vs the top-ranked player in each year, and the average number of players above the threshold across years is different for batsmen and bowlers and between formats.
 
-### Solution to the Player-Selection Problem
-In figure 3.4, we chose the same 95% arbitrary cutoff for each graph above that resulted in fewer players qualifying in some vs others. Now, let's define the following criteria for a more fair cutoff between batsmen and bowlers and across formats:
+### Final Refinements
+We recognise that we chose the same 95% arbitrary cutoff for each graph in figure 3.4 above, and that resulted in fewer players qualifying above the threshold in some vs others.
 
-On average, we want 2 batsmen and 2 bowlers to be above the threshold every year in each format.
+Now, let's define the following criteria for a more fair cutoff between batsmen and bowlers and across formats:
+
+On average, we want exactly two batsmen and two bowlers to be above the threshold per year in each format.
   > Like we saw with the 95% threshold above, in some years there will be only one player above the threshold while in others there can be several.
   >
-  > However, as long as the average number of players across years is 2, we can be sure that the total number of players selected in all years will be proportional to the number of years in each format for both batsmen and bowlers.
+  > However, as long as the average number of players above the threshold among all years is 2, we can be sure that the total number of players selected will be proportional to the number of years in each format among both batsmen and bowlers.
 
 There is one remaining shortcoming with the above method:
 
@@ -710,7 +714,7 @@ In section 2, we were counting the total number of days that a player was at one
 Since most players have careers spanning 10 ~ 15 years or less, we notice that several players end up with the same number of years spent above the threshold in our final list.
   > We therefore need to create a tie-breaker.
 
-The solution is simple: Instead of defining only one rating ratio threshold that yields an average of 2 players, define several thresholds so that two or more players who are tied in their number of years above the higher threshold can be ranked by their respective number of years above the lower threshold.
+The solution is simple: Instead of defining only one rating ratio threshold that yields an average of two players per year, define several hierarchical thresholds so that players who are tied in their count of years above the higher threshold can be ranked by their respective count of years above the lower threshold.
 
 We find that creating three levels of rating ratio thresholds can resolve almost all ties. We can then rank the players Olympics-style: first by the number of years spent above the top threshold, then by the number of years spent above the second threshold, and finally the third threshold.
   > In the spirit of the Olympics, we can also name the rating ratio thresholds as Gold, Silver and Bronze thresholds.
@@ -732,8 +736,7 @@ Figure 3.5 below shows the updated graphs with medal thresholds defined as per t
 ### Figure 3.5
 <details><summary> About this Figure </summary><br>
 
-  These graphs are the same as figure 3.4 above, with the following difference:
-  * Instead of one red line at a fixed ratio threshold of 95%, we show three lines at the respective Gold, Silver and Bronze thresholds as defined above.
+  These graphs are the same as figure 3.4 above, with only one difference: Instead of one red line at a fixed ratio threshold of 95%, we show three lines at the respective Gold, Silver and Bronze thresholds as defined above.
 </details>
 
 <details><summary> View Figure 3.5 </summary><br>
@@ -764,7 +767,7 @@ Figure 3.5 below shows the updated graphs with medal thresholds defined as per t
     </details>
 </details>
 
-> **Figure 3.3**: Rating ratios vs top-ranked player for the top 10 batsmen and bowlers with the maximum ratings per year in each format.
+> **Figure 3.5**: Rating ratios vs top-ranked player for the top 10 batsmen and bowlers with the maximum ratings per year in each format.
 > The respective threholds for Gold, Silver and Bronze medals are shown as a dashed red lines. Each line is annotated in red on the right.
 > 
 > Two different graphs for batting and bowling each are shown for Test cricket for years before and after 1950.
@@ -775,28 +778,38 @@ Figure 3.5 below shows the updated graphs with medal thresholds defined as per t
 #### Observations
 We note the following:
 * The number of players between the thresholds varies between years, as expected.
-* The thresholds appear at similar rating ratios across all six graphs for the modern era.
-  > The Gold threshold is always above 0.95
+* The thresholds appear above similar rating ratios across all six graphs for the modern era.
+  > The Gold threshold is always above 0.95 (95% of the top rating)
   >
-  > The Silver threshold is always at or above 0.90
+  > The Silver threshold is always at or above 0.90 (90% of the top rating)
   >
-  > The Bronze threshold is always above 0.80
-* We are surprised by how similar the rating ratios for each threshold is between graphs for batsmen and bowlers in each modern format.
+  > The Bronze threshold is always above 0.80 (80% of the top rating)
+* We are surprised by how similar the rating ratios for each threshold are between batsmen and bowlers in each modern format.
   > In T20Is, both the Gold and Silver thresholds appear at the same rating ratio for batsmen and bowlers.
 
-  > The Silver threshold is the same between batsmens and bowlers in ODIs, while the Gold threshold is the same in the modern era of Test cricket. Additionally, the other top medal is off by only a rating ratio of 0.01 in both of these formats.
+  > The Silver threshold is the same between batsmens and bowlers in ODIs, while the Gold threshold is the same in the modern era of Test cricket.
+  >
+  > Additionally, the other top medal is off by only a rating ratio difference of 0.01 in both of these formats.
+
 In summary, the thresholds for the three medals (and especially the top two medals) appear with surprising consistency between batsmen and bowlers and across all three modern formats.
 
-Overall, we have created the most fair criteria for selecting the top players that we could.
+### Solution to the Player-Selection Problem
+We have come up with the following methodlogy for selecting the top players in each year:
+1. Take the ratio between each player's maximum rating in a calendar year and the highest rating acheived in that year.
+1. Calculate three hierarchical thresholds for rating ratios so that two, five and ten players on average would be above the respective thresholds among all years.
+1. In each year, award players Gold, Silver and Bronze medals for having a rating ratio above the Gold threshold, between Gold and Silver thresholds and between Silver and Bronze thresholds respectively.
+
+Overall, we have created the most fair criteria for selecting the top players that we could with our data.
 
 > [!NOTE]
 > We did try some other techniques:
 > 1. Clustering players with Kernel Density Estimation in each year did not produce satisfactory results, as some clusters can be impractically large due to many players with similar ratings (like we mentioned under Observations for figure 3.3).
 > 1. We considered rescaling the distribution of players in each year to a normal distribution so that we could identify the top players as outliers based on their standard deviation above mean. However, as we showed in Chapter 5 of our deep-dive, this approach is only possible when we have the full range of ratings from 0 - 1000 for all active players, which we do not.
+>    > We recommend reading our deep-dive to fully understand this and many other quirks of the ratings system and public data availabilty.
 
 ## Summary of Chapter 3
-At the end of chapter 2, we identified two shortcomings with counting the number of days each player was at one of the top ratings: The Day-Counting Problem and the Player-Selection Problem.
-* We solved the day-counting problem by aggregating each player's ratings in each calendar year and counting only the total number of years when they were among the top players. We also identified which years to include or exclude per format based on the matches played in that year.
-* We solved the player-selection problem by looking at the rating ratios of each player in each year vs the top-rated player in that year. We then created a fair criteria for selecting players from each year into three groups based on heirarchical thresholds of their maximum rating ratio vs the top-rated player.
+At the end of chapter 2, we identified two shortcomings with counting the number of days each player was at one of the top ratings: The **Day-Counting Problem** and the **Player-Selection Problem**.
+* We solved the Day-counting problem by aggregating each player's ratings in each calendar year and counting only the total number of years when they were among the top players. We also identified which years to include or exclude per format based on the number of matches played in that year.
+* We solved the Player-selection problem by looking at the rating ratios of each player in each year vs the top-rated player in that year. We then created a fair criteria for selecting players from each year into three groups based on hierarchical thresholds on their maximum rating ratio in the year vs the top-rated player.
 
 Let us now put all of this together and look at the results.
