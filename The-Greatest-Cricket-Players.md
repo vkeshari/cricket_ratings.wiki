@@ -651,28 +651,28 @@ Figure 3.4 below shows the rating ratios (vs top player in each year) of the max
 <details><summary> View Figure 3.4 </summary><br>
 
   * <details><summary> Test Batsmen : 1901 - 1950 </summary><br>
-      <img src="images/dot/topplayers/ratios/0_1000_20_ALL_1LINES_yearly_max_test_batting_1901_1951.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_1LINES_yearly_max_test_batting_1901_1951.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Bowlers : 1901 - 1950 </summary><br>
-      <img src="images/dot/topplayers/ratios/0_1000_20_ALL_1LINES_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_1LINES_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Batsmen : 1951 - 2023 </summary><br>
-      <img src="images/dot/topplayers/ratios/500_1000_10_ALL_1LINES_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Bowlers : 1951 - 2023 </summary><br>
-      <img src="images/dot/topplayers/ratios/500_1000_10_ALL_1LINES_yearly_max_test_bowling_1951_2024.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_test_bowling_1951_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> ODI Batsmen : 1982 - 2023 </summary><br>
-      <img src="images/dot/topplayers/ratios/500_1000_10_ALL_1LINES_yearly_max_odi_batting_1982_2024.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_odi_batting_1982_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> ODI Bowlers : 1982 - 2023 </summary><br>
-      <img src="images/dot/topplayers/ratios/500_1000_10_ALL_1LINES_yearly_max_odi_bowling_1982_2024.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_odi_bowling_1982_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> T20I Batsmen : 2009 - 2023 </summary><br>
-      <img src="images/dot/topplayers/ratios/500_1000_10_ALL_1LINES_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
+      <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
     </details>
   * <details><summary> T20I Bowlers : 2009 - 2023 </summary><br>
-      <img src="images/dot/topplayers/ratios/500_1000_10_ALL_1LINES_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
+      <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
     </details>
 </details>
 
@@ -739,28 +739,28 @@ Figure 3.5 below shows the updated graphs with medal thresholds defined as per t
 <details><summary> View Figure 3.5 </summary><br>
 
   * <details><summary> Test Batsmen : 1901 - 1950 </summary><br>
-      <img src="images/dot/topplayers/ratios/0_1000_20_ALL_3MEDALS_yearly_max_test_batting_1901_1951.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_3MEDALS_yearly_max_test_batting_1901_1951.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Bowlers : 1901 - 1950 </summary><br>
-      <img src="images/dot/topplayers/ratios/0_1000_20_ALL_3MEDALS_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_3MEDALS_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Batsmen : 1951 - 2023 </summary><br>
-      <img src="images/dot/topplayers/ratios/500_1000_10_ALL_3MEDALS_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> Test Bowlers : 1951 - 2023 </summary><br>
-      <img src="images/dot/topplayers/ratios/500_1000_10_ALL_3MEDALS_yearly_max_test_bowling_1951_2024.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_test_bowling_1951_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> ODI Batsmen : 1982 - 2023 </summary><br>
-      <img src="images/dot/topplayers/ratios/500_1000_10_ALL_3MEDALS_yearly_max_odi_batting_1982_2024.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_odi_batting_1982_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> ODI Bowlers : 1982 - 2023 </summary><br>
-      <img src="images/dot/topplayers/ratios/500_1000_10_ALL_3MEDALS_yearly_max_odi_bowling_1982_2024.png" width = 960 height = 540>
+      <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_odi_bowling_1982_2024.png" width = 960 height = 540>
     </details>
   * <details><summary> T20I Batsmen : 2009 - 2023 </summary><br>
-      <img src="images/dot/topplayers/ratios/500_1000_10_ALL_3MEDALS_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
+      <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
     </details>
   * <details><summary> T20I Bowlers : 2009 - 2023 </summary><br>
-      <img src="images/dot/topplayers/ratios/500_1000_10_ALL_3MEDALS_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
+      <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
     </details>
 </details>
 
