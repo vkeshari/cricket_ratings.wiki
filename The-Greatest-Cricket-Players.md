@@ -571,10 +571,10 @@ Figure 3.3 below shows the ratings of the top 10 batsmen and bowlers in every ye
   These graphs show ratings for the top 10 batsmen and bowlers in each year included in Table 3.1. The top 10 players for a year are determined after taking the maximum rating for each player in that year.
   * On the horizontal axis (bottom scale) are years.
   * On the vertical axis (left scale) are ratings.
-    > Note that in all graphs except Test Classic, the ratings scale starts at 500.
-  * Ratings are shown in different colours for whoever the top 10 players after aggregation every year were. For all other players, the ratings are shown in grey.
+    > Note that in all graphs except Test Classic (1901-1950), the ratings scale starts at 500.
+  * Ratings are shown in different colours for whoever the top 10 players after aggregation every year were. The ratings for all other players are shown in light grey for reference.
     * The colours for each rank are consistent between years.
-      > For example, Rank 1 is always blue, Rank 2 Orange, and Rank 10 Cyan in every year.
+      > For example, Rank 1 is always blue, Rank 2 always Orange, and Rank 10 Cyan in every year.
     * Top ratings for only those years included in Table 3.1 are shown.
 </details>
 
