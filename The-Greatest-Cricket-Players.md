@@ -504,7 +504,7 @@ Figure 3.2 below shows the total number of days in each year when there was a ra
 #### Observations
 We note the following:
 * Test cricket
-  * Less are less than 10 day with a ratings change in almost every year up to 1950.
+  * There are less than 10 days with ratings changes in almost every year up to 1950. Before 1928, there are less than 5 days with ratings changes in almost every year.
   * Almost every year after 1950 had at least 15 ~ 20 such days.
     > 1970 is an exception with only 6 such days.
 * ODIs
@@ -524,7 +524,7 @@ Table 3.1 below shows the exact calendar years we will be considering in our ana
 
 | Format | Included Years | Excluded Years | Total Years |
 | :-- | --: | --: | --: |
-| Test Classic | 1901 - 1950 | 1913 - 1920 <br> 1940 - 1945 | 38 |
+| Test Classic | 1928 - 1950 | 1940 - 1945 | 17 |
 | Test Modern | 1951 - 2023 | 1970 | 72 |
 | ODIs | 1982 - 2023 | 2018 | 41 |
 | T20Is | 2009 - 2023 | 2011 | 14 |
@@ -578,7 +578,7 @@ Figure 3.3 below shows the ratings of the top 10 batsmen and bowlers in every ye
   These graphs show ratings for the top 10 batsmen and bowlers in each year included in Table 3.1. The top 10 players for a year are determined after taking the maximum rating for each player in that year.
   * On the horizontal axis (bottom scale) are years.
   * On the vertical axis (left scale) are ratings.
-    > Note that in all graphs except Test Classic (1901-1950), the ratings scale starts at 500.
+    > Note that in all graphs except Test Classic (1928-1950), the ratings scale starts at 500.
   * Ratings are shown in different colours for whoever the top 10 players after aggregation every year were. The ratings for all other players are shown in light grey for reference.
     * The colours for each rank are consistent between years.
       > For example, Rank 1 is always blue, Rank 2 always Orange, and Rank 10 Cyan in every year.
@@ -587,11 +587,11 @@ Figure 3.3 below shows the ratings of the top 10 batsmen and bowlers in every ye
 
 <details><summary> View Figure 3.3 </summary><br>
 
-  * <details><summary> Test Batsmen : 1901 - 1950 </summary><br>
-      <img src="images/dot/topplayers/ratings/0_1000_20_ALL_yearly_max_test_batting_1901_1951.png" width = 960 height = 540>
+  * <details><summary> Test Batsmen : 1928 - 1950 </summary><br>
+      <img src="images/dot/topplayers/ratings/0_1000_20_ALL_yearly_max_test_batting_1928_1951.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers : 1901 - 1950 </summary><br>
-      <img src="images/dot/topplayers/ratings/0_1000_20_ALL_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
+  * <details><summary> Test Bowlers : 1928 - 1950 </summary><br>
+      <img src="images/dot/topplayers/ratings/0_1000_20_ALL_yearly_max_test_bowling_1928_1951.png" width = 540 height = 540>
     </details>
   * <details><summary> Test Batsmen : 1951 - 2023 </summary><br>
       <img src="images/dot/topplayers/ratings/500_1000_10_ALL_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
@@ -656,11 +656,11 @@ Figure 3.4 below shows the rating ratios (vs top player in each year) of the max
 
 <details><summary> View Figure 3.4 </summary><br>
 
-  * <details><summary> Test Batsmen : 1901 - 1950 </summary><br>
-      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_1LINES_yearly_max_test_batting_1901_1951.png" width = 960 height = 540>
+  * <details><summary> Test Batsmen : 1928 - 1950 </summary><br>
+      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_1LINES_yearly_max_test_batting_1928_1951.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers : 1901 - 1950 </summary><br>
-      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_1LINES_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
+  * <details><summary> Test Bowlers : 1928 - 1950 </summary><br>
+      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_1LINES_yearly_max_test_bowling_1928_1951.png" width = 540 height = 540>
     </details>
   * <details><summary> Test Batsmen : 1951 - 2023 </summary><br>
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
@@ -746,11 +746,11 @@ Figure 3.5 below shows the updated graphs with medal thresholds defined as per t
 
 <details><summary> View Figure 3.5 </summary><br>
 
-  * <details><summary> Test Batsmen : 1901 - 1950 </summary><br>
-      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_3MEDALS_yearly_max_test_batting_1901_1951.png" width = 960 height = 540>
+  * <details><summary> Test Batsmen : 1928 - 1950 </summary><br>
+      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_3MEDALS_yearly_max_test_batting_1928_1951.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers : 1901 - 1950 </summary><br>
-      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_3MEDALS_yearly_max_test_bowling_1901_1951.png" width = 960 height = 540>
+  * <details><summary> Test Bowlers : 1928 - 1950 </summary><br>
+      <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_3MEDALS_yearly_max_test_bowling_1928_1951.png" width = 540 height = 540>
     </details>
   * <details><summary> Test Batsmen : 1951 - 2023 </summary><br>
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
@@ -827,6 +827,152 @@ Let us now put all of this together and look at the results.
 > [!TIP]
 > This chapter is a summary of all the steps we have taken so far to create our ranking system for the Greatest Players of all-time.
 >
-> If you would like to learn about how we got here, you can read Chapters 1 - 3.
+> You can read Chapters 1 - 3 if you want to learn more about how we decided upon using this methodology.
 
-We have defined the following steps for determining the Greatest Players of All-time.
+We have defined the following steps for determining the Greatest Players of all-time. We follow these steps independently for batting and bowling each in Test cricket, ODIs and T20Is.
+
+## Step 1: Identify years to include
+
+Filter years based on whether or not enough cricket was played in each year.
+1. Count the total number of days in each year when there was some change in ratings among the Top 100 ranked players (as seen on ICC's official website).
+1. Filter out years depending on the following criteria:
+  * For ODIs and T20Is, only include years when at least 30 daily ratings changes occured.
+  * For Test Cricket, split the format into two eras:
+    * The Classic Era (years 1928 - 1950): Include years with any daily ratings change.
+    * The Modern Era (years 1951 - 2023): Only include years with at least 10 daily ratings changes.
+   
+<details><summary> View Summary of Included Years </summary>
+
+| Format | Included Years | Excluded Years | Total Years |
+| :-- | --: | --: | --: |
+| Test (Classic) | 1928 - 1950 | 1940 - 1945 | 17 |
+| Tests (Modern) | 1951 - 2023 | 1970 | 72 |
+| ODIs | 1982 - 2023 | 2018 | 41 |
+| T20Is | 2009 - 2023 | 2011 | 14 |
+</details>
+
+## Step 2: Gather data
+
+For every included year (from the above table):
+1. Find each player's maximum rating in the year.
+1. Take the ratio of each player's maximum rating with the highest rating achieved by any player in the year.
+   * Define this as the `MaxRatingRatio` for each player in that year.
+   > The player with the highest rating in the year will have a `MaxRatingRatio` of 1. Every other player will have a `MaxRatingRatio` between 0.0 and 1.0.
+1. Count the number of players with `MaxRatingRatio` above thresholds between 0.5 and 1.0 in steps of 0.01.
+   * Define this as `YearThresholdCount` for each threshold.
+   > The thresholds are 0.50, 0.51, 0.52, ... , 0.98, 0.99, 1.00
+
+## Step 3: Aggregate data
+
+For each threshold:
+1. Create a list of `YearThresholdCount` values for all included years.
+1. Find the average value of this list for each threshold.
+   * Define this as the `AverageThresholdCount` for each threshold.
+
+## Step 4: Assign medal thresholds
+
+* Find the threshold with `AverageThresholdCount` closest to 2.
+   * Define this as the `GoldThreshold`.
+* Find the threshold with `AverageThresholdCount` closest to 5.
+   * Define this as the `SilverThreshold`.
+* Find the threshold with `AverageThresholdCount` closest to 10.
+   * Define this as the `BronzeThreshold`.
+
+## Step 4: Award medals
+
+For each included year:
+* Assign a Gold medal to players with `MaxRatingRatio` above `GoldThreshold`.
+* Assign a Silver medal to players with `MaxRatingRatio` between `SilverThreshold` and `GoldThreshold`.
+* Assign a Bronze medal to players with `MaxRatingRatio` between `BronzeThreshold` and `SilverThreshold`.
+
+## Step 5: Count medals
+
+For every player:
+* Count the number of gold medals as `GoldCount` for that player.
+* Count the number of silver medals as `SilverCount` for that player.
+* Count the number of bronze medals as `BronzeCount` for that player.
+
+## Step 6: Rank players
+
+Rank players Olympics-syle with the following criteria:
+* A player with higher `GoldCount` is ranked higher.
+* If the `GoldCount` is the same for two players, the player with higher `SilverCount` is ranked higher.
+* If both `GoldCount` and `SilverCount` are the same for two players, the player with higher `BronzeCount` is ranked higher.
+* If all three of `GoldCount`, `SilverCount` and `BronzeCount` are the same for two players, they are assigned the same rank.
+
+The resulting ranked lists of players, one each for batting, bowling and all-rounders, and for all four formats defined in the table in Step 1 above, are the lists of the Greatest Players of all-time.
+
+## Figure 4.1
+This figure shows graphs for the distributions of `YearThresholdCount` values, the `AverageThresholdCount` values, and the `GoldThreshold`, `SilverThreshold` and `BronzeThreshold` values. There is one graph each for batsmen, bowlers and all-rounders in each format (as defined in the table in Step 1 above).
+
+> [!IMPORTANT]
+> This graph is for informational purposes only. It is okay to skip it if you don't want to know the details of how the medal thresholds were determined.
+>
+> There is a lot of data shown in the graphs in this figure, so please read ‘About this Figure’ below.
+
+<details><summary> About this Figure </summary><br>
+
+This is an interval graph, sometimes also called a boxplot.
+* On the vertical axis (left scale) are the thresholds (on `MaxRatingRatio` values of players) at intervals of 0.01 each (as defined in Step 2 above).
+  > The lower end of the scale (below `BronzeThreshold`) has been trimmed in each graph so that only the relevant thresholds are shown.
+* On the horizontal axis (bottom scale) are `YearThresholdCount` values (as defined in Step 2 above).
+  > In other words: This many players in a year had a `RatingRatio` above the threshold on the left.
+* For each threshold on the left scale, the intervals in the graph represent the following:
+  * The blue cross is the `AverageThresholdCount` of the threshold, or the average across all included years of `YearThresholdCount` values for the threshold.
+  * The green interval covers the middle 50% (25th to 75th percentile) range of `YearThresholdCount` values among all included years for the threshold.
+    > In other words: The `YearThresholdCount` value for this threshold was between the numbers on the bottom scale covered by the green bar for half of all included years.
+  * Similarly, the grey interval covers the middle 80% (10th to 90th percentile) range of `YearThresholdCount` values for the threshold.
+    > In other words: The `YearThresholdCount` value for this threshold was between the numbers on the bottom scale covered by the grey bar for 4 out of 5 included years.
+  * Finally, the black line with red dots covers the full range of `YearThresholdCount` values for the threshold.
+    > In other words: The `YearThresholdCount` value for this threshold was between the numbers on the bottom scale covered by the black line for every included year. The red dots are the minimum and maximum yearly `YearThresholdCount` values among all included years.
+
+* Visualisation quirks
+  * If one or both ends of the grey scale do not appear it means that it has the same `YearThresholdCount` value as the corresponding green bar.
+    > That is, the respective lower or upper bound for 80% of included years is the same as that for 50% of included years.
+  * If a green or grey interval does not appear at all it means that the `YearThresholdCount` values were the same as the `AverageThresholdCount` value (blue cross) for 50% or 80% of included years respectively.
+  * Similarly, if the black line also does not appear it means that the `YearThresholdCount` values were the same as the `AverageThresholdCount` value (blue cross) for all included years.
+</details>
+
+<details><summary> View Figure 4.1 </summary><br>
+
+  * <details><summary> Test Batsmen: 1951-2023 </summary><br>
+      <img src="images/interval/topplayers/ratios/0.7_1.0_0.01_3MEDALS_yearly_max_test_batting_1951_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> Test Bowlers: 1951-2023 </summary><br>
+      <img src="images/interval/topplayers/ratios/0.7_1.0_0.01_3MEDALS_yearly_max_test_bowling_1951_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Batsmen: 1982-2023 </summary><br>
+      <img src="images/interval/topplayers/ratios/0.7_1.0_0.01_3MEDALS_yearly_max_odi_batting_1982_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> ODI Bowlers: 1982-2023 </summary><br>
+      <img src="images/interval/topplayers/ratios/0.7_1.0_0.01_3MEDALS_yearly_max_odi_bowling_1982_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Batsmen: 2009-2023 </summary><br>
+      <img src="images/interval/topplayers/ratios/0.7_1.0_0.01_3MEDALS_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
+    </details>
+  * <details><summary> T20I Bowlers: 2009-2023 </summary><br>
+      <img src="images/interval/topplayers/ratios/0.7_1.0_0.01_3MEDALS_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
+    </details>
+</details>
+
+> **Figure 4.1**: Interval graphs of the distribution of YearThresholdCount values by Threshold on MaxRatingRatio of players.
+>
+> One graph is shown for batsmen and bowlers each, and for Test cricket (modern era), ODIs and T20Is each.
+> The classic era of Test cricket has been excluded here.
+>
+> The blue cross at each threshold shows the AverageThresholdCount for that threshold. See legend at the top of each graph for the meaning of colored intervals and lines.
+
+> [!NOTE]
+> **A Note on All-rounders**
+>
+> We haven't shown all-rounder ratings in previous sections. This is because a player's all-rounder ratings can be easily calculated by combining their batting and bowling ratings.
+>
+> In Chapter 4 of our deep-dive, we showed that the ICC's current formula for all-rounder ratings produces very low ratings. We also proposed a new formula based on the Geometric Mean (GM) of batting and bowling ratings, which produced much more evenly distributed ratings. We have therefore used our GM formula to rank all-rounders here.
+> > We recommend reading our full deep-dive to learn more about this and other quirks of the ratings system.
+
+--------------------
+
+# Chapter 5: Results
+
+## Test Cricket (Classic Era): 1928 - 1950
+
