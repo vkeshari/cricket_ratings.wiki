@@ -1021,42 +1021,188 @@ This is an interval graph, sometimes also called a boxplot.
 
 ## Test Cricket (Modern Era): 1951 - 2023
 
-<details><summary> Show Top 10 Batsmen </summary><br>
+<details><summary> Show Top 20 Batsmen </summary><br>
+
+| Rank | Player | Gold | Silver | Bronze |
+| --: | :-- | --: | --: | --: |
+| 1 | Garry Sobers (WI) | 13  | 3 | 0 |
+| 2 | Viv Richards (WI) | 11  | 2 | 2 |
+| 3 | Brian Lara (WI) | 8 | 5 | 0 |
+| 4 | Kumar Sangakkara (SL) | 8 | 1 | 4 |
+| 5 | Sachin Tendulkar (IND)  | 7 | 3 | 5 |
+| 6 | Steve Smith (AUS) | 7 | 3 | 0 |
+| 7 | Ricky Ponting (AUS) | 6 | 2 | 4 |
+| 8 | Jacques Kallis (SA) | 5 | 4 | 4 |
+| 9 | Allan Border (AUS)  | 4 | 4 | 5 |
+| 10 |  Matthew Hayden (AUS)  | 4 | 2 | 2 |
+| 11 |  Peter May (ENG) | 4 | 2 | 0 |
+| 12 |  Len Hutton (ENG)  | 4 | 1 | 0 |
+| 13 |  Graham Gooch (ENG)  | 4 | 0 | 1 |
+| 14 |  Javed Miandad (PAK) | 3 | 5 | 7 |
+| 15 |  Steve Waugh (AUS) | 3 | 4 | 2 |
+| 15 |  Joe Root (ENG)  | 3 | 4 | 2 |
+| 17 |  Rahul Dravid (IND)  | 3 | 3 | 6 |
+| 18 |  Sunil Gavaskar (IND)  | 3 | 3 | 2 |
+| 19 |  Virat Kohli (IND) | 3 | 3 | 1 |
+| 20 |  AB de Villiers (SA) | 3 | 2 | 3 |
+</details>
+
+<details><summary> Show Top 20 Bowlers </summary><br>
+
+| Rank | Player | Gold | Silver | Bronze |
+| --: | :-- | --: | --: | --: |
+| 1 | Muttiah Muralidaran (SL)  | 9 | 3 | 2 |
+| 2 | Dale Steyn (SA) | 8 | 2 | 2 |
+| 3 | Curtly Ambrose (WI) | 8 | 2 | 1 |
+| 4 | Malcolm Marshall (WI) | 8 | 0 | 1 |
+| 5 | Glenn McGrath (AUS) | 7 | 5 | 0 |
+| 6 | Richard Hadlee (NZ) | 7 | 3 | 1 |
+| 7 | Lance Gibbs (WI)  | 7 | 2 | 2 |
+| 8 | Shaun Pollock (SA)  | 5 | 3 | 1 |
+| 9 | Allan Donald (SA) | 5 | 1 | 3 |
+| 10 |  Pat Cummins (AUS) | 5 | 1 | 0 |
+| 11 |  Derek Underwood (ENG) | 5 | 0 | 4 |
+| 12 |  James Anderson (ENG)  | 4 | 6 | 4 |
+| 13 |  Shane Warne (AUS) | 4 | 4 | 4 |
+| 14 |  Dennis Lillee (AUS) | 4 | 2 | 5 |
+| 15 |  Ray Lindwall (AUS)  | 4 | 2 | 3 |
+| 16 |  Alan Davidson (AUS) | 4 | 1 | 0 |
+| 16 |  Ian Botham (ENG)  | 4 | 1 | 0 |
+| 18 |  Joel Garner (WI)  | 3 | 5 | 0 |
+| 19 |  Ravichandran Ashwin (IND) | 3 | 4 | 4 |
+| 20 |  Kagiso Rabada (SA)  | 3 | 3 | 1 |
 
 </details>
 
-<details><summary> Show Top 10 Bowlers </summary><br>
+<details><summary> Show Top 10 All-Rounders </summary><br>
 
-</details>
-
-<details><summary> Show Top 5 All-Rounders </summary><br>
-
+| Rank | Player | Gold | Silver | Bronze |
+| --: | :-- | --: | --: | --: |
+| 1 | Jacques Kallis (SA) | 16  | 0 | 1 |
+| 2 | Garry Sobers (WI) | 13  | 1 | 1 |
+| 3 | Imran Khan (PAK)  | 10  | 2 | 4 |
+| 4 | Shakib Al Hasan (BAN) | 9 | 6 | 0 |
+| 5 | Ian Botham (ENG)  | 9 | 2 | 2 |
+| 6 | Ravichandran Ashwin (IND) | 7 | 5 | 0 |
+| 7 | Richard Hadlee (NZ) | 7 | 2 | 5 |
+| 8 | Ravindra Jadeja (IND) | 7 | 2 | 0 |
+| 9 | Keith Miller (AUS)  | 6 | 0 | 0 |
+| 10 |  Shaun Pollock (SA)  | 5 | 6 | 1 |
 </details>
 
 ## ODIs: 1982 - 2023
 
-<details><summary> Show Top 10 Batsmen </summary><br>
+<details><summary> Show Top 20 Batsmen </summary><br>
 
+| Rank | Player | Gold | Silver | Bronze |
+| --: | :-- | --: | --: | --: |
+| 1 | Viv Richards (WI) | 8 | 0 | 1 |
+| 2 | Brian Lara (WI) | 7 | 0 | 4 |
+| 3 | Sachin Tendulkar (IND)  | 6 | 6 | 3 |
+| 4 | Virat Kohli (IND) | 6 | 4 | 3 |
+| 5 | Michael Bevan (AUS) | 5 | 3 | 1 |
+| 5 | AB de Villiers (SA) | 5 | 3 | 1 |
+| 7 | Hashim Amla (SA)  | 5 | 1 | 1 |
+| 8 | Dean Jones (AUS)  | 4 | 3 | 1 |
+| 9 | Ricky Ponting (AUS) | 3 | 5 | 4 |
+| 10 |  Babar Azam (PAK)  | 3 | 3 | 0 |
+| 11 |  Adam Gilchrist (AUS)  | 3 | 2 | 4 |
+| 12 |  MS Dhoni (IND)  | 3 | 1 | 4 |
+| 13 |  Mike Hussey (AUS) | 2 | 3 | 1 |
+| 14 |  Sanath Jayasuriya (SL)  | 2 | 2 | 5 |
+| 15 |  Rohit Sharma (IND)  | 2 | 2 | 1 |
+| 16 |  Zaheer Abbas (PAK)  | 2 | 2 | 0 |
+| 17 |  David Gower (ENG) | 2 | 1 | 1 |
+| 17 |  Javed Miandad (PAK) | 2 | 1 | 1 |
+| 17 |  Gary Kirsten (SA) | 2 | 1 | 1 |
+| 20 |  Jacques Kallis (SA) | 1 | 3 | 3 |
 </details>
 
-<details><summary> Show Top 10 Bowlers </summary><br>
+<details><summary> Show Top 20 Bowlers </summary><br>
 
+| Rank | Player | Gold | Silver | Bronze |
+| --: | :-- | --: | --: | --: |
+| 1 | Shaun Pollock (SA)  | 12  | 0 | 0 |
+| 2 | Curtly Ambrose (WI) | 6 | 4 | 1 |
+| 3 | Wasim Akram (PAK) | 6 | 2 | 5 |
+| 4 | Richard Hadlee (NZ) | 5 | 3 | 1 |
+| 5 | Trent Boult (NZ)  | 5 | 3 | 0 |
+| 6 | Muttiah Muralidaran (SL)  | 5 | 1 | 5 |
+| 7 | Glenn McGrath (AUS) | 4 | 5 | 2 |
+| 8 | Saeed Ajmal (PAK) | 4 | 1 | 0 |
+| 8 | Sunil Narine (WI) | 4 | 1 | 0 |
+| 10 |  Joel Garner (WI)  | 4 | 0 | 2 |
+| 11 |  Daniel Vettori (NZ) | 3 | 0 | 3 |
+| 12 |  Malcolm Marshall (WI) | 2 | 5 | 0 |
+| 13 |  Jasprit Bumrah (IND)  | 2 | 4 | 0 |
+| 14 |  Saqlain Mushtaq (PAK) | 2 | 2 | 1 |
+| 15 |  Mohammad Hafeez (PAK) | 2 | 1 | 0 |
+| 16 |  Paul Reiffel (AUS)  | 2 | 0 | 1 |
+| 17 |  Ewen Chatfield (NZ) | 1 | 4 | 2 |
+| 18 |  Josh Hazlewood (AUS)  | 1 | 3 | 1 |
+| 19 |  Kapil Dev (IND) | 1 | 2 | 9 |
+| 20 |  Courtney Walsh (WI) | 1 | 2 | 6 |
 </details>
 
-<details><summary> Show Top 5 All-Rounders </summary><br>
+<details><summary> Show Top 10 All-Rounders </summary><br>
 
+| Rank | Player | Gold | Silver | Bronze |
+| --: | :-- | --: | --: | --: |
+| 1 | Shakib Al Hasan (BAN) | 14  | 0 | 0 |
+| 2 | Kapil Dev (IND) | 12  | 0 | 0 |
+| 3 | Shaun Pollock (SA)  | 6 | 6 | 0 |
+| 4 | Mohammad Hafeez (PAK) | 6 | 1 | 2 |
+| 5 | Jacques Kallis (SA) | 5 | 5 | 6 |
+| 6 | Hansie Cronje (SA)  | 5 | 1 | 1 |
+| 7 | Carl Hooper (WI)  | 4 | 4 | 4 |
+| 8 | Andrew Flintoff (ENG) | 4 | 2 | 1 |
+| 9 | Sanath Jayasuriya (SL)  | 3 | 6 | 6 |
+| 10 |  Imran Khan (PAK)  | 3 | 3 | 5 |
 </details>
 
 ## T20Is: 2009 - 2023
 
 <details><summary> Show Top 10 Batsmen </summary><br>
 
+| Rank | Player | Gold | Silver | Bronze |
+| --: | :-- | --: | --: | --: |
+| 1 | Aaron Finch (AUS) | 5 | 3 | 1 |
+| 2 | Virat Kohli (IND) | 4 | 0 | 4 |
+| 3 | Babar Azam (PAK)  | 3 | 2 | 2 |
+| 4 | Brendon McCullum (NZ) | 3 | 1 | 2 |
+| 5 | Alex Hales (ENG)  | 3 | 0 | 2 |
+| 6 | Kevin Pietersen (ENG) | 2 | 1 | 0 |
+| 7 | Dawid Malan (ENG) | 2 | 0 | 2 |
+| 8 | Suryakumar Yadav (IND)  | 2 | 0 | 0 |
+| 9 | Chris Gayle (WI)  | 1 | 3 | 2 |
+| 10 |  Shane Watson (AUS)  | 1 | 1 | 1 |
+| 10 |  Mohammad Rizwan (PAK) | 1 | 1 | 1 |
 </details>
 
 <details><summary> Show Top 10 Bowlers </summary><br>
 
+| Rank | Player | Gold | Silver | Bronze |
+| --: | :-- | --: | --: | --: |
+| 1 | Rashid Khan (AFG) | 4 | 1 | 3 |
+| 2 | Sunil Narine (WI) | 3 | 1 | 1 |
+| 2 | Samuel Badree (WI)  | 3 | 1 | 1 |
+| 4 | Wanindu De Silva (SL) | 3 | 0 | 0 |
+| 5 | Tabraiz Shamsi (SA) | 2 | 2 | 0 |
+| 6 | Daniel Vettori (NZ) | 2 | 1 | 0 |
+| 7 | Adil Rashid (ENG) | 1 | 3 | 1 |
+| 7 | Imad Wasim (PAK)  | 1 | 3 | 1 |
+| 9 | Mujeeb Ur Rahman (AFG)  | 1 | 2 | 2 |
+| 10 |  Saeed Ajmal (PAK) | 1 | 1 | 2 |
+| 10 |  Jasprit Bumrah (IND)  | 1 | 1 | 2 |
 </details>
 
 <details><summary> Show Top 5 All-Rounders </summary><br>
 
+| Rank | Player | Gold | Silver | Bronze |
+| --: | :-- | --: | --: | --: |
+| 1 | Shakib Al Hasan (BAN) | 9 | 2 | 0 |
+| 2 | Mohammad Nabi (AFG)  | 4 | 4 | 0 |
+| 3 | Shane Watson (AUS)  | 4 | 1 | 1 |
+| 4 | Glenn Maxwell (AUS) | 4 | 0 | 1 |
+| 5 | Shahid Afridi (PAK) | 3 | 4 | 1 |
 </details>
