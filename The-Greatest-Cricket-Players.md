@@ -976,3 +976,87 @@ This is an interval graph, sometimes also called a boxplot.
 
 ## Test Cricket (Classic Era): 1928 - 1950
 
+<details><summary> Show Top 10 Batsmen </summary><br>
+
+| Rank | Player | Gold | Silver | Bronze |
+| --: | :-- | --: | --: | --: |
+| 1 | Don Bradman (AUS) | 12  | 1 | 1 |
+| 2 | Herbert Sutcliffe (ENG) | 6 | 1 | 1 |
+| 3 | George Headley (WI) | 5 | 8 | 2 |
+| 4 | Wally Hammond (ENG) | 3 | 10  | 1 |
+| 5 | Dudley Nourse (SA)  | 2 | 2 | 5 |
+| 6 | Len Hutton (ENG)  | 2 | 2 | 2 |
+| 7 | Denis Compton (ENG) | 2 | 2 | 0 |
+| 8 | Jack Hobbs (ENG)  | 2 | 1 | 0 |
+| 9 | Herbert Taylor (SA) | 1 | 4 | 0 |
+| 10 | Bill Woodfull (AUS) | 1 | 3 | 4 |
+</details>
+
+<details><summary> Show Top 10 Bowlers </summary><br>
+
+| Rank | Player | Gold | Silver | Bronze |
+| --: | :-- | --: | --: | --: |
+| 1 | Clarrie Grimmett (AUS)  | 7 | 0 | 2 |
+| 2 | Bill O Reilly (AUS) | 7 | 0 | 1 |
+| 3 | Hedley Verity (ENG) | 5 | 1 | 0 |
+| 4 | Maurice Tate (ENG)  | 4 | 4 | 0 |
+| 5 | Ray Lindwall (AUS)  | 3 | 1 | 0 |
+| 6 | Bert Ironmonger (AUS) | 2 | 1 | 0 |
+| 7 | Alec Bedser (ENG) | 1 | 3 | 1 |
+| 8 | Bill Johnston (AUS) | 1 | 2 | 0 |
+| 9 | Jack Cowie (NZ) | 1 | 1 | 2 |
+| 10 |  Tich Freeman (ENG)  | 1 | 1 | 1 |
+</details>
+
+<details><summary> Show Top 5 All-Rounders </summary><br>
+
+| Rank | Player | Gold | Silver | Bronze |
+| --: | :-- | --: | --: | --: |
+| 1 | Wally Hammond (ENG) | 11  | 2 | 1 |
+| 2 | Maurice Tate (ENG)  | 5 | 3 | 0 |
+| 3 | Keith Miller (AUS)  | 4 | 0 | 1 |
+| 4 | Hedley Verity (ENG) | 3 | 3 | 1 |
+| 5 | Frank Woolley (ENG) | 3 | 2 | 3 |
+</details>
+
+## Test Cricket (Modern Era): 1951 - 2023
+
+<details><summary> Show Top 10 Batsmen </summary><br>
+
+</details>
+
+<details><summary> Show Top 10 Bowlers </summary><br>
+
+</details>
+
+<details><summary> Show Top 5 All-Rounders </summary><br>
+
+</details>
+
+## ODIs: 1982 - 2023
+
+<details><summary> Show Top 10 Batsmen </summary><br>
+
+</details>
+
+<details><summary> Show Top 10 Bowlers </summary><br>
+
+</details>
+
+<details><summary> Show Top 5 All-Rounders </summary><br>
+
+</details>
+
+## T20Is: 2009 - 2023
+
+<details><summary> Show Top 10 Batsmen </summary><br>
+
+</details>
+
+<details><summary> Show Top 10 Bowlers </summary><br>
+
+</details>
+
+<details><summary> Show Top 5 All-Rounders </summary><br>
+
+</details>
