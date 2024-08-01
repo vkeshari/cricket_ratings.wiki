@@ -65,6 +65,11 @@ We will do the following:
 > So, as long as we all agree that the ratings system is far from perfect, that greatness is subjective, and that this is just a silly list-making exercise, let's dive right into it.
 
 > [!TIP]
+> Chapters 1 - 3 cover the process of coming up with our ranking criteria for the Greatest Players of all-time.
+>
+> If you only care about the methodology and results, you can skip straight to Chapter 4.
+
+> [!TIP]
 > Some wide-format graphs may not render in a legible size on smartphones. It is recommended to read this report on a computer or tablet.
 
 ----------------------
@@ -790,6 +795,7 @@ We note the following:
   > The Silver threshold is the same between batsmens and bowlers in ODIs, while the Gold threshold is the same in the modern era of Test cricket.
   >
   > Additionally, the other top medal is off by only a rating ratio difference of 0.01 in both of these formats.
+* Lastly, we see why separating the classic era of Test cricket into its own format was a wise decision as we don't see the same consistencies in thresholds there.
 
 In summary, the thresholds for the three medals (and especially the top two medals) appear with surprising consistency between batsmen and bowlers and across all three modern formats.
 
@@ -810,6 +816,17 @@ Overall, we have created the most fair criteria for selecting the top players th
 ## Summary of Chapter 3
 At the end of chapter 2, we identified two shortcomings with counting the number of days each player was at one of the top ratings: The **Day-Counting Problem** and the **Player-Selection Problem**.
 * We solved the Day-counting problem by aggregating each player's ratings in each calendar year and counting only the total number of years when they were among the top players. We also identified which years to include or exclude per format based on the number of matches played in that year.
-* We solved the Player-selection problem by looking at the rating ratios of each player in each year vs the top-rated player in that year. We then created a fair criteria for selecting players from each year into three groups based on hierarchical thresholds on their maximum rating ratio in the year vs the top-rated player.
+* We solved the Player-selection problem by looking the rating ratios of each player in a year vs the highest rating in that year. We then created a fair criteria for selecting players from each year by awarding three medals based on hierarchical thresholds on their maximum rating's ratio in that year vs the highest rating in that year.
 
 Let us now put all of this together and look at the results.
+
+------------------------
+
+# Chapter 4: Methodology
+
+> [!TIP]
+> This chapter is a summary of all the steps we have taken so far to create our ranking system for the Greatest Players of all-time.
+>
+> If you would like to learn about how we got here, you can read Chapters 1 - 3.
+
+We have defined the following steps for determining the Greatest Players of All-time.
