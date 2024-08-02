@@ -915,7 +915,7 @@ This figure shows graphs for the distributions of `YearThresholdCount` values an
 
 > [!IMPORTANT]
 > This figure is for informational purposes only. It is okay to skip it if you don't want to know the details of how the medal thresholds were determined.
->
+
 > There is a lot of data shown in the graphs in this figure, so please read ‘About this Figure’ below.
 
 <details><summary> About this Figure </summary><br>
