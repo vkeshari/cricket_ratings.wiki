@@ -648,7 +648,7 @@ This is an interval graph, sometimes also called a boxplot.
 * Visualisation quirks
   * If one or both ends of the grey scale do not appear it means that it is the same value as the corresponding green bar.
     > That is, the respective lower or upper bound for 80% of years is the same as that for 50% of years.
-  * If a green or grey interval does not appear at all it means that the percentages were the same as the average percentage (blue cross) for 50% or 80% of years respectively.
+  * If a green or grey interval does not appear at all it means that the percentages were the same for 50% or 80% of years respectively.
   * Similarly, if the black line also does not appear it means that the percentages were the same as the average percentage (blue cross) for all years.
     > This can be seen at rating threshold 0 in the lower right corner, as the percentage of players above rating threshold 0 is always 100% (by definition) in every year.
 </details>
@@ -1953,6 +1953,8 @@ With that, we wrap up our report on ICC’s player rankings.
 We hope that our report will spark a constructive dialogue about the current state of the ratings system and result in long-term improvements to the ratings algorithm and to public data visibility.
 
 If you enjoyed reading this, we recommend also checking out our companion report on the [[Greatest Cricket Players of all time | The Greatest Cricket Players]] based on ratings data.
+
+## Resources
 
 All the code used to gather, analyse and visualise ratings data can be found [right here](https://github.com/vkeshari/cricket_ratings) on GitHub.
 

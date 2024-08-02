@@ -1,6 +1,3 @@
-> [!WARNING]
-> THIS REPORT IS A **WORK IN PROGRESS**
-
 # Introduction
 
 ## What are Player Rankings?
@@ -17,18 +14,18 @@ In our report on ICC Player Rankings, we took a deep-dive into historical rating
 * Finally, we proposed several improvements to the ratings system to make it more reliable and better adapted to the modern game.
 
 > [!TIP]
-> If you are mathematically-inclined and interested in learning more about player ratings, we encourage you to read the [[Full Report on our Deep-Dive | A Deep‐Dive into ICC Player Rankings]].
+> If you are mathematically-inclined and interested in learning more about player ratings, we encourage you to read our [[Deep-Dive on ICC Player Rankings | A Deep‐Dive into ICC Player Rankings]].
 > > We know you're reading, Mike Hussey. Just click the link already.
 
 In this report, we will utilise all the insights we have gained from ratings data to answer a more casual question: **Who are the greatest players of all time?**.
 
-> To the best of our knowledge, this is the most detailed and statistically thorough report ever written on the topic. We hope you will enjoy it.
+> To the best of our knowledge, this is the most detailed and numerically thorough report ever written on the topic. We hope you will enjoy it.
 
 ## Motivation
 The ICC publishes a list of Best-ever Ratings for batsmen and bowlers in every format, but they merely list the top ratings achieved by each player at any time during their career regardless of their ratings during the span of their careers, or the ratings of their competition during that time.
 
 For example: The best-ever ODI bowler of all time according to the ICC's list is Joel Garner (WI), who achieved a career-best rating of 940 on 1985-04-17.
-  > A rating of 940 is a great achievement, but we need to look at it in context.
+  > A rating of 940 is an exceptional achievement, but we need to look at it in context.
 
 In his 7-year long ODI career:
 * Garner was the top-rated bowler in the World for only 2 years during 1985-1986.
@@ -53,12 +50,12 @@ We are defining greatness in terms of players' ratings only.
 Cricket is so, so much more than that.
 
 However, most articles about top players that we have read online (including those from reputed publications) are either completely subjective or they have used less sophisticated numbers like averages and strike rates in their analysis.
-  > Ratings already account for many shortcomings of these basic statistics, by taking into account several factors about a match such as playing conditions and opposition strength.
+  > Ratings already account for many shortcomings of these basic statistics, by taking into account several additional factors about individual matches such as playing conditions and opposition strength.
 
 With all our insights about the nuances of the ratings system from our deep-dive, we can use the 100+ years of ratings data at our disposal to create what we believe is a much more thorough all-time ranking system.
 
 We will do the following:
-* First, we will assume that a player's ratings on any date are the ground-truth for their form and performance on that date.
+* First, we will assume that a player's ratings on any date are the ground-truth of their ongoing form and performance on that date.
 * Then, we will make adjustments and aggregations over time to the ratings data to account for some of the flaws in the ratings system that we identified in our deep-dive.
 * Finally, we will apply a rigorously defined criteria to our adjusted and aggregated ratings data to identify the greatest players of all time in each format.
 
@@ -67,7 +64,7 @@ We will do the following:
 > [!TIP]
 > Chapters 1 - 3 cover the process of coming up with our ranking criteria for the Greatest Players of all time.
 >
-> If you only care about the methodology and results, you can skip straight to Chapter 4.
+> If you only care about the methodology and results, you can skip straight to [Chapter 4](https://github.com/vkeshari/cricket_ratings/wiki/The-Greatest-Cricket-Players#chapter-4-methodology).
 
 > [!TIP]
 > Some wide-format graphs may not render in a legible size on smartphones. It is recommended to read this report on a computer or tablet.
@@ -105,7 +102,7 @@ This graph shows ODI battings ratings for Sachin Tendulkar (in blue) and seven o
 
 <details><summary> Show Figure 1.1 </summary><br>
 
-  * <details><summary> ODI Batsmen: Sachin vs Competition </summary><br>
+  * <details><summary> ODI Batsmen: Sachin Tendulkar (IND) vs competition </summary><br>
       <img src="images/line/comparison/INDTendulkar_AUSJones_SAAmla_WILara_INDDhoni_AUSBevan_AUSGilchrist_AUSPonting_odi_batting_1991_2013.png" width = 960 height = 540>
     </details>
 </details>
@@ -138,7 +135,8 @@ Sachin was among the World's Top 5 ODI batsmen for a total of 3878 calendar days
   > That's more than 10 total years during his 22-year career!
 
 This is the kind of greatness we are trying to uncover in our analysis that a list of best-ever ratings never can.
-  > Let's build towards it step-by-step.
+
+Let's build towards it step-by-step.
 
 > [!TIP]
 > Collapse the figures after you are done with them. There are many graphs in this report and they will clutter the page if left opened.
@@ -196,12 +194,12 @@ Figure 2.1 below shows batsmen and bowlers in all three formats who were ranked 
   > Bradman and Hobbs were both at Rank 1 in Test batting ratings for more than 16 total calendar years each!
   >
   > Bill o'Reilly was at Rank 1 in Test bowling ratings for about 10 total calendar years.
-* In ODIs: Viv Richards (WI), Brian Lara (WI) are ahead of the pack in batting and Curtly Ambrose (WI) and Shaun Pollock (SA) in bowling.
+* In ODIs: Viv Richards (WI) and Brian Lara (WI) are ahead of the pack in batting and Curtly Ambrose (WI) and Shaun Pollock (SA) in bowling.
   > All four of these players were at Rank 1 for 5+ years.
 * In T20Is: Babar Azam (PAK) and Virat Kohli (IND) outperform the competition in batting, while Rashid Khan (AFG) alone does it in bowling.
   > Kohli and Azam were at Rank 1 for ~2.7 total calendar years each.
   > 
-  > Khan alone was at Rank 1 for ~4 total calendar years, almost 2x the time of the next best Samuel Badree (WI). Khan is the biggest outlier among the competition in all six graphs.
+  > Khan alone was at Rank 1 for ~4 total calendar years, almost 2x compared to the next best Samuel Badree (WI). Khan is the biggest outlier among the competition in all six graphs.
 
 #### Limitations
 We note that players from the early days of each format seem to dominate these charts.
@@ -209,11 +207,11 @@ We note that players from the early days of each format seem to dominate these c
 
 Consider Don Bradman's example. During his 20-year long career (1928-1948):
 * Bradman played only 52 test matches.
-  > Sachin Tendulkar, for comparison, played 200 test matches in 24 years (1989-2013), while also playing ODIs.
+  > Sachin Tendulkar, for comparison, played 200 test matches in 24 years (1989-2013), while also playing 450+ ODIs.
 * At the time when Bradman was playing cricket, an average of only 8 test matches were played every year worldwide.
   > By contrast, 50+ test matches and 120+ ODIs were played in the year 2003 alone.
   
-  > Similarly, only 10 ~ 25 ODIs were played per year worldwide during 1975-85 when Viv Richards was in his prime, but 140+ were played in 2007 when Ricky Ponting was.
+  > Similarly, only 10 ~ 25 ODIs were played per year during 1975-80 when Viv Richards was in his prime, but 140+ were played in 2007 alone when Ricky Ponting was.
 * Bradman was the top-ranked batsman in 1939 when World War 2 broke out. No international cricket was played while he stayed at Rank 1 until 1946. Jack Hobbs similarly stayed at Rank 1 during World War 1.
   > Is it fair to count those periods of little or no cricket for these players?
   >
@@ -227,9 +225,9 @@ To address the above limitations, let's define a new criteria for counting the t
 We will only count those days for a player when there was some change in ratings globally.
   > In other words, there must have been at least one completed international game on a date somewhere in the World (after which ratings were updated) for the date to be counted for a player in that format.
 
-> This includes days when the player's own national team did not play any games, with the following rationale:
->
-> If there was any international cricket completed on a date that led to a change in ratings in a format, then some player somewhere in the World had a chance to outperform the current top-ranked player(s) in that format and take their position.
+This includes days when the player's own national team did not play any games, with the following rationale:
+
+If there was any international cricket completed on a date that led to a change in ratings in a format, then some player somewhere in the World had a chance to outperform the current top-ranked player(s) in that format and take their position.
 
 Figure 2.2 below shows the updated results.
 
@@ -349,14 +347,14 @@ These graphs are similar to figure 2.2 above, but instead of counting days when 
   > * T20I Batsmen: Aaron Finch (AUS), Mohammad Rizwan (PAK), Alex Hales (ENG)
   > * T20I Bowlers: Adil Rashid (ENG), Wanindu de Silva (SL), Saeed Ajmal (PAK)
 
-  > All these players show big jumps in the number of days they were at Rank 1 vs Top 3 ranks. Tendulkar in ODIs, in particular, was among the top 3 ranks for 8x as many days (809) as he was at Rank 1 (101)!
+  > All these players show big jumps in the number of days they were at Top 3 ranks vs only the top rank. Tendulkar in ODIs, in particular, was among the top 3 ranks for 8x as many days (809) as he was at Rank 1 (101)!
 
 In summary, looking at players who were at the top 3 ranks is more fair to players with long careers who were one of the best in the world throughout.
 
 #### Limitations
 * The obvious question jumps out at us first: Why consider only the top 3 ranked players?
   > For example, if we look at the top 5 ranked players we get even flatter graphs, and players like Javed Miandad (PAK), Shane Warne (AUS) and Chaminda Vaas (SL) join the top 10 lists.
-* The other question in our minds is: What does it even mean to be among the top 3 ranked players (or top 5 for that matter) if we're not looking at the ratings of those players? Take a look at figure 2.3.1 below as an example.
+* The other question in our minds: What does it even mean to be among the top 3 ranked players (or top 5 for that matter) if we're not looking at the ratings of those players? Take a look at figure 2.3.1 below as an example.
 
 #### Figure 2.3.1
 
@@ -404,7 +402,7 @@ More specifically, when we look at ratings on each day:
 
 ## Summary of Chapter 2
 We have learned that in order to build the ranking system we want, we need to solve the following two problems:
-1. **The Day-Counting Problem**: If we count all calendar days, it unfairly benefits players active at times of little or no cricket. If we only count days when ratings change, we unfairly benefit players who just happened to be active at a time when more cricket was played. We need to find a middle-ground that solves this problem.
+1. **The Day-Counting Problem**: If we count all calendar days, it unfairly benefits players active at times of little or no cricket. If we only count days when ratings changed, we unfairly benefit players who just happened to be active at a time when more cricket was played. We need to find a middle-ground that solves this problem.
 1. **The Player-Selection Problem**: We cannot count only the top 1, or top 3 or top 5 ranked players on each day. We need to look at the actual ratings of each player and select those players at the top who have similar ratings. Only then can we aggregate over time for each selected player.
 
 ------------------------------------
@@ -413,7 +411,7 @@ We have learned that in order to build the ranking system we want, we need to so
 We mentioned two problems above in our summary of Chapter 2. Let's solve each of them now. 
 
 ## The Day-Counting Problem
-More cricket is played during some periods and less during others. To balance the two, we need to find a way to aggregate a player's ratings over time windows so that players during slow and busy periods for a format get equal credit for highest ratings.
+More cricket is played during some periods and less during others. To balance the two, we need to find a way to aggregate a player's ratings over time windows so that players during slow and busy periods for a format get equal credit for having the highest ratings.
 
 The time window needs to be large enough to balance out the longest usual lull in cricket across formats (ignoring the world wars). Figure 3.1 below shows every day with a rating change in each format during three different time periods.
 
@@ -464,8 +462,9 @@ The time window needs to be large enough to balance out the longest usual lull i
   * In the 2010s:
     * The amount of test cricket was even higher than the 1980s. We spot four large gaps of 3-5 months each during 2011, 2014, 2015 and 2019.
     * ODI cricket was played consistently during 2010-2015, but there was a gap of about 3 months in 2016 and a year-long gap during 2018-2019.
-    * T20I cricket had a 9-month long periods of little activity during 2011 and a similar 15-month period during 2014-2015 (split across graphs).
-In summary, there have been several time windows of low activity in each format of cricket between 3 and 12 months in every format. The total amount and frequency of cricket has gone up over time even in the longer formats over the decades, though a decline in ODIs is noticeable towards the end of the 2010s.
+    * T20I cricket had a 9-month long period of little activity during 2011 and a similar 15-month period during 2014-2015 (split across graphs).
+
+In summary, there have been several time windows of low activity between 3 and 12 months in every format. The total amount and frequency of cricket has gone up over time even in the longer formats over the decades, though a decline in ODIs is noticeable towards the end of the 2010s.
   > Note that we have only shown three decades from different time periods for brevity, but we see similar patterns in all decades.
 
 We have learned that the time window we use for aggregating each player's rankings has to be at least one year long to account for the various periods of inactivity in international cricket.
@@ -504,7 +503,8 @@ Figure 3.2 below shows the total number of days in each year when there was a ra
 #### Observations
 We note the following:
 * Test cricket
-  * There are less than 10 days with ratings changes in almost every year up to 1950. Before 1928, there are less than 5 days with ratings changes in almost every year.
+  * Before 1928, there were less than 5 days with ratings changes in almost every year.
+  * There were less than 10 days with ratings changes in almost every year up to 1950. 
   * Almost every year after 1950 had at least 15 ~ 20 such days.
     > 1970 is an exception with only 6 such days.
 * ODIs
@@ -514,7 +514,7 @@ We note the following:
   * Almost every year since 2009 had 30+ days of ratings change.
     > 2011 is the only exception with only ~20 such days.
 
-In summary, it is possible to choose a year in every format after which that format has had at least a minimum number of days of ratings change in every year except one. We can exclude years with a small number of rating changes and aggregate players' ratings in all other years.
+In summary, it is possible to choose a year in every format after which that format has had at least a minimum number of days of ratings change in almost every year. We can exclude years with a smaller number of rating changes and aggregate players' ratings in all other years.
 
 Table 3.1 below shows the exact calendar years we will be considering in our analysis.
 
@@ -543,18 +543,22 @@ We can take the average of a player's ratings in each year. However, as we saw i
   > For example, Sourav Ganguly (IND) during 2005-2007
 * The player was suspended due to disciplinary reasons
   > For example, Steve Smith (AUS) and David Warner (AUS) during 2018-2019
-* The player was injured
+* The player was injured (including injuries not related to cricket)
   > For example, Rishabh Pant (IND) during 2023-2024
 * The player was rested to manage their workload
   > For example, Virat Kohli (IND) and Rohit Sharma (IND) in T20Is during 2023.
 
-In addition, top players are often rested for non-consequential series such as India's tour of Zimbabwe in July 2024 immediately following their T20 World Cup victory. It is also not uncommon for players, especially from associate teams, to make themselves unavailable for their national teams to play in overseas leagues like the T20 Blast.
+> Moreover, top players are often rested for non-consequential series such as India's tour of Zimbabwe in July 2024 immediately following their T20 World Cup victory.
+>
+> It is also not uncommon for players, especially from associate teams, to make themselves unavailable for their national teams to play in overseas leagues like the T20 Blast.
 
-For this reason, we do not want to consider the average, median or any similar statistic to indicate a player's overall rating in a year.
+For these reasons, we do not want to consider the average, median or any similar statistic to indicate a player's overall rating in a year.
 
 Instead, we will simply take the maximum rating that a player achieved in a calendar year as their aggregated rating, with the following reationale:
 
-> If a player achieved a high rating, they demonstrated that they were a player of that caliber at some point in the year. Even if they lost rating points before or after that due to being rested or due to league commitments, we want to recongnise their highest rating in the year as representative of their overall performance in that year.
+If a player achieved a high rating, they demonstrated that they were a player of that caliber at some point in the year. Even if they lost rating points before or after that due to being rested or due to league commitments, we want to recongnise their highest rating in the year as representative of their overall performance in that year.
+
+> Note that a player's rating at any time is a moving average of short-term individual performances. A player, therefore, must have consistently performed at a high-enough level to achieve a that rating.
 
 ### Solution to the Day-Counting Problem
 We have come up with the following methodology for counting the amount of time that a player spent as among the best in the World.
@@ -614,7 +618,7 @@ Figure 3.3 below shows the ratings of the top 10 batsmen and bowlers in every ye
     </details>
 </details>
 
-> **Figure 3.3**: The top 10 batsmen and bowlers with the maximum ratings per year in each format.
+> **Figure 3.3**: The top 10 batsmen and bowlers with their maximum ratings per year in each format.
 >
 > Two different graphs for batting and bowling each are shown for Test cricket for years before and after 1950.
 > Some years have been excluded as per Table 3.1
@@ -637,6 +641,8 @@ We notice the following:
 
 In summary, there is no consistent yearly maximum ratings in every format except test bowlers in the modern era. There is also no easy way of separating players among the top 10 into strictly-defined clusters.
 
+### Fixing Inconsistensies across Years
+
 The first step towards solving the player-selection problem is to normalise each player's maximum ratings in each year to the rating of the top-rated player in that year.
   > This will ensure that we are looking at each player's standing in each calendar year relative to the top rating that was achieved in that year, which solves the issue of inconsistent top ratings across years.
 
@@ -648,10 +654,10 @@ Figure 3.4 below shows the rating ratios (vs top player in each year) of the max
 <details><summary> About this Figure </summary><br>
 
   These graphs are similar to figure 3.3 above, with the following differences:
-  * Instead of ratings, the vertical axis (left scale) now shows the ratio of ratings vs the top-rated player in each year.
-    > The top-rated player (in blue) always has a rating ratio of 1.
+  * Instead of ratings, the vertical axis (left scale) now shows the ratio of players' maximum ratings in each year vs the highest ranking by any player in that year.
+    > The top-rated player (in blue) in each year always has a rating ratio of 1.
     
-    > Note that the minimum rating ratio shown is 0.5 for Test cricket in the classic era, and 0.7 for all other graphs.
+    > Note that the minimum rating ratio shown is 0.5 for Test cricket in the classic era, and 0.7 for all modern formats.
   * A red line shows the ratio above which a player's yearly maximum rating in a year was more than 95% of the highest rating in that year.
 </details>
 
@@ -683,7 +689,8 @@ Figure 3.4 below shows the rating ratios (vs top player in each year) of the max
     </details>
 </details>
 
-> **Figure 3.4**: Rating ratios vs top-ranked player for the top 10 batsmen and bowlers with the maximum ratings per year in each format. The 95% ratio vs the top-ranked player is shown as a dashed red line.
+> **Figure 3.4**: Maximum rating ratios vs top-ranked player for the top 10 batsmen and bowlers per year in each format.
+> The 95% ratio vs the top-ranked player is shown as a dashed red line.
 > 
 > Two different graphs for batting and bowling each are shown for Test cricket for years before and after 1950.
 > Some years have been excluded as per Table 3.1
@@ -699,11 +706,11 @@ We note the following:
 * The average number of players above the threshold of 95% is different between formats.
   > In the classic era of Test cricket, we see fewer bowlers than batsmen above 95% of the respective top-ranked players.
   >
-  > Similarly, we see more players above the threshold on average in the modern era of cricket vs the classic era.
+  > Similarly, we see more players above the threshold on average in the modern era of Test cricket vs the classic era.
 
 In summary, there is a variable number of players above the 95% rating threshold vs the top-ranked player in each year, and the average number of players above the threshold across years is different for batsmen and bowlers and between formats.
 
-### Final Refinements
+### Determining Inclusion Thresholds
 We recognise that we chose the same 95% arbitrary cutoff for each graph in figure 3.4 above, and that resulted in fewer players qualifying above the threshold in some vs others.
 
 Now, let's define the following criteria for a more fair cutoff between batsmen and bowlers and across formats:
@@ -711,18 +718,18 @@ Now, let's define the following criteria for a more fair cutoff between batsmen 
 On average, we want exactly two batsmen and two bowlers to be above the threshold per year in each format.
   > Like we saw with the 95% threshold above, in some years there will be only one player above the threshold while in others there can be several.
   >
-  > However, as long as the average number of players above the threshold among all years is 2, we can be sure that the total number of players selected will be proportional to the number of years in each format among both batsmen and bowlers.
+  > However, as long as the average number of players above the threshold among all years is 2, we can be sure that the total number of players selected will be proportional to the number of included years in each format among both batsmen and bowlers.
 
 There is one remaining shortcoming with the above method:
 
-In section 2, we were counting the total number of days that a player was at one of the top ranks. Now, we can only count the total number of years when a player was _"among the best"_ (above the rating ratio threshold).
+In Chapter 2, we were counting the total number of days that a player was at one of the top ranks. Now, we can only count the total number of calendar years when a player was _"among the best"_ (above the rating ratio threshold).
 
-Since most players have careers spanning 10 ~ 15 years or less, we notice that several players end up with the same number of years spent above the threshold in our final list.
+Since most players have careers spanning 10 ~ 15 years or less, and are at their highest rankings for ever fewer years, we notice that several players end up with the same number of years spent above the threshold in our final list.
   > We therefore need to create a tie-breaker.
 
 The Solution: Instead of defining only one rating ratio threshold that yields an average of two players per year, define several hierarchical thresholds so that players who are tied in their year counts above the higher threshold can be ranked by their respective year counts above the lower threshold.
 
-We find that creating three levels of rating ratio thresholds can resolve almost all ties. We can then rank the players Olympics-style: first by the number of years spent above the top threshold, then by the number of years spent above the second threshold, and finally the third threshold.
+We find that creating three levels of rating ratio thresholds can resolve almost all ties. We can then rank the players Olympics-style: first by the number of years spent above the top threshold, then by the number of years spent above the second threshold, and finally by the third threshold.
   > In the spirit of the Olympics, we can also name the rating ratio thresholds as Gold, Silver and Bronze thresholds.
 
 Let's define the follwing criteria for extended thresholds:
@@ -734,7 +741,7 @@ This results in the following average number of medals awarded per year: 2 Gold 
 
 > The medal counts are somewhat arbitrary, but they satisfy the following rules which we consider to be fair:
 > 1. We do not give out too many medals, while also recognising the top 10 players in each year on average,
-> 1. Higher medals are more rare than lower medals, and
+> 1. Higher medals are rarer than lower medals, and
 > 1. The average number of medals awarded per year is consistent between batsmen and bowlers and across formats.
 
 Figure 3.5 below shows the updated graphs with medal thresholds defined as per the above criteria.
@@ -742,7 +749,7 @@ Figure 3.5 below shows the updated graphs with medal thresholds defined as per t
 ### Figure 3.5
 <details><summary> About this Figure </summary><br>
 
-  These graphs are the same as figure 3.4 above, with only one difference: Instead of one red line at a fixed ratio threshold of 95%, we show three lines at the respective Gold, Silver and Bronze thresholds as defined above.
+  These graphs are the same as figure 3.4 above, with only one difference: Instead of one red line at a fixed ratio threshold of 95%, we show three lines at the respective Gold, Silver and Bronze thresholds for each graph as defined above.
 </details>
 
 <details><summary> View Figure 3.5 </summary><br>
@@ -773,8 +780,8 @@ Figure 3.5 below shows the updated graphs with medal thresholds defined as per t
     </details>
 </details>
 
-> **Figure 3.5**: Rating ratios vs top-ranked player for the top 10 batsmen and bowlers with the maximum ratings per year in each format.
-> The respective threholds for Gold, Silver and Bronze medals are shown as a dashed red lines. Each line is annotated in red on the right.
+> **Figure 3.5**: Maximum rating ratios vs top-ranked player for the top 10 batsmen and bowlers per year in each format.
+> The respective threholds for Gold, Silver and Bronze medals are shown as dashed red lines. Each line is annotated in red on the right.
 > 
 > Two different graphs for batting and bowling each are shown for Test cricket for years before and after 1950.
 > Some years have been excluded as per Table 3.1
@@ -793,7 +800,7 @@ We note the following:
 * We are surprised by how similar the rating ratios for each threshold are between batsmen and bowlers in each modern format.
   > In T20Is, both the Gold and Silver thresholds appear at the same rating ratio for batsmen and bowlers.
 
-  > The Silver threshold is the same between batsmens and bowlers in ODIs, while the Gold threshold is the same in the modern era of Test cricket.
+  > The Silver threshold is the same between batsmen and bowlers in ODIs, while the Gold threshold is the same in the modern era of Test cricket.
   >
   > Additionally, the other top medal is off by only a rating ratio difference of 0.01 in both of these formats.
 * Lastly, we see why separating the classic era of Test cricket into its own format was a wise decision as we don't see the same consistencies in thresholds there.
@@ -804,20 +811,20 @@ In summary, the thresholds for the three medals (and especially the top two meda
 We have come up with the following methodlogy for selecting the top players in each year:
 1. Take the ratio between each player's maximum rating in a calendar year and the highest rating acheived in that year.
 1. Calculate three hierarchical thresholds for rating ratios so that two, five and ten players on average would be above the respective thresholds among all years.
-1. In each year, award players Gold, Silver and Bronze medals for having a rating ratio above the Gold threshold, between Gold and Silver thresholds and between Silver and Bronze thresholds respectively.
+1. In each year, award players Gold, Silver and Bronze medals for having a rating ratio above the Gold threshold, between Gold and Silver thresholds, and between Silver and Bronze thresholds respectively.
 
-Overall, we have created the most fair criteria for selecting the top players that we could with our data.
+Overall, we have created a fair criteria for selecting the top players in each year.
 
 > [!NOTE]
 > We did try some other techniques:
 > 1. Clustering players with Kernel Density Estimation in each year did not produce satisfactory results, as some clusters can be impractically large due to many players with similar ratings (like we mentioned under Observations for figure 3.3).
-> 1. We considered rescaling the distribution of players in each year to a normal distribution so that we could identify the top players as outliers based on their standard deviation above mean. However, as we showed in Chapter 5 of our deep-dive, this approach is only possible when we have the full range of ratings from 0 - 1000 for all active players, which we do not.
+> 1. We considered rescaling the distribution of players in each year to a normal distribution so that we could identify the top players from outliers based on their standard deviations above mean. However, as we showed in Chapter 5 of our deep-dive, this approach is only possible when we have the full range of ratings from 0 - 1000 for all active players, which we do not.
 >    > We recommend reading our deep-dive to fully understand this and many other quirks of the ratings system and public data availabilty.
 
 ## Summary of Chapter 3
 At the end of chapter 2, we identified two shortcomings with counting the number of days each player was at one of the top ratings: The **Day-Counting Problem** and the **Player-Selection Problem**.
 * We solved the Day-counting problem by aggregating each player's ratings in each calendar year and counting only the total number of years when they were among the top players. We also identified which years to include or exclude per format based on the number of matches played in that year.
-* We solved the Player-selection problem by looking the rating ratios of each player in a year vs the highest rating in that year. We then created a fair criteria for selecting players from each year by awarding three medals based on hierarchical thresholds on their maximum rating's ratio in that year vs the highest rating in that year.
+* We solved the Player-selection problem by looking at the maximum rating ratio of each player in a year vs the highest rating in that year. We then created a fair criteria for selecting the top players from each year by awarding three medals based on hierarchical thresholds on their maximum rating ratios per year.
 
 Let us now put all of this together and look at the results.
 
@@ -830,7 +837,7 @@ Let us now put all of this together and look at the results.
 >
 > You can read Chapters 1 - 3 if you want to learn more about how we decided upon using this methodology.
 
-We have defined the following steps for determining the Greatest Players of all time. We follow these steps independently for batting and bowling each in Test cricket, ODIs and T20Is.
+We have defined the following steps for determining the Greatest Players of all time. We follow these steps independently for batting and bowling in each format (Test cricket, ODIs and T20Is).
 
 ## Step 1: Identify years to include
 
@@ -857,15 +864,16 @@ For every included year (from the above table):
 1. Find each player's maximum rating in the year.
 1. Take the ratio of each player's maximum rating with the highest rating achieved by any player in the year.
    * Define this as the `MaxRatingRatio` for each player in that year.
-   > The player with the highest rating in the year will have a `MaxRatingRatio` of 1. Every other player will have a `MaxRatingRatio` between 0.0 and 1.0.
-1. Count the number of players with `MaxRatingRatio` above thresholds between 0.5 and 1.0 in steps of 0.01.
-   * Define this as `YearThresholdCount` for each threshold.
+   > The player with the highest rating in the year will have a `MaxRatingRatio` of 1.0. Every other player will have a `MaxRatingRatio` between 0.0 and 1.0.
+1. Define thresholds on rating ratios between 0.5 and 1.0 in steps of 0.01.
    > The thresholds are 0.50, 0.51, 0.52, ... , 0.98, 0.99, 1.00
+1. Count the total number of players in that year with `MaxRatingRatio` above each threshold.
+   * Define these as the `YearThresholdCount` in that year for each threshold.
 
 ## Step 3: Aggregate data
 
 For each threshold:
-1. Create a list of `YearThresholdCount` values for all included years.
+1. Create a list of `YearThresholdCount` values from all included years.
 1. Find the average value of this list for each threshold.
    * Define this as the `AverageThresholdCount` for each threshold.
 
@@ -888,9 +896,9 @@ For each included year:
 ## Step 5: Count medals
 
 For every player:
-* Count the number of gold medals as `GoldCount` for that player.
-* Count the number of silver medals as `SilverCount` for that player.
-* Count the number of bronze medals as `BronzeCount` for that player.
+* Count the total number of gold medals from all years as `GoldCount` for that player.
+* Count the total number of silver medals from all years as `SilverCount` for that player.
+* Count the total number of bronze medals from all years as `BronzeCount` for that player.
 
 ## Step 6: Rank players
 
@@ -903,7 +911,7 @@ Rank players Olympics-syle with the following criteria:
 The resulting ranked lists of players, one each for batting, bowling and all-rounders, and for all four formats defined in the table in Step 1 above, are the lists of the Greatest Players of all time.
 
 ## Figure 4.1
-This figure shows graphs for the distributions of `YearThresholdCount` values, the `AverageThresholdCount` values, and the `GoldThreshold`, `SilverThreshold` and `BronzeThreshold` values. There is one graph each for batsmen, bowlers and all-rounders in each format (as defined in the table in Step 1 above).
+This figure shows graphs for the distributions of `YearThresholdCount` values and the `AverageThresholdCount` value for each threshold, along with the `GoldThreshold`, `SilverThreshold` and `BronzeThreshold` values. There is one graph each for batsmen and bowlers in each modern format.
 
 > [!IMPORTANT]
 > This figure is for informational purposes only. It is okay to skip it if you don't want to know the details of how the medal thresholds were determined.
@@ -929,8 +937,8 @@ This is an interval graph, sometimes also called a boxplot.
 * Visualisation quirks
   * If one or both ends of the grey scale do not appear it means that it has the same `YearThresholdCount` value as the corresponding green bar.
     > That is, the respective lower or upper bound for 80% of included years is the same as that for 50% of included years.
-  * If a green or grey interval does not appear at all it means that the `YearThresholdCount` values were the same as the `AverageThresholdCount` value (blue cross) for 50% or 80% of included years respectively.
-  * Similarly, if the black line also does not appear it means that the `YearThresholdCount` values were the same as the `AverageThresholdCount` value (blue cross) for all included years.
+  * If a green or grey interval does not appear at all it means that the `YearThresholdCount` values were the same for 50% or 80% of included years respectively.
+  * Similarly, if the black line also does not appear it means that all `YearThresholdCount` values were the same as the `AverageThresholdCount` value (blue cross) for all included years.
 </details>
 
 <details><summary> View Figure 4.1 </summary><br>
@@ -965,7 +973,7 @@ This is an interval graph, sometimes also called a boxplot.
 > [!NOTE]
 > **A Note on All-rounders**
 >
-> We haven't shown all-rounder ratings in previous sections. This is because a player's all-rounder ratings can be easily calculated by combining their batting and bowling ratings.
+> We haven't shown all-rounder ratings in previous sections. This is because a player's all-rounder ratings on any date can be easily calculated by combining their batting and bowling ratings.
 >
 > In Chapter 4 of our deep-dive, we showed that the ICC's current formula for all-rounder ratings produces very low ratings. We also proposed a new formula based on the Geometric Mean (GM) of batting and bowling ratings, which produced much more evenly distributed ratings. We have therefore used our GM formula to rank all-rounders here.
 > > We recommend reading our full deep-dive to learn more about this and other quirks of the ratings system.
@@ -1393,9 +1401,11 @@ This is an interval graph, sometimes also called a boxplot.
 </details>
 
 # Thank You for Reading
-We hope you enjoyed reading our report on the Greatest Players of all time.
+We hope that you enjoyed reading our report on the Greatest Players of all time.
 
-If you are interested in learning more about the quirks of cricket ratings and our suggestions on improving them, we recommend reading our [[Deep-Dive on ICC Player Rankings | A Deep‐Dive into ICC Player Rankings]].
+If you are interested in learning more about the quirks and limitations of cricket ratings and our suggestions on improving them, we recommend reading our [[Deep-Dive on ICC Player Rankings | A Deep‐Dive into ICC Player Rankings]].
+
+## Resources
 
 All the code used to gather, analyse and visualise ratings data can be found [right here](https://github.com/vkeshari/cricket_ratings) on GitHub.
 
