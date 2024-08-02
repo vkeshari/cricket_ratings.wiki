@@ -1,3 +1,5 @@
+[[/images/wiki/DeepDiveLogo_medium.png]]
+
 ## A Deep Dive into ICC Player Rankings
 
 We take an **[[In-Depth Look | A Deep‐Dive into ICC Player Rankings]]** at ICC's official rankings data for players.
