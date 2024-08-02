@@ -15,14 +15,15 @@ These ratings (and therefore rankings) are updated regularly: usually at least o
 
 As an official list published by ICC, the player rankings are often referenced by professionals and journalists covering cricket. They may even affect players’ impression on selectors and other leaders in their clubs, leagues and associations. Rankings can, therefore, impact players' chances of selection on teams, the longevity of their careers, status and/or compensation.
 
- > **We believe that a rating system that can have real-world consequences on players’ careers must be held up to scrutiny by independent, third-party analysis.**
+ > **We believe that a ranking system that can have real-world consequences on players’ careers must hold up to scrutiny by independent, third-party analysis.**
 
 In this document we are going to do a deep-dive into what player ratings look like, how they are distributed, and how they change over time. In this process, we will identify some quirks about the rating system that can impact players’ rankings in unexpected ways. Finally, we are going to recommend some changes to the rating system that can address these concerns.
 
 ## How are Player Ratings calculated?
 
 The ICC does not disclose the algorithms used for calculating players’ ratings. We can only gather the following information from the “About Rankings” and “Player Rankings FAQs” pages on their website:
-* After each match, each player involved in the match is assigned two scores between 0 and 1000, one each for their batting and bowling  performances in that match. Let’s call these the player’s batting and bowling R-scores for that match.
+* After each match, each player involved in the match is assigned two scores between 0 and 1000, one each for their batting and bowling  performances in that match.
+  * Let’s call these scores the player’s batting and bowling R-scores for that match.
 > [!IMPORTANT]
 > **R-Score** is not a term officially used by the ICC. We are defining it here specifically as the rating points assigned to a player for their individual innings. This is to distinguish them from the overall Rating of a player that we see on the Rankings list.
 * The r-scores assigned for each inning can depend on several factors such as strength of opposition and playing conditions. All of these are “pre-programmed” mathematical calculations and no subjective assessment is made in assigning these r-scores. There is a   different set of calculations for Tests, ODI and T20Is.
@@ -105,7 +106,7 @@ Next, we remove all players that have a rating of zero from each day’s ratings
 > **Table 0.2**: Total data points by Format (Test, ODI, T20I) and Type (Batting, Bowling).
 
 > [!IMPORTANT]
-> Unless stated otherwise, all analyses in future sections will only be on this reduced dataset. For example, if we say "average rating over all days of the year for all active players" we are taking the average over only those days where a rating change took place and for only those players who had a rating above zero on the respective days.
+> Unless stated otherwise, all analyses in future sections will only be on this reduced dataset. For example, if we say "average rating over all days of the year for all active players" we are taking the average over only those days in the year where a rating change took place and for only those players who had a rating above zero on the respective days.
 
 ### That's a Lot of Data
 In total we have more than 1.4 million data points to analyse.
@@ -127,9 +128,9 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
   * On the vertical axis (left scale) is the number of days when there was a change in ratings.
     > The taller a bar, the more days in that year had a change in ratings.
     > 
-    > The height of bars should approximately equal the total number of matches played in each year, assuming that:
+    > The height of bars should be approximately equal to the total number of matches played in each year, assuming that:
     > * No two matches concluded on the same day,
-    > * At least one player involved had a top 100 rank, and
+    > * At least one player involved in a match had a top 100 rank before or after the match, and
     > * No player retirements were reflected in ratings outside of days with concluded matches.
 </details>
 
@@ -151,7 +152,7 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 #### Observations
 * Note the empty years between 1915-1920 and 1940-1945 for Test cricket. Those are the two World Wars. No international cricket was played during those years.
   > We will skip these years in our analysis.
-* Note how little Test cricket was played in the years before 1950, and how much of it was played after 1990. The same can be seen for ODIs as well.
+* Note how little Test cricket was played in the years before 1950, and how much of it was played after 1990. The increase after 1990 can be seen for ODIs as well.
   > This can be explained by more teams gaining full member status over the years and more frequent international tours since the advent of air travel.
 * Test cricket peaked in 2002, and ODIs in 2023.
 * 1970 and 2020 were the worst years for Test cricket, and 2018 and 2020 were the worst for ODIs.
@@ -216,7 +217,8 @@ How many players have had a 500+ rating throughout history? Take a look at Figur
 > Average no. of players above 500 are shown as solid red bars.
 
 #### Observations
-* Not surprisingly, the total number of players caps at 100 for each format and type except for test batsmen before 1950 and test bowlers before 1990. This is because, as mentioned above under Data Limitations, we only have access to the top 100 players in each format and type on any given date.
+* Not surprisingly, the total number of players caps at 100 for each format and type except for test batsmen before 1950 and test bowlers before 1990.
+  > This is because, as mentioned above under Data Limitations, we only have access to the top 100 players in each format and type on any given date.
 * Test cricket
   * There were about ~60% as many bowlers as there were batsmen in Test cricket between 1901 and 1950 (see blue line on top). Similarly, we see about ~60% as many bowlers with ratings above 500 compared to batsmen, a trend that continues beyond 1950 to present day.
 
@@ -295,7 +297,7 @@ These graphs are similar to those in figure 1.1, except for the rating threshold
   * Only 4 T20I batsmen on average have a rating above 750. T20I batsmen have breached the 900 mark on only 3 occasions.
   * Only 1-2 T20I bowlers on average have a rating above 750. No T20I bowler has had a rating above 750 since mid-2022. No T20I bowler has ever had a rating above 900.
 
-In summary, we find the ICC’s claim that a 750+ rating is “usually world top 10” to be incorrect for most years that cricket has been played. It certainly holds true for test cricket in recent years, but in all other formats today and in all formats throughout history there have been far fewer players with ratings above 750. Limited-overs bowlers in particular hardly ever have a 750+ rating. The “supreme achievement” of a 900+ rating is only supreme in Test cricket and for ODI batsmen. For everyone else, it is more of an “impossible achievement”.
+In summary, we find the ICC’s claim that a 750+ rating is “usually world top 10” to be incorrect for most years that cricket has been played. It certainly holds true for test cricket in recent years, but in all other formats today and in all formats throughout history there have been far fewer players with ratings above 750. Limited-overs bowlers in particular hardly ever have a 750+ rating. The “supreme achievement” of a 900+ rating is only supreme in Test cricket and for limited-overs batsmen. For everyone else, it is more of an “impossible achievement”.
 
 Here is a summary for recent years:
 
@@ -347,7 +349,7 @@ So what rating threshold actually makes a top 10 player? Or top 5? Or the top pl
 > Average ratings at each rank are shown as solid bars.
 
 #### Observations
-* Here is a summary of the actual rating thresholds above which players have usually qualified as Top 10 and Top 5 for each type and format in recent years (since around 2010) as per the graph.
+* Here is a summary of the actual rating thresholds above which players have usually qualified as Top 10 and Top 5 for each type and format in recent years (since around 2010) as per the graphs.
 
   | Format | Type | Top 10 Rating<br>Threshold | Top 5 Rating<br>Threshold |
   | :-- | :-- | --: | --: |
@@ -380,7 +382,7 @@ With that warm-up round out of the way, let’s dive into our full dataset and s
 ## When can we study Rating Distributions?
 To study the full range of ratings, we are looking for periods of time with the following properties:
 * It was long enough (at least one decade),
-* Enough cricket was played (10 or more matches per year) during the period,
+* Enough cricket was played (at least ~10 matches per year) during the period,
 * Enough players were playing international cricket (50+ batsmen and 30+ bowlers) during the period, and
 * Not more than 100 players with non-zero ratings were playing each day during the period.
   > We cannot build a full distribution without players ranked lower than 100.
@@ -604,7 +606,7 @@ This is a new kind of histogram.
 </details>
 
 > **Figure 2.4**: Distribution of average yearly ratings at 50th, 75th and 90th percentiles for Test Bowlers during 1952-1992.
-> Overall average rating and one standard deviation interval are also shown.
+> Overall average rating and one standard deviation interval for each percentile are also shown.
 
 #### Observations
 * In 20 out of 40 years (half of all years), the median rating (p50) falls in the interval 200-250. The top end of the confidence interval (229 + 37) is at about ~265.
@@ -671,7 +673,7 @@ There is a lot of information on this graph. For example, at Rating threshold 10
 * In 4 out of 5 years, 63% - 74%, and across all years, 61% - 78%.
 
 We make the following observations:
-* Only 79% of players on average have a rating above 50, and the other 21% below 50. The black line ends at 87%, so at least 13% of all players have a rating below 50 in every year.
+* Only 79% of players on average have a rating above 50, and the other 21% below 50. The black line ends at 87%, so at least 13% (or 1 out of 8) of all ODI bowlers have a rating below 50 in every year.
   > A reminder that we are excluding players with zero ratings, so these are players with ratings between 1 and 50.
 * We noted in figure 2.4 above that a rating of ~260+ might be in the top 50% of players. We can now make more accurate statements about the top 50% of players:
   * A rating of 300 is guaranteed to be in the top 52% of that year’s average ratings.
@@ -878,7 +880,7 @@ In summary, all six graphs follow different trends.
 >
 > The graphs in figure 3.1, while only plotted on the ratings range of 500-1000, show a wide variation in distribution and skewness between years.
 > 
-> We tried fitting many other distributions to the data on both the full range of ratings in figures 2.2 and 2.3, and the 500-1000 range here. Many distributions from beta to gamma to lognormal to half-logistic fit graphs from different years and all with similar Kolmogorov-Smirnov test statistic, but we did not find a clear winner that can fit the graphs from most years.
+> We tried to fit other distributions to the data on both the full range of ratings in figures 2.2 and 2.3, and the 500-1000 range here. Many distributions from beta to gamma to lognormal to half-logistic fit graphs from different years and all with similar Kolmogorov-Smirnov test statistic, but we did not find a clear winner that can fit the graphs from most years.
 >
 > We conclude that the ratings, while they clearly follow a decreasing trend with positive skewness, do not follow any particular distribution.
 
@@ -961,7 +963,7 @@ We identify the following patterns about early career ratings:
 * Both Bradman and Warne took 2-3 years to get to the top in Test cricket.
 * MS Dhoni, Kevin Pietersen and Shaun Pollock all took 1-2 years to get to the top in ODIs.
 * Rashid Khan and Jasprit Bumrah both reached top rankings in only 6 months in T20Is, but Aiden Markram and Suryakumar Yadav took 1-1.5 years to get there.
-  > Very early days for limited-overs players are not shown because the players' ratings were lower than the top 100 ranks.
+  > Very early days for limited-overs players are not shown because the players' ratings were too low to be included in the top 100 ranks.
 
 We notice that all players, batsmen and bowlers, across all three formats and throughout history start their career with a low rating and slowly build up towards a stable rating. This happens regardless of a player’s actual performances during their first few matches.
 
@@ -977,7 +979,8 @@ We also notice that the time it takes to lose this early-career penalty seems to
 
 ## You Snooze, You Lose
 It is said that player ratings measure a player’s current and recent form. Part of it is due to the changing moving average as a player puts in good or bad performances, but an equally important part is selection on the national team.
-  > If a player misses matches for their national team, they start to slowly lose rating points.
+
+If a player misses matches for their national team, they start to slowly lose rating points.
 
 Let us now look at some examples of these rating drops. Figure 4.2 shows ratings for some notable players during periods of absence from international cricket.
 
@@ -1011,10 +1014,12 @@ This graph shows player ratings over time similar to figure 4.1, but players are
 </details>
 
 > **Figure 4.2**: Ratings of selected player(s) during periods of inactivity with optional comparisons to ratings of some other players at the time.
+>
+> The absolute rating drops on each day are also shown on the first graph for Test Batsmen.
 
 #### Observations
 As expected, players’ ratings decrease after each match that they missed for their national team. We see the following patterns:
-* For Warner and Smith, we have plotted the drop in ratings for each player after every missed match. Starting 2018-04-01, we notice that the ratings do not drop by the same amounts after each match for either player.
+* For Warner and Smith, we have plotted the drop in ratings for each player after every missed match. Starting 2018-04-01, we notice that the ratings drop by almost the same amounts after each match for either player.
   > Smith’s ratings drop by 9 for most matches but also by 8 and 10 once each. Warner’s ratings drop by 8 for most matches but also by 7 and 9 once each.
   > 
   > The +/- 1 range of values for each player are likely because the ratings are getting rounded to the nearest integer after each match.
@@ -1023,18 +1028,20 @@ As expected, players’ ratings decrease after each match that they missed for t
 * The graph with Tendulkar, Dravid and Ganguly shows how a player loses rating points over longer periods, and only when their team plays a match.
   > Ganguly loses rating points only when Tendulkar and Dravid’s rating also show a change.
   * Ganguly’s rating went from 576 in Oct 2005 to 469 in Dec 2026, dropping by 2-3 after every missed match. During this time, India played 41 ODIs without him.
-    > Starting at 576, if we decrement 0.5% of the rating at the time of each match for 41 matches, we get exactly 469: $576*(0.995^{41})=469$.
+    > Starting at 576, if we decrement 0.5% of the rating at the time of each match for 41 matches, we get exactly 469:
+    >
+    > $576*(0.995^{41})=469$.
 * The graph with Kohli, Sharma and Pant shows Pant losing rating points during his absence due to injury, but also Kohli and Sharma losing rating points during their long rest period for the entirety of 2023.
   * Kohli's rating dropped from 650 to 516 and Sharma's dropped from 579 to 460, while India played 23 T20Is without them in 2023.
   > The drops are exactly 1% per match:
   > * $650*(0.99^{23})=516$
   > * $579*(0.99^{23})=460$
-  >
+  
   > We note that Kohli and Sharma lost rating points not because they were injured or out-of-form, but merely because they were rested.
   * Pant’s rating dropped from 406 in Dec 2022 to 371 in Aug 2023, by 3-4 in each match, after which he dropped below Rank 100. India played 9 matches during this period.
     > Once again, the drop is exactly 1% per match: $406*(0.99^9)=371$.
 
-In summary, players lose rating points in a format when they miss a match for their national team in that format. They lose ratings not just due to injury or getting dropped, but also when they are rested. We have evidence that players’ ratings drop by 1% per missed match in some situations and by 0.5% in others.
+In summary, players lose rating points in a format when they miss a match for their national team in that format. They lose ratings not just due to injury or because they are dropped or banned, but also when they are rested. We have evidence that players’ ratings drop by 1% per missed match in some situations and by 0.5% in others.
 
 ## An Imbalance
 Let us now see how all single-day changes in ratings are distributed. Take a look at figure 4.3.
@@ -1045,7 +1052,7 @@ Let us now see how all single-day changes in ratings are distributed. Take a loo
 
 This is a histogram, similar to the ones we saw in sections 2 and 3.
 * On the horizontal axis (bottom scale) is the single-day change in ratings: Gains are positive and drops are negative. The scale starts at -100 and goes up to 100, with intervals of size 5 each.
-  > The intervals are -2 to +2 in the middle, then -3 to -7 and +3 to +7 on either side, then -8 to -12 and +8 to +12, and so on up to -100 and +100 respectively on each side.
+  > The intervals are -2 to +2 in the middle, then -7 to -3 and +3 to +7 on either side, then -12 to -8 and +8 to +12, and so on up to -100 and +100 respectively on each side.
   * 100+ single-day gains and drops are not shown on the graph but their total counts are mentioned in the upper right corner, along with those for 50+ single-day gains and drops for comparison.
 * On the vertical axis (left scale) is the total number of changes in each interval for all players on every date in history.
   > A reminder that only changes where the rating was at least 500 on the previous day are included to keep the data consistent between years and formats.
@@ -1076,11 +1083,13 @@ This is a histogram, similar to the ones we saw in sections 2 and 3.
 </details>
 
 > **Figure 4.3**: Distribution of single-day changes in Ratings by format.
+>
+> Only changes where the previous day's rating was at least 500 are included.
 
 #### Observations
 * Drops are much more common than gains.
   > This might be because a lot more rating points are lost due to missed matches as we saw above, compared to gains which only occur after matches played and only if the player’s performance was good enough to result in a gain.
-* We see that Test cricket has a much wider range of single-day gains and drops compared to limited-over formats.
+* Test cricket has a much wider range of single-day gains and drops compared to limited-over formats.
 * Very few single-day drops are 50+, and almost none are 100+ across formats. On the other hand, quite a few gains are 50+, and a small number are 100+ gains across formats as well.
   > The large gains might be due to big jumps in rating points after each match early in players' careers like we saw in figure 4.1. However, we are only looking at single-day changes where the rating on the previous day was at least 500, so those large gains should have minimal effect.
 * The interval(s) with the most changes are -3 to -7 for Tests and ODIs and -3 to -12 for T20Is.
@@ -1097,7 +1106,7 @@ Let us now look at single-day rating changes again, but this time as a percentag
 
 This is a similar histogram as above, with the following changes:
 * The horizontal axis (bottom scale) now shows intervals of single-day percent changes in rating instead of absolute changes.
-  * The intervals are now much smaller, only 0.2% wide each.
+  * The intervals are now much narrower, only 0.2% wide each.
     > The middle interval is -0.1% to +0.1%, the adjacent intervals are -0.3% to -0.1% and +0.1% to +0.3% on either side, and so on up to -10% and +10% respectively on each side.
   * This time, up to 10% single-day gains and drops are shown on the graph. Total counts of 10%+ single-day gains and drops are mentioned in the upper right corner, along with those for 5%+ single-day gains and drops for comparison.
 </details>
@@ -1125,6 +1134,8 @@ This is a similar histogram as above, with the following changes:
 </details>
 
 > **Figure 4.4**: Distribution of single-day percent changes in Ratings by format.
+>
+> Only percentage changes where the previous day's rating was at least 500 are included.
 
 #### Observations
 * It is now abundantly clear that drops in ratings for inactive players are 0.5%, 1% and sometimes even 2% per match, as shown by the massive peaks in those intervals.
@@ -1182,6 +1193,8 @@ This is a heatmap. It shows the same data as figure 4.4, but split into years.
 
 > **Figure 4.5**: Heatmap of single-day percent changes in ratings per year by format.
 > Interval frequencies of percent changes in ratings are visualised as colours on a log scale, as shown in the colour bar on the right.
+>
+> Only percentage changes where the previous day's rating was at least 500 are included.
 
 #### Observations
 We now see why we were seeing different values of percentage drops in figures 4.2 - 4.4.
@@ -1234,6 +1247,7 @@ Table 4.1 below shows a summary of all single-day gains and drops in all formats
 </details>
 
 > **Table 4.1**: Summary of single-day changes in all formats.
+> 
 > Only changes where the previous day's rating was at least 500 are included.
 
 #### Observations
@@ -1279,6 +1293,7 @@ Table 4.2 below shows the same single-day change data as in Table 4.1, but for l
 </details>
 
 > **Table 4.2**: Summary of single-day changes from likely played matches in all formats.
+>
 > Only changes where the previous day's rating was at least 500 are included.
 
 #### Observations
@@ -1354,7 +1369,7 @@ We make the following changes:
   * The median rating (p50) is only 20.
     > How can half of all players have an all-rounder rating below 20? The median rating for batsmen and bowlers are 210 and 190 respectively, and this is not even close.
     >
-    > A reminder that we have removed zero ratings from these graphs. 50% of all-rounder ratings really do lie between 1 and 20.
+    > A reminder that we have removed zero ratings from these graphs. 50% of all-rounder ratings (for players who batted and bowled during the 1930s) really do lie between 1 and 20.
   * 75% of all-rounders have a rating below 70, vs 370 each for batsmen and bowlers
   * 90% of all-rounders have a rating below 160, vs 590 and 550 for batsmen and bowlers respectively.
 
@@ -1400,7 +1415,7 @@ We now see the problem with this formula.
 * Ratings of 900 and 500 result in an all-rounder rating of only 450.
   > Imagine being one of the best batsmen in the World and a top ~25% bowler as well. Is it fair for this player to have an all-rounder rating of only 450?
 * Same player as above but he does not bowl. Ratings 900 and 0. All-rounder rating of zero.
-  > That’s fair, actually, since he isn’t an all-rounder if he doesn’t bowl.
+  > That’s fair, actually, since a player isn’t an all-rounder if he doesn’t bowl.
 
 Most of these are non-intuitive results, and are likely to be more confusing than helpful. Clearly, this formula can use some change. Let’s see if we can do better.
 
@@ -1430,7 +1445,9 @@ Here is table 5.2 with a few all-rounder ratings according to the original and n
 > **Table 5.2**: All-rounder ratings for selected combinations of batting and bowling ratings, using both classic and average formulae.
 
 The formula looks simple enough, and produces fair results. However, notice the last row where we combine ratings of 900 and 0.
-> It does not make sense to give a player who does not bowl the same all-rounder rating as a decent all-rounder with ratings of 450 each. This is why it is necessary to multiply the two ratings together, so that one zero value would always result in a zero result.
+> It does not make sense to give a player who does not bowl at all the same all-rounder rating as a decent all-rounder with batting and bowling ratings of 450 each.
+>
+> This is why it is necessary to multiply the two ratings together, so that one zero value would always result in a zero result.
 
 ### Second Attempt
 Here’s a second attempt at a new formula:
@@ -1472,7 +1489,7 @@ This is a heatmap, similar to the one we saw in figure 4.4, but a much simpler o
 * On the horizontal axis (bottom scale) are batting ratings from 0 - 1000. There are no intervals or counts, just all possible values for ratings.
 * On the vertical axis (left scale) are bowling ratings from 0 - 1000.
 * The colour of the graph is the resulting all-rounder ratings, with brighter colours showing higher ratings as shown in the Rating Scale on the right.
-* At ratings 100, 200, 300, … , 900 for both batting and bowling we have also shown the actual value of the all-rounder rating.
+* At ratings 100, 200, 300, … , 900 for both batting and bowling we have also shown the value of the all-rounder rating obtained by combining the respective batting and bowling ratings.
 * Finally, contour lines in white are drawn along the combinations of batting and bowling ratings that produce all-rounder ratings of 100, 200, 300, … , 900 respectively.
 </details>
 
@@ -1569,7 +1586,7 @@ The Best-Ever Test All-Rounders
 | 7 | Tony Greig (ENG) | 713 | 1975-03-04 |
 | 8 | Andrew Flintoff (ENG) | 708 | 2005-11-16 |
 | 9 | Aubrey Faulkner (SA) | 707 | 1911-01-11 |
-| 10 | Chris Cairns (NZ) | 707 | 2000-09-23 |
+| 9 | Chris Cairns (NZ) | 707 | 2000-09-23 |
 </details>
 
 > **Table 5.4**: The Best-ever Ratings for Test all-rounders according to the GM formula.
@@ -1621,7 +1638,9 @@ The Best-Ever T20I All-Rounders
 # Chapter 6: A Standard for the Future
 At the beginning of Chapter 2, we mentioned that before we started this study we had an assumption that the ratings were normally distributed, which we found was far from accurate. We also mentioned at the end of Chapter 3 that the ratings do not seem to fit any particular distribution.
 
-We now ask the question: What if the ratings really were normally distributed? What would the ratings look like and would it solve some of the shortcomings that we have identified in Chapters 1 - 4? Let’s take a look.
+We now ask the question: What if the ratings really were normally distributed? What would the ratings look like and would it solve some of the shortcomings that we have identified in Chapters 1 - 4?
+
+Let’s take a look.
 
 > [!NOTE]
 > Note that “normal” here doesn’t mean “not-weird”. A “Normal Distribution” is a specific type of probability distribution that commonly occurs in almost every field that is studied numerically and is widely used in statistics. It is sometimes called a bell curve due to its shape, and has some great properties that makes it particularly suitable for ordered data (e.g. for ranking things).
@@ -1736,10 +1755,10 @@ Take a look at figure 6.3 below.
 
 <details><summary> About this Figure </summary><br>
 
-* This graph is similar to figure 2.4, except that we include three versions of the graph.
-  * The first graph shows the distribution of percentiles on the original yearly average rating distributions during 1952-1992.
-  * The second shows it on the their rescaled normal versions.
-  * The intervals for these graphs are 50 wide each, similar to previous graphs.
+This graph is similar to figure 2.4, except that we include three versions of the graph.
+* The first graph shows the distribution of percentiles on the original yearly average rating distributions during 1952-1992.
+* The second shows the distibution of percentiles on the their rescaled normal versions.
+* The intervals for these graphs are 50 wide each, similar to previous graphs.
 * The third graph shows percentiles on the same rescaled normal distribution as the second graph, but shows a different set of percentiles that better showcase properties of the normal distribution.
   * The intervals in the third graph have been made smaller to better show the tighter spread of percentiles. They are now only 20 wide each.
     > Intervals are 1-20, 21-40, 41-60, ... 981-1000.
@@ -1759,7 +1778,7 @@ Take a look at figure 6.3 below.
 </details>
 
 > **Figure 6.3**: Distribution of regular and rescaled versions of average yearly ratings at 50th, 75th and 90th percentiles for Test Bowlers during 1952-1992.
-> Overall average rating and one standard deviation interval are also shown.
+> Overall average rating at each percentile and one standard deviation interval are also shown.
 
 #### Observations
 We note that the percentiles have significantly tighter confidence intervals on the rescaled normal distribution (the second graph).
@@ -1777,6 +1796,7 @@ Looking at the third graph, we notice the following:
 * p97 (two-sigma positive interval) is at 828 +/- 15, or ~830.
   > We note that this isn’t spaced equally vs the one-sigma positive interval, indicating that only the mean and one-sigma ratings conform to the normal distribution.
 * Finally, while we had scaled the standard normal distribution to (500, 200), the resulting yearly rescaled distributions seem to have a slightly higher standard deviation at ~240 on average.
+  > We don't know why this happens, but it doesn't bother us as long as the distribution is normal-like and we have rescaled it from a standard normal distribution anyway.
 
 In summary, we have shown that the rescaled distribution of ratings, while normally distributed at the mean and one-sigma ratings, still maintains its variance at other ratings. At the same time, it can produce tight bounds on all percentiles, allowing us to estimate with confidence what top or bottom percentage of players a rating might fall into.
 
@@ -1792,7 +1812,7 @@ Figure 6.4 below shows three graphs, one each for the regular and rescaled norma
 * The first graph is the same interval graph as figure 2.5.
 * The second graph has all the same parameters but with the underlying distribution rescaled to a normal distribution like in figure 6.2 above.
 * The third graph zooms into the top-left corner (500-1000 rating range and 0% ~ 50% range of players) of the second graph, with rating thresholds at steps of 20 each similar to the interval graphs that we saw in figure 3.2.
-* The statistics represented by various intervals in all three graphs are the same as in earlier sections, and are also shown in the upper right as legend.
+* The statistics represented by various intervals in all three graphs are the same as in earlier sections, and are also shown in the legend on the upper right.
 </details>
 
 <details><summary> Show Figure 6.4 </summary><br>
@@ -1809,7 +1829,7 @@ Figure 6.4 below shows three graphs, one each for the regular and rescaled norma
 </details>
 
 > **Figure 6.4**: Regular and rescaled versions of average yearly no. of players above rating thresholds for Test Bowlers between 1952 and 1992.
-> An additional graph zooms into the top-left quarter of the second graph. Only players with ratings above 500 are included in the third graph.
+> An additional graph zooms into the top-left quarter of the second graph. Only players with rescaled ratings above 500 are included in the third graph.
 >
 > The following statistics on yearly average percentages are shown: Average of yearly averages (blue cross), 50% and 80% middle intervals of sorted yearly averages (green and grey bars respectively) and full range of yearly averages (black lines with red dots).
 
@@ -1826,7 +1846,7 @@ We note the following in the first two graphs:
 We note the following in the third graph (zoomed into 500-1000 on the second graph)
 * At the top end, we see that there was at least one player with a rating above 900 in some year, which establishes 900 as a “legendary achievement”.
 * On average, a player with a 860+ rating is in the top 1% of all players, with a rating of 880 guaranteeing it.
-* On average, a player with a 820+ is in the top 5% of all players, and with 840+ in the top 5% in 9 out of 10 years.
+* On average, a player with a 820+ rating is in the top 5% of all players, and with 840+ in the top 5% in 9 out of 10 years.
 * At 780+, a player is in the top 10% of players on average, and in the 8-12% range in 4 out of 5 years. At 800+, a player is in the top 10% in almost every year.
 * At 720+, a player is in the top 19% of players on average, in the top 20% in 3 out of 4 years, and in the 15-22% range in 4 out of 5 years.
 * At 700+, a player is guaranteed to be in the top 25%. The average rating threshold for the top 25% is somewhere between 660 and 680, matching the 668 rating for p75 we saw in figure 6.3 above.
@@ -1854,13 +1874,13 @@ If we can improve the ratings this much with so little data and with an off-the-
 
 In fact, here is a list of steps the ICC should consider taking to leverage their granular data to build an even better rating system:
 1. Continue assigning r-scores to players in each inning on a scale of 0 to 1000 in the same way as now.
-1. Take all the inning-by-inning r-scores from, say, the last 5 years to create a dataset of all r-scores awarded to all players in all matches, per format and for batting and bowling each (six total).
+1. Take all the inning-by-inning r-scores from, say, the last 5 years (or last 500 matches) to create a dataset of all r-scores awarded to all players in all matches, per format and for batting and bowling each (six total).
 1. Assign weights to each data point based on how recent the match was, either by time, or by match number.
 1. Transform these six datasets into standard normal distributions, and create mappings of what value on the standard normal distribution each inning-by-inning r-score between 0 and 1000 translates to, interpolating where necessary.
    > Let's call the mapped scores on the standard normal distributions **Sigma-scores**.
 1. For every new inning played, calculate the r-score like you currently do and then map it to its corresponding sigma-score on the standard normal distribution.
-1. Use a “sophisticated moving average” of these sigma-scores to assign the player an overall sigma-rating on the standard normal distribution.
-1. Rescale this sigma-rating to the 0-1000 range with mean at 500 and an appropriate standard deviation to get a player’s final rating.
+1. Use a “sophisticated moving average” of these sigma-scores to assign each player an overall sigma-rating on the standard normal distribution.
+1. To get a player's final rating, rescale this sigma-rating to the 0-1000 range with mean at 500 and an appropriate standard deviation that keeps the ratings within the 0 - 1000 range.
 1. Every one year, repeat steps 2-4 to create a new baseline distribution and mapping between r-scores and sigma-scores.
    > The lull in international cricket during the IPL every year might be the best time to do this.
 
@@ -1869,10 +1889,10 @@ We believe that this process can produce significantly better results than what 
 # Chapter 7: Summary and Recommendations
 
 ## Summary
-* In Chapter 1, we showed that the number of players above certain rating thresholds can vary widely across formats and time, and that it is incorrect to make interpretations about a player’s standing based on their rating. We also identified a drop in ODI bowlers’ ratings since 2008-09 that continues to present-day.
-* In Chapter 2, we showed that the ratings follow a generally decreasing trend, with about 50% of all players below a rating of 250.
+* In Chapter 1, we showed that the number of players above certain rating thresholds can vary widely across formats and time, and that it is incorrect to make interpretations about a player’s standing based on their rating. We also identified an unexplained drop in ODI bowlers’ ratings since 2008-09 that continues to present-day.
+* In Chapter 2, we showed that the ratings follow a generally decreasing trend, with about 50% of all players above and below a rating of 250.
 * In Chapter 3, we showed that there are large inconsistencies in rating distributions for batsmen and bowlers at the top end of the rating scale, and that these inconsistencies exist in all three formats. Limited-overs bowlers, in particular, have much lower ratings than others.
-* In Chapter 4, we showed that single-day gains in ratings are generally larger than drops. We also showed that players lose rating points for all missed matches, even when they are rested. We then found out how the percentage of rating points lost per missed match is different by format, and how it has changed over the years. 
+* In Chapter 4, we showed that single-day gains in ratings are generally larger than drops. We also showed that players lose rating points for all missed matches, even when they are rested. We then found out how the percentage of rating points lost per missed match is different by format, and how it has changed over the years. Finally, we identified a mysterious balance between single-day gains and drops in ratings.
 * In Chapter 5, we identified shortcomings in the way all-rounders’ ratings are calculated, and proposed a new formula that addresses all of these shortcomings while maintaining the key properties of the original.
 * In Chapter 6, we showed how rescaling the ratings into a normal distribution can solve almost all problems we have identified in earlier chapters, and also listed the exact process the ICC can follow to significantly improve the reliability and longevity of player ratings.
 
@@ -1891,17 +1911,19 @@ It isn’t the 1990s anymore. Today, players don’t just miss matches because t
 
 The practice of penalising players 0.5 - 2% of rating points for missing a game is clearly outdated, and it needs to go away. We suggest the following alternative approach:
 * Stop deducting rating points for missed games completely. Let players maintain their rating from their previous appearance when they play their next international match.
-* If a player hasn’t played at least 50% of their team’s games in a moving window of the past one year (or the last 20-30 games played by the team), simply remove them from the rankings list.
+* If a player hasn’t played at least 50% of their team’s games in a moving window of the past one year (or the last 10-20 games played by the team), simply remove them from the rankings list.
 * Continue updating their ratings like usual for their future innings but without including them on the rankings list.
 * If and when the player meets the criteria of 50% of their team’s games in the future, start including them in the rankings list again.
 * Maintain a separate “Inactive players” list where ratings for these players can be viewed. If a player hasn’t played any games for their team in the last 1-2 years, remove them from all ratings lists.
 
 Some adjustments may need to be made to the rating algorithm to balance rating point gains and drops again (as seen in Chapter 4).
 
-We believe that this method solves the problems created due to the challenges of the modern game, while also allowing the removal of players from the list that have been dropped from the team or have retired without announcement. Additionally, it also removes the need for penalising players early in their careers.
+We believe that this method solves the problems created due to the challenges of the modern game, while also allowing the removal of players from the list that have been dropped from the team or have retired without announcement.
+
+Additionally, it also removes the need for penalising players early in their careers since they won't show on the ratings list until they play at least 50% of games for their team in the moving window.
 
 ### 2. Limited-overs bowling ratings need a revision
-We have noticed several times during our investigation that ratings for bowlers in limited-over formats is much lower than those for batsmen and Test bowlers. ODI bowlers had a drop in ratings since 2008-09. T20I bowlers have always had lower ratings than batsmen.
+We have noticed several times during our investigation that ratings for bowlers in limited-over formats is much lower than those for batsmen and Test bowlers. ODI bowlers have had a drop in ratings since 2008-09. T20I bowlers have always had lower ratings than batsmen.
 * The top-ranked ODI bowler has had an average rating of only 725 ~ 750 since 2010, while the top ODI batsman has had an average rating of 860 ~ 880 during the same period.
 * The top-ranked T20I bowler has had an average rating of 750 ~ 790 since 2010, while the top T20I batsman has had an average rating of 860 ~ 880 during the same period.
 
@@ -1925,7 +1947,7 @@ During our investigation we found the following likely changes in the ratings al
 
 When changes are made to the algorithm, it makes all past ratings incomparable to current ratings. For example, it makes no sense to us that Joel Garner, the top ODI bowler of all time (according to ratings), had a best-ever rating of 940 when today’s top ODI bowlers barely touch the 750+ mark.
 
-We believe that if and when changes are made to the ratings algorithm, those changes should be applied retroactively to past ratings. We understand that the nature of the game changes over time. ODI bowlers in 1984, for example, weren’t as concerned about their economy rates as bowlers in 2024 are and this might be what's causing the difference in ratings. However, if the top-rated players from different time periods have a rating difference of 100+ points it becomes pointless to know about or interpret historical ratings in the context of today's players.
+We believe that if and when changes are made to the ratings algorithm, those changes should be applied retroactively to past ratings. We understand that the nature of the game changes over time. ODI bowlers in 1984, for example, weren’t as concerned about their economy rates as bowlers in 2024 are and this might be what's causing the difference in ratings. However, if the top-rated players from different time periods have a rating difference of 200+ points it becomes pointless to know about or interpret historical ratings in the context of today's players.
 
 ### 5. Rescale the ratings to a normal distribution
 We mention this last because it would require the most amount of effort.
@@ -1941,7 +1963,7 @@ Finally, we have suggested a step-by-step algorithm for how the ICC can go about
 We believe that making this change will improve the reliability and longevity of the rating system and the ICC should strongly consider moving in this direction in the future.
 
 ### A Final Request
-During our investigation, we frequently found ourselves constrained by the lack of visibility outside of the top-100 players on each date, as well as by a lack of granular data on inning-by-inning rating assigned to players. To add to that, the rating algorithm itself is completely opaque to us. This limited our ability to produce the kind of in-depth and detailed report on the full distribution of ratings across all years that we initially intended to.
+During our investigation, we frequently found ourselves constrained by the lack of visibility outside of the top-100 players on each date, as well as by a lack of granular data on inning-by-inning ratings assigned to players. To add to that, the rating algorithm itself is completely opaque to us. This limited our ability to produce the kind of in-depth and detailed report on the full distribution of ratings across all years and for all formats that we initially intended to.
 
 We understand that some of the changes that we have recommended are easy to implement while others are not, and may require a lot of investigation and experimentation on the ICC’s part. There may also be time, staffing and funding constraints that can make it difficult to initiate these changes.
 
