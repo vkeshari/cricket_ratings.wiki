@@ -533,6 +533,7 @@ Table 3.1 below shows the exact calendar years we will be considering in our ana
 > **Table 3.1**: Calendar years included and excluded based on the total number of rating changes in each year.
 
 Note that we have defined two different eras for Test Cricket: Classic and Modern. This is because, as we saw in figure 3.2 above, the amount of cricket played before 1950 is too low for comparison with the modern game.
+  > While the modern era has a minimum requirement of 10 rating changes per year, the classic era only has a minimum requirement of 5.
 
 ### Rating Aggregation
 Now that we have defined a time window of one-year and identified which years we can use in our analysis, let's figure out how to combine each player's ratings in a time window.
@@ -838,7 +839,7 @@ Filter years based on whether or not enough cricket was played in each year.
 1. Filter out years depending on the following criteria:
   * For ODIs and T20Is, only include years when at least 30 daily ratings changes occured.
   * For Test Cricket, split the format into two eras:
-    * The Classic Era (years 1928 - 1950): Include years with any daily ratings change.
+    * The Classic Era (years 1928 - 1950): Only include years with at least 5 daily ratings changes.
     * The Modern Era (years 1951 - 2023): Only include years with at least 10 daily ratings changes.
    
 <details><summary> View Summary of Included Years </summary>
@@ -846,7 +847,7 @@ Filter years based on whether or not enough cricket was played in each year.
 | Format | Included Years | Excluded Years | Total Years |
 | :-- | --: | --: | --: |
 | Test (Classic) | 1928 - 1950 | 1940 - 1945 | 17 |
-| Tests (Modern) | 1951 - 2023 | 1970 | 72 |
+| Test (Modern) | 1951 - 2023 | 1970 | 72 |
 | ODIs | 1982 - 2023 | 2018 | 41 |
 | T20Is | 2009 - 2023 | 2011 | 14 |
 </details>
@@ -1021,7 +1022,7 @@ This is an interval graph, sometimes also called a boxplot.
 
 ## Test Cricket (Modern Era): 1951 - 2023
 
-<details><summary> Show Top 20 Batsmen </summary><br>
+<details><summary> Show Top 60 Batsmen </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1045,9 +1046,50 @@ This is an interval graph, sometimes also called a boxplot.
 | 18 |  Sunil Gavaskar (IND)  | 3 | 3 | 2 |
 | 19 |  Virat Kohli (IND) | 3 | 3 | 1 |
 | 20 |  AB de Villiers (SA) | 3 | 2 | 3 |
+| 21 |  Glenn Turner (NZ) | 3 | 1 | 1 |
+| 21 |  Mohammad Yousuf (PAK) | 3 | 1 | 1 |
+| 21 |  Marnus Labuschagne (AUS)  | 3 | 1 | 1 |
+| 24 |  Doug Walters (AUS)  | 3 | 0 | 3 |
+| 25 |  Kane Williamson (NZ)  | 2 | 7 | 0 |
+| 26 |  Ken Barrington (ENG)  | 2 | 5 | 1 |
+| 27 |  Neil Harvey (AUS) | 2 | 4 | 5 |
+| 28 |  Richie Richardson (WI)  | 2 | 4 | 3 |
+| 29 |  Hashim Amla (SA)  | 2 | 4 | 2 |
+| 30 |  Clyde Walcott (WI)  | 2 | 4 | 1 |
+| 31 |  Shivnarine Chanderpaul (WI) | 2 | 3 | 6 |
+| 32 |  Michael Clarke (AUS)  | 2 | 3 | 0 |
+| 33 |  Gordon Greenidge (WI) | 2 | 2 | 5 |
+| 34 |  Dilip Vengsarkar (IND)  | 2 | 0 | 1 |
+| 35 |  Gautam Gambhir (IND)  | 2 | 0 | 0 |
+| 36 |  Inzamam-ul-Haq (PAK)  | 1 | 6 | 4 |
+| 37 |  Everton Weekes (WI) | 1 | 5 | 2 |
+| 38 |  Rohan Kanhai (WI) | 1 | 3 | 9 |
+| 39 |  Younus Khan (PAK) | 1 | 3 | 8 |
+| 40 |  David Gower (ENG) | 1 | 3 | 3 |
+| 40 |  Virender Sehwag (IND) | 1 | 3 | 3 |
+| 42 |  Mahela Jayawardene (SL) | 1 | 2 | 5 |
+| 42 |  Mike Hussey (AUS) | 1 | 2 | 5 |
+| 44 |  Alastair Cook (ENG) | 1 | 2 | 4 |
+| 45 |  Gundappa Viswanath (IND)  | 1 | 2 | 3 |
+| 46 |  Andy Flower (ZIM) | 1 | 2 | 0 |
+| 47 |  Alvin Kallicharran (WI) | 1 | 1 | 4 |
+| 48 |  Dennis Amiss (ENG)  | 1 | 1 | 1 |
+| 49 |  Keith Stackpole (AUS) | 1 | 1 | 0 |
+| 50 |  Dudley Nourse (SA)  | 1 | 0 | 0 |
+| 51 |  Cheteshwar Pujara (IND) | 0 | 5 | 1 |
+| 52 |  Greg Chappell (AUS) | 0 | 3 | 8 |
+| 53 |  David Warner (AUS)  | 0 | 3 | 6 |
+| 54 |  Kevin Pietersen (ENG) | 0 | 3 | 5 |
+| 55 |  Clive Lloyd (WI)  | 0 | 3 | 4 |
+| 56 |  Adam Gilchrist (AUS)  | 0 | 3 | 1 |
+| 57 |  Colin Cowdrey (ENG) | 0 | 2 | 7 |
+| 58 |  Martin Crowe (NZ) | 0 | 2 | 6 |
+| 59 |  Desmond Haynes (WI) | 0 | 2 | 5 |
+| 60 |  Ian Chappell (AUS)  | 0 | 2 | 4 |
+| 60 |  Ross Taylor (NZ)  | 0 | 2 | 4 |
 </details>
 
-<details><summary> Show Top 20 Bowlers </summary><br>
+<details><summary> Show Top 60 Bowlers </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1071,10 +1113,50 @@ This is an interval graph, sometimes also called a boxplot.
 | 18 |  Joel Garner (WI)  | 3 | 5 | 0 |
 | 19 |  Ravichandran Ashwin (IND) | 3 | 4 | 4 |
 | 20 |  Kagiso Rabada (SA)  | 3 | 3 | 1 |
+| 21 |  Waqar Younis (PAK)  | 3 | 2 | 5 |
+| 22 |  Jim Laker (ENG) | 3 | 1 | 0 |
+| 23 |  Imran Khan (PAK)  | 2 | 5 | 6 |
+| 24 |  Fazal Mahmood (PAK) | 2 | 5 | 0 |
+| 25 |  Wes Hall (WI) | 2 | 4 | 4 |
+| 26 |  Vernon Philander (SA) | 2 | 3 | 4 |
+| 27 |  Alec Bedser (ENG) | 2 | 3 | 0 |
+| 28 |  Fred Trueman (ENG)  | 2 | 2 | 4 |
+| 29 |  Ravindra Jadeja (IND) | 2 | 1 | 3 |
+| 30 |  Bill Johnston (AUS) | 2 | 1 | 2 |
+| 30 |  Tony Lock (ENG) | 2 | 1 | 2 |
+| 32 |  Stuart Broad (ENG)  | 1 | 3 | 9 |
+| 33 |  Hugh Tayfield (SA)  | 1 | 3 | 4 |
+| 33 |  Bob Willis (ENG)  | 1 | 3 | 4 |
+| 35 |  Andy Roberts (WI) | 1 | 3 | 2 |
+| 36 |  Max Walker (AUS)  | 1 | 1 | 2 |
+| 36 |  Yasir Shah (PAK)  | 1 | 1 | 2 |
+| 38 |  Colin Croft (WI)  | 1 | 1 | 1 |
+| 39 |  Wasim Akram (PAK) | 0 | 7 | 4 |
+| 40 |  Rangana Herath (SL) | 0 | 6 | 1 |
+| 41 |  Anil Kumble (IND) | 0 | 5 | 8 |
+| 42 |  Michael Holding (WI)  | 0 | 5 | 6 |
+| 43 |  Keith Miller (AUS)  | 0 | 5 | 1 |
+| 43 |  Peter Pollock (SA)  | 0 | 5 | 1 |
+| 43 |  Graham McKenzie (AUS) | 0 | 5 | 1 |
+| 46 |  Bishan Bedi (IND) | 0 | 4 | 4 |
+| 47 |  John Snow (ENG) | 0 | 4 | 2 |
+| 48 |  Courtney Walsh (WI) | 0 | 3 | 9 |
+| 49 |  Kapil Dev (IND) | 0 | 3 | 7 |
+| 50 |  Josh Hazlewood (AUS)  | 0 | 3 | 6 |
+| 51 |  Tim Southee (NZ)  | 0 | 3 | 5 |
+| 51 |  Neil Wagner (NZ)  | 0 | 3 | 5 |
+| 53 |  Neil Adcock (SA)  | 0 | 3 | 3 |
+| 54 |  Mitchell Johnson (AUS)  | 0 | 3 | 2 |
+| 54 |  Jasprit Bumrah (IND)  | 0 | 3 | 2 |
+| 56 |  Shoaib Akhtar (PAK) | 0 | 3 | 1 |
+| 57 |  Trevor Goddard (SA) | 0 | 3 | 0 |
+| 57 |  Mushtaq Ahmed (PAK) | 0 | 3 | 0 |
+| 57 |  Saeed Ajmal (PAK) | 0 | 3 | 0 |
+| 60 |  Ian Bishop (WI) | 0 | 2 | 6 |
 
 </details>
 
-<details><summary> Show Top 10 All-Rounders </summary><br>
+<details><summary> Show Top 30 All-Rounders </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1088,11 +1170,31 @@ This is an interval graph, sometimes also called a boxplot.
 | 8 | Ravindra Jadeja (IND) | 7 | 2 | 0 |
 | 9 | Keith Miller (AUS)  | 6 | 0 | 0 |
 | 10 |  Shaun Pollock (SA)  | 5 | 6 | 1 |
+| 11 |  Richie Benaud (AUS) | 5 | 4 | 0 |
+| 12 |  Ben Stokes (ENG)  | 5 | 3 | 1 |
+| 13 |  Jason Holder (WI) | 5 | 1 | 1 |
+| 14 |  Daniel Vettori (NZ) | 4 | 4 | 3 |
+| 15 |  Tony Greig (ENG)  | 4 | 0 | 1 |
+| 16 |  Chris Cairns (NZ) | 3 | 5 | 1 |
+| 16 |  Vernon Philander (SA) | 3 | 5 | 1 |
+| 18 |  Brian McMillan (SA) | 3 | 2 | 0 |
+| 19 |  Kapil Dev (IND) | 2 | 14  | 0 |
+| 20 |  Trevor Goddard (SA) | 2 | 10  | 2 |
+| 21 |  Wasim Akram (PAK) | 2 | 7 | 4 |
+| 22 |  Stuart Broad (ENG)  | 2 | 6 | 2 |
+| 23 |  Mushtaq Mohammad (PAK)  | 2 | 5 | 0 |
+| 24 |  Andrew Flintoff (ENG) | 2 | 4 | 0 |
+| 25 |  Alan Davidson (AUS) | 2 | 3 | 1 |
+| 25 |  Shane Watson (AUS)  | 2 | 3 | 1 |
+| 27 |  Steve Waugh (AUS) | 1 | 5 | 4 |
+| 28 |  Trevor Bailey (ENG) | 1 | 5 | 1 |
+| 29 |  Mitchell Johnson (AUS)  | 1 | 4 | 2 |
+| 29 |  Moeen Ali (ENG) | 1 | 4 | 2 |
 </details>
 
 ## ODIs: 1982 - 2023
 
-<details><summary> Show Top 20 Batsmen </summary><br>
+<details><summary> Show Top 40 Batsmen </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1116,9 +1218,30 @@ This is an interval graph, sometimes also called a boxplot.
 | 17 |  Javed Miandad (PAK) | 2 | 1 | 1 |
 | 17 |  Gary Kirsten (SA) | 2 | 1 | 1 |
 | 20 |  Jacques Kallis (SA) | 1 | 3 | 3 |
+| 21 |  David Warner (AUS)  | 1 | 2 | 2 |
+| 22 |  Kevin Pietersen (ENG) | 1 | 2 | 0 |
+| 23 |  Matthew Hayden (AUS)  | 1 | 1 | 4 |
+| 24 |  Greg Chappell (AUS) | 1 | 1 | 0 |
+| 24 |  George Bailey (AUS) | 1 | 1 | 0 |
+| 26 |  Desmond Haynes (WI) | 0 | 7 | 4 |
+| 27 |  Chris Gayle (WI)  | 0 | 6 | 3 |
+| 28 |  Mark Waugh (AUS)  | 0 | 5 | 5 |
+| 29 |  Mohammad Yousuf (PAK) | 0 | 5 | 1 |
+| 30 |  Allan Lamb (ENG)  | 0 | 4 | 5 |
+| 31 |  Kumar Sangakkara (SL) | 0 | 4 | 3 |
+| 32 |  Gordon Greenidge (WI) | 0 | 4 | 2 |
+| 33 |  Marcus Trescothick (ENG)  | 0 | 4 | 0 |
+| 34 |  Graham Gooch (ENG)  | 0 | 3 | 3 |
+| 35 |  Sourav Ganguly (IND)  | 0 | 3 | 2 |
+| 35 |  Graeme Smith (SA) | 0 | 3 | 2 |
+| 37 |  Ramnaresh Sarwan (WI) | 0 | 3 | 1 |
+| 37 |  Andrew Symonds (AUS)  | 0 | 3 | 1 |
+| 37 |  Ross Taylor (NZ)  | 0 | 3 | 1 |
+| 40 |  Aravinda de Silva (SL)  | 0 | 2 | 2 |
+| 40 |  Francois du Plessis (SA)  | 0 | 2 | 2 |
 </details>
 
-<details><summary> Show Top 20 Bowlers </summary><br>
+<details><summary> Show Top 40 Bowlers </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1142,9 +1265,29 @@ This is an interval graph, sometimes also called a boxplot.
 | 18 |  Josh Hazlewood (AUS)  | 1 | 3 | 1 |
 | 19 |  Kapil Dev (IND) | 1 | 2 | 9 |
 | 20 |  Courtney Walsh (WI) | 1 | 2 | 6 |
+| 21 |  Mitchell Starc (AUS)  | 1 | 2 | 4 |
+| 22 |  Shane Warne (AUS) | 1 | 2 | 2 |
+| 23 |  Imran Tahir (SA)  | 1 | 2 | 1 |
+| 24 |  Brett Lee (AUS) | 1 | 1 | 4 |
+| 25 |  Maninder Singh (IND)  | 1 | 1 | 2 |
+| 25 |  Allan Donald (SA) | 1 | 1 | 2 |
+| 25 |  Anil Kumble (IND) | 1 | 1 | 2 |
+| 28 |  Graeme Swann (ENG)  | 1 | 1 | 1 |
+| 29 |  Dennis Lillee (AUS) | 1 | 1 | 0 |
+| 30 |  Nathan Bracken (AUS)  | 1 | 0 | 2 |
+| 30 |  Lonwabo Tsotsobe (SA) | 1 | 0 | 2 |
+| 32 |  Mehidy Hasan (BAN)  | 1 | 0 | 1 |
+| 33 |  Hasan Ali (PAK) | 1 | 0 | 0 |
+| 33 |  Keshav Maharaj (SA) | 1 | 0 | 0 |
+| 33 |  Mohammed Siraj (IND)  | 1 | 0 | 0 |
+| 36 |  Chaminda Vaas (SL)  | 0 | 4 | 3 |
+| 37 |  Michael Holding (WI)  | 0 | 4 | 2 |
+| 38 |  Dale Steyn (SA) | 0 | 3 | 3 |
+| 39 |  Ray Price (ZIM) | 0 | 3 | 0 |
+| 40 |  Shakib Al Hasan (BAN) | 0 | 2 | 7 |
 </details>
 
-<details><summary> Show Top 10 All-Rounders </summary><br>
+<details><summary> Show Top 25 All-Rounders </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1158,11 +1301,26 @@ This is an interval graph, sometimes also called a boxplot.
 | 8 | Andrew Flintoff (ENG) | 4 | 2 | 1 |
 | 9 | Sanath Jayasuriya (SL)  | 3 | 6 | 6 |
 | 10 |  Imran Khan (PAK)  | 3 | 3 | 5 |
+| 11 |  Chris Gayle (WI)  | 3 | 3 | 4 |
+| 12 |  Shane Watson (AUS)  | 3 | 3 | 1 |
+| 13 |  Viv Richards (WI) | 2 | 5 | 1 |
+| 14 |  Steve Waugh (AUS) | 2 | 4 | 5 |
+| 15 |  Angelo Mathews (SL) | 2 | 3 | 3 |
+| 16 |  Lance Klusener (SA) | 2 | 3 | 1 |
+| 17 |  Sachin Tendulkar (IND)  | 1 | 4 | 4 |
+| 17 |  Mohammad Nabi (AFG)  | 1 | 4 | 4 |
+| 19 |  Tillekeratne Dilshan (SL) | 1 | 3 | 1 |
+| 20 |  Greg Chappell (AUS) | 1 | 1 | 0 |
+| 21 |  Shahid Afridi (PAK) | 0 | 6 | 8 |
+| 22 |  Richard Hadlee (NZ) | 0 | 4 | 4 |
+| 23 |  Chris Harris (NZ) | 0 | 3 | 4 |
+| 23 |  Ravindra Jadeja (IND) | 0 | 3 | 4 |
+| 25 |  Ravi Shastri (IND)  | 0 | 3 | 2 |
 </details>
 
 ## T20Is: 2009 - 2023
 
-<details><summary> Show Top 10 Batsmen </summary><br>
+<details><summary> Show Top 20 Batsmen </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1177,9 +1335,22 @@ This is an interval graph, sometimes also called a boxplot.
 | 9 | Chris Gayle (WI)  | 1 | 3 | 2 |
 | 10 |  Shane Watson (AUS)  | 1 | 1 | 1 |
 | 10 |  Mohammad Rizwan (PAK) | 1 | 1 | 1 |
+| 12 |  Tillekeratne Dilshan (SL) | 1 | 0 | 3 |
+| 13 |  Eoin Morgan (ENG) | 1 | 0 | 1 |
+| 14 |  Lokesh Rahul (IND)  | 0 | 3 | 3 |
+| 15 |  Martin Guptill (NZ) | 0 | 3 | 2 |
+| 16 |  David Warner (AUS)  | 0 | 3 | 1 |
+| 17 |  Glenn Maxwell (AUS) | 0 | 2 | 3 |
+| 18 |  Colin Munro (NZ)  | 0 | 2 | 2 |
+| 19 |  Mahela Jayawardene (SL) | 0 | 2 | 1 |
+| 20 |  Yuvraj Singh (IND)  | 0 | 1 | 2 |
+| 20 |  Kumar Sangakkara (SL) | 0 | 1 | 2 |
+| 20 |  Francois du Plessis (SA)  | 0 | 1 | 2 |
+| 20 |  Evin Lewis (WI) | 0 | 1 | 2 |
+| 20 |  Devon Conway (NZ) | 0 | 1 | 2 |
 </details>
 
-<details><summary> Show Top 10 Bowlers </summary><br>
+<details><summary> Show Top 20 Bowlers </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1194,9 +1365,19 @@ This is an interval graph, sometimes also called a boxplot.
 | 9 | Mujeeb Ur Rahman (AFG)  | 1 | 2 | 2 |
 | 10 |  Saeed Ajmal (PAK) | 1 | 1 | 2 |
 | 10 |  Jasprit Bumrah (IND)  | 1 | 1 | 2 |
+| 12 |  Ajantha Mendis (SL) | 1 | 1 | 1 |
+| 12 |  Imran Tahir (SA)  | 1 | 1 | 1 |
+| 12 |  Josh Hazlewood (AUS)  | 1 | 1 | 1 |
+| 15 |  Umar Gul (PAK)  | 1 | 1 | 0 |
+| 16 |  Ravichandran Ashwin (IND) | 1 | 0 | 1 |
+| 17 |  Ravi Bishnoi (IND)  | 1 | 0 | 0 |
+| 18 |  Adam Zampa (AUS)  | 0 | 4 | 1 |
+| 19 |  Mitchell Santner (NZ) | 0 | 2 | 3 |
+| 20 |  Shahid Afridi (PAK) | 0 | 2 | 2 |
+| 20 |  Shadab Khan (PAK) | 0 | 2 | 2 |
 </details>
 
-<details><summary> Show Top 5 All-Rounders </summary><br>
+<details><summary> Show Top 10 All-Rounders </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1205,4 +1386,9 @@ This is an interval graph, sometimes also called a boxplot.
 | 3 | Shane Watson (AUS)  | 4 | 1 | 1 |
 | 4 | Glenn Maxwell (AUS) | 4 | 0 | 1 |
 | 5 | Shahid Afridi (PAK) | 3 | 4 | 1 |
+| 6 | Mohammad Hafeez (PAK) | 2 | 3 | 1 |
+| 7 | Sanath Jayasuriya (SL)  | 1 | 1 | 0 |
+| 7 | Hardik Pandya (IND) | 1 | 1 | 0 |
+| 9 | Marlon Samuels (WI) | 0 | 4 | 3 |
+| 10 |  Yuvraj Singh (IND)  | 0 | 4 | 2 |
 </details>
