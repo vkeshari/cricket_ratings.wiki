@@ -65,7 +65,7 @@ We will do the following:
 > So, as long as we all agree that the ratings system is far from perfect, that greatness is subjective, and that this is just a silly list-making exercise, let's dive right into it.
 
 > [!TIP]
-> Chapters 1 - 3 cover the process of coming up with our ranking criteria for the Greatest Players of all-time.
+> Chapters 1 - 3 cover the process of coming up with our ranking criteria for the Greatest Players of all time.
 >
 > If you only care about the methodology and results, you can skip straight to Chapter 4.
 
@@ -720,17 +720,17 @@ In section 2, we were counting the total number of days that a player was at one
 Since most players have careers spanning 10 ~ 15 years or less, we notice that several players end up with the same number of years spent above the threshold in our final list.
   > We therefore need to create a tie-breaker.
 
-The solution is simple: Instead of defining only one rating ratio threshold that yields an average of two players per year, define several hierarchical thresholds so that players who are tied in their count of years above the higher threshold can be ranked by their respective count of years above the lower threshold.
+The Solution: Instead of defining only one rating ratio threshold that yields an average of two players per year, define several hierarchical thresholds so that players who are tied in their year counts above the higher threshold can be ranked by their respective year counts above the lower threshold.
 
 We find that creating three levels of rating ratio thresholds can resolve almost all ties. We can then rank the players Olympics-style: first by the number of years spent above the top threshold, then by the number of years spent above the second threshold, and finally the third threshold.
   > In the spirit of the Olympics, we can also name the rating ratio thresholds as Gold, Silver and Bronze thresholds.
 
 Let's define the follwing criteria for extended thresholds:
-* An average of 2 players should be above the Gold threshold,
-* An average of 5 players should be above the Silver threshold, and
-* An average of 10 players should be above the Bronze threshold.
+* An average of 2 players per year should be above the Gold threshold,
+* An average of 5 players per year should be above the Silver threshold, and
+* An average of 10 players per year should be above the Bronze threshold.
 
-This results in the following average number of medals given per year: 2 Gold medals, 3 Silver medals and 5 Bronze medals.
+This results in the following average number of medals awarded per year: 2 Gold medals, 3 Silver medals and 5 Bronze medals.
 
 > The medal counts are somewhat arbitrary, but they satisfy the following rules which we consider to be fair:
 > 1. We do not give out too many medals, while also recognising the top 10 players in each year on average,
@@ -826,11 +826,11 @@ Let us now put all of this together and look at the results.
 # Chapter 4: Methodology
 
 > [!TIP]
-> This chapter is a summary of all the steps we have taken so far to create our ranking system for the Greatest Players of all-time.
+> This chapter is a summary of all the steps we have taken so far to create our ranking system for the Greatest Players of all time.
 >
 > You can read Chapters 1 - 3 if you want to learn more about how we decided upon using this methodology.
 
-We have defined the following steps for determining the Greatest Players of all-time. We follow these steps independently for batting and bowling each in Test cricket, ODIs and T20Is.
+We have defined the following steps for determining the Greatest Players of all time. We follow these steps independently for batting and bowling each in Test cricket, ODIs and T20Is.
 
 ## Step 1: Identify years to include
 
@@ -842,7 +842,7 @@ Filter years based on whether or not enough cricket was played in each year.
     * The Classic Era (years 1928 - 1950): Only include years with at least 5 daily ratings changes.
     * The Modern Era (years 1951 - 2023): Only include years with at least 10 daily ratings changes.
    
-<details><summary> View Summary of Included Years </summary>
+### Summary of Included Years
 
 | Format | Included Years | Excluded Years | Total Years |
 | :-- | --: | --: | --: |
@@ -850,7 +850,6 @@ Filter years based on whether or not enough cricket was played in each year.
 | Test (Modern) | 1951 - 2023 | 1970 | 72 |
 | ODIs | 1982 - 2023 | 2018 | 41 |
 | T20Is | 2009 - 2023 | 2011 | 14 |
-</details>
 
 ## Step 2: Gather data
 
@@ -901,13 +900,13 @@ Rank players Olympics-syle with the following criteria:
 * If both `GoldCount` and `SilverCount` are the same for two players, the player with higher `BronzeCount` is ranked higher.
 * If all three of `GoldCount`, `SilverCount` and `BronzeCount` are the same for two players, they are assigned the same rank.
 
-The resulting ranked lists of players, one each for batting, bowling and all-rounders, and for all four formats defined in the table in Step 1 above, are the lists of the Greatest Players of all-time.
+The resulting ranked lists of players, one each for batting, bowling and all-rounders, and for all four formats defined in the table in Step 1 above, are the lists of the Greatest Players of all time.
 
 ## Figure 4.1
 This figure shows graphs for the distributions of `YearThresholdCount` values, the `AverageThresholdCount` values, and the `GoldThreshold`, `SilverThreshold` and `BronzeThreshold` values. There is one graph each for batsmen, bowlers and all-rounders in each format (as defined in the table in Step 1 above).
 
 > [!IMPORTANT]
-> This graph is for informational purposes only. It is okay to skip it if you don't want to know the details of how the medal thresholds were determined.
+> This figure is for informational purposes only. It is okay to skip it if you don't want to know the details of how the medal thresholds were determined.
 >
 > There is a lot of data shown in the graphs in this figure, so please read ‘About this Figure’ below.
 
@@ -1392,3 +1391,17 @@ This is an interval graph, sometimes also called a boxplot.
 | 9 | Marlon Samuels (WI) | 0 | 4 | 3 |
 | 10 |  Yuvraj Singh (IND)  | 0 | 4 | 2 |
 </details>
+
+# Thank You for Reading
+We hope you enjoyed reading our report on the Greatest Players of all time.
+
+If you are interested in learning more about the quirks of cricket ratings and our suggestions on improving them, we recommend reading our [[Deep-Dive on ICC Player Rankings | A Deep‐Dive into ICC Player Rankings]].
+
+All the code used to gather, analyse and visualise ratings data can be found [right here](https://github.com/vkeshari/cricket_ratings) on GitHub.
+
+If you have questions, feedback or ideas, head over to [Discussions](https://github.com/vkeshari/cricket_ratings/discussions).
+
+## About Us
+This report were created by a small team of passionate cricket fans led by [Vineet Keshari](https://www.linkedin.com/in/vkeshari).
+
+For business enquiries, you can contact us [here](mailto:cricketratings2024@gmail.com).

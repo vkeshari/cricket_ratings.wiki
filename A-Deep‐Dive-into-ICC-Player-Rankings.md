@@ -1948,12 +1948,17 @@ We understand that some of the changes that we have recommended are easy to impl
 We humbly request the ICC to make more ratings data publicly available for download or via an API, so that data journalists and hobbyists can do more detailed investigative work on ratings and make even better data-driven suggestions on improving them. We believe that this will lead to a more fair and trustworthy ratings system for players in the long term.
 
 # Thank You for Reading
-With that, we wrap up our report on ICC’s player rankings. We have learned a lot about the rating system and identified several shortcomings with the current algorithm. We have also suggested several improvements to the ICC to make the player ratings more reliable.
+With that, we wrap up our report on ICC’s player rankings.
 
-We hope that all our hard work will spark a constructive dialogue about the current state of the ratings system and result in long-term improvements to the ratings algorithm and to public data visibility.
+We hope that our report will spark a constructive dialogue about the current state of the ratings system and result in long-term improvements to the ratings algorithm and to public data visibility.
+
+If you enjoyed reading this, we recommend also checking out our companion report on the [[Greatest Cricket Players of all time | The Greatest Cricket Players]] based on ratings data.
 
 All the code used to gather, analyse and visualise ratings data can be found [right here](https://github.com/vkeshari/cricket_ratings) on GitHub.
 
 If you have questions, feedback or ideas, head over to [Discussions](https://github.com/vkeshari/cricket_ratings/discussions).
+
+## About Us
+This report were created by a small team of passionate cricket fans led by [Vineet Keshari](https://www.linkedin.com/in/vkeshari).
 
 For business enquiries, you can contact us [here](mailto:cricketratings2024@gmail.com).
