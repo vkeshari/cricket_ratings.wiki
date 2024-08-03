@@ -21,7 +21,7 @@ In this document we are going to do a deep-dive into what player ratings look li
 
 ## How are Player Ratings calculated?
 
-The ICC does not disclose the algorithms used for calculating players’ ratings. We can only gather the following information from the “About Rankings” and “Player Rankings FAQs” pages on their website:
+The ICC does not disclose the algorithms used for calculating players’ ratings. We can only gather the following information from the **_“About Rankings”_** and **_“Player Rankings FAQs”_** pages on their website:
 * After each match, each player involved in the match is assigned two scores between 0 and 1000, one each for their batting and bowling  performances in that match.
   * Let’s call these scores the player’s batting and bowling R-scores for that match.
 > [!IMPORTANT]
