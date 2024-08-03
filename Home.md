@@ -32,6 +32,6 @@ Jump to:
 _Last Updated: July 2024_
 
 ## About Us
-These reports were created by a small team of passionate cricket fans led by [Vineet Keshari](https://www.linkedin.com/in/vkeshari).
+These reports were created by a small team of passionate cricket fans with experience in Software Engineering and Data Science.
 
 For business enquiries, you can contact us [here](mailto:cricketratings2024@gmail.com).

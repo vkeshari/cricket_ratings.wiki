@@ -1983,6 +1983,6 @@ All the code used to gather, analyse and visualise ratings data can be found [ri
 If you have questions, feedback or ideas, head over to [Discussions](https://github.com/vkeshari/cricket_ratings/discussions).
 
 ## About Us
-This report was created by a small team of passionate cricket fans led by [Vineet Keshari](https://www.linkedin.com/in/vkeshari).
+This report was created by a small team of passionate cricket fans with experience in Software Engineering and Data Science.
 
 For business enquiries, you can contact us [here](mailto:cricketratings2024@gmail.com).
