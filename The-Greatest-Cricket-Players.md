@@ -92,7 +92,7 @@ Figure 1.1 below shows Tendulkar's ODI batting ratings for the 22-year period sp
 
 ### Figure 1.1
 
-<details><summary> **About this Figure** </summary><br>
+**<details><summary> About this Figure </summary><br>**
 
 This graph shows ODI battings ratings for Sachin Tendulkar (in blue) and seven other batsmen between 1991 and 2012.
 * On the horizontal axis (bottom scale) is time. Ratings for each player on each date are plotted.
@@ -100,9 +100,9 @@ This graph shows ODI battings ratings for Sachin Tendulkar (in blue) and seven o
   > Note that the ratings scale starts at 500 since we are only looking at the top batsmen.
 </details>
 
-<details><summary> **Show Figure 1.1** </summary><br>
+**<details><summary> Show Figure 1.1 </summary><br>**
 
-  * <details><summary> **ODI Batsmen: Sachin Tendulkar (IND) vs competition** </summary><br>
+  * **<details><summary> ODI Batsmen: Sachin Tendulkar (IND) vs competition </summary><br>**
       <img src="images/line/comparison/INDTendulkar_AUSJones_SAAmla_WILara_INDDhoni_AUSBevan_AUSGilchrist_AUSPonting_odi_batting_1991_2013.png" width = 960 height = 540>
     </details>
 </details>
@@ -153,7 +153,7 @@ Figure 2.1 below shows batsmen and bowlers in all three formats who were ranked 
 
 ### Figure 2.1
 
-<details><summary> **About this Figure** </summary><br>
+**<details><summary> About this Figure </summary><br>**
 
   These graphs show the players that stayed at Rank 1 for the longest total number of calendar days in their career. There is one graph each for batsmen and bowlers and for all three formats.
   * On the horizontal axis (bottom scale) are players, ordered by total number of calendar days at Rank 1.
@@ -165,24 +165,24 @@ Figure 2.1 below shows batsmen and bowlers in all three formats who were ranked 
 
 </details>
 
-<details><summary> **Show Figure 2.1** </summary><br>
+**<details><summary> Show Figure 2.1 </summary><br>**
 
-  * <details><summary> **Test Batsmen ** </summary><br>
+  * **<details><summary> Test Batsmen  </summary><br>**
       <img src="images/bar/timeattop/test_batting_unfiltered_top1_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Test Bowlers ** </summary><br>
+  * **<details><summary> Test Bowlers  </summary><br>**
       <img src="images/bar/timeattop/test_bowling_unfiltered_top1_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **ODI Batsmen ** </summary><br>
+  * **<details><summary> ODI Batsmen  </summary><br>**
       <img src="images/bar/timeattop/odi_batting_unfiltered_top1_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **ODI Bowlers ** </summary><br>
+  * **<details><summary> ODI Bowlers  </summary><br>**
       <img src="images/bar/timeattop/odi_bowling_unfiltered_top1_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **T20I Batsmen ** </summary><br>
+  * **<details><summary> T20I Batsmen  </summary><br>**
       <img src="images/bar/timeattop/t20_batting_unfiltered_top1_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **T20I Bowlers ** </summary><br>
+  * **<details><summary> T20I Bowlers  </summary><br>**
       <img src="images/bar/timeattop/t20_bowling_unfiltered_top1_20.png" width = 540 height = 540>
     </details>
 </details>
@@ -233,29 +233,29 @@ Figure 2.2 below shows the updated results.
 
 ### Figure 2.2
 
-<details><summary> **About this Figure** </summary><br>
+**<details><summary> About this Figure </summary><br>**
 
   These graphs are similar to figure 2.1 above, but instead of calendar days, only days when there was a global change in ratings are counted.
 </details>
 
-<details><summary> **Show Figure 2.2** </summary><br>
+**<details><summary> Show Figure 2.2 </summary><br>**
 
-  * <details><summary> **Test Batsmen ** </summary><br>
+  * **<details><summary> Test Batsmen  </summary><br>**
       <img src="images/bar/timeattop/test_batting_top1_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Test Bowlers ** </summary><br>
+  * **<details><summary> Test Bowlers  </summary><br>**
       <img src="images/bar/timeattop/test_bowling_top1_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **ODI Batsmen ** </summary><br>
+  * **<details><summary> ODI Batsmen  </summary><br>**
       <img src="images/bar/timeattop/odi_batting_top1_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **ODI Bowlers ** </summary><br>
+  * **<details><summary> ODI Bowlers  </summary><br>**
       <img src="images/bar/timeattop/odi_bowling_top1_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **T20I Batsmen ** </summary><br>
+  * **<details><summary> T20I Batsmen  </summary><br>**
       <img src="images/bar/timeattop/t20_batting_top1_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **T20I Bowlers ** </summary><br>
+  * **<details><summary> T20I Bowlers  </summary><br>**
       <img src="images/bar/timeattop/t20_bowling_top1_20.png" width = 540 height = 540>
     </details>
 </details>
@@ -304,29 +304,29 @@ Figure 2.3 below shows players by the number of days they spent in the top 3 ran
 
 ### Figure 2.3
 
-<details><summary> **About this Figure** </summary><br>
+**<details><summary> About this Figure </summary><br>**
 
 These graphs are similar to figure 2.2 above, but instead of counting days when each player was ranked 1st we count days when each player was in the top 3 ranks.
 </details>
 
-<details><summary> **Show Figure 2.3** </summary><br>
+**<details><summary> Show Figure 2.3 </summary><br>**
 
-  * <details><summary> **Test Batsmen ** </summary><br>
+  * **<details><summary> Test Batsmen  </summary><br>**
       <img src="images/bar/timeattop/test_batting_top3_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Test Bowlers ** </summary><br>
+  * **<details><summary> Test Bowlers  </summary><br>**
       <img src="images/bar/timeattop/test_bowling_top3_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **ODI Batsmen ** </summary><br>
+  * **<details><summary> ODI Batsmen  </summary><br>**
       <img src="images/bar/timeattop/odi_batting_top3_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **ODI Bowlers ** </summary><br>
+  * **<details><summary> ODI Bowlers  </summary><br>**
       <img src="images/bar/timeattop/odi_bowling_top3_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **T20I Batsmen ** </summary><br>
+  * **<details><summary> T20I Batsmen  </summary><br>**
       <img src="images/bar/timeattop/t20_batting_top3_20.png" width = 540 height = 540>
     </details>
-  * <details><summary> **T20I Bowlers ** </summary><br>
+  * **<details><summary> T20I Bowlers  </summary><br>**
       <img src="images/bar/timeattop/t20_bowling_top3_20.png" width = 540 height = 540>
     </details>
 </details>
@@ -358,19 +358,19 @@ In summary, looking at players who were at the top 3 ranks is more fair to playe
 
 #### Figure 2.3.1
 
-<details><summary> **About this Figure** </summary><br>
+**<details><summary> About this Figure </summary><br>**
 
   These graphs show the top 20 ranked ODI batsmen six months apart on 1999-01-01 and 1999-07-01 respectively.
 
   Rating values above 700 are also shown.
 </details>
 
-<details><summary> **Show Figure 2.3.1** </summary><br>
+**<details><summary> Show Figure 2.3.1 </summary><br>**
 
-  * <details><summary> **ODI Batsmen: 1999-01-01 ** </summary><br>
+  * **<details><summary> ODI Batsmen: 1999-01-01  </summary><br>**
       <img src="images/bar/topplayers/500_1000_20_odi_batting_1999_1.png" width = 540 height = 540>
     </details>
-  * <details><summary> **ODI Batsmen: 1999-07-01 ** </summary><br>
+  * **<details><summary> ODI Batsmen: 1999-07-01  </summary><br>**
       <img src="images/bar/topplayers/500_1000_20_odi_batting_1999_7.png" width = 540 height = 540>
     </details>
 </details>
@@ -417,7 +417,7 @@ The time window needs to be large enough to balance out the longest usual lull i
 
 ### Figure 3.1
 
-<details><summary> **About this Figure** </summary><br>
+**<details><summary> About this Figure </summary><br>**
 
   These graphs show one dot for every day when there was a change in ratings during three decades across cricket history: the 1930s, the 1980s and the 2010s.
   * On the horizontal axis (bottom scale) is time.
@@ -428,24 +428,24 @@ The time window needs to be large enough to balance out the longest usual lull i
       > The darkest regions are usually during ICC events like the World Cup and Champions Trophy.
 </details>
 
-<details><summary> **Show Figure 3.1** </summary><br>
+**<details><summary> Show Figure 3.1 </summary><br>**
 
-  * <details><summary> **Days with Ratings Change: 1930-1935 ** </summary><br>
+  * **<details><summary> Days with Ratings Change: 1930-1935  </summary><br>**
       <img src="images/dot/heartbeat/odi_t20_test_1930_1935.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Days with Ratings Change: 1935-1940 ** </summary><br>
+  * **<details><summary> Days with Ratings Change: 1935-1940  </summary><br>**
       <img src="images/dot/heartbeat/odi_t20_test_1935_1940.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Days with Ratings Change: 1980-1985 ** </summary><br>
+  * **<details><summary> Days with Ratings Change: 1980-1985  </summary><br>**
       <img src="images/dot/heartbeat/odi_t20_test_1980_1985.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Days with Ratings Change: 1985-1990 ** </summary><br>
+  * **<details><summary> Days with Ratings Change: 1985-1990  </summary><br>**
       <img src="images/dot/heartbeat/odi_t20_test_1985_1990.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Days with Ratings Change: 2010-2015 ** </summary><br>
+  * **<details><summary> Days with Ratings Change: 2010-2015  </summary><br>**
       <img src="images/dot/heartbeat/odi_t20_test_2010_2015.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Days with Ratings Change: 2015-2020 ** </summary><br>
+  * **<details><summary> Days with Ratings Change: 2015-2020  </summary><br>**
       <img src="images/dot/heartbeat/odi_t20_test_2015_2020.png" width = 540 height = 540>
     </details>
 </details>
@@ -475,7 +475,7 @@ Figure 3.2 below shows the total number of days in each year when there was a ra
 
 ### Figure 3.2
 
-<details><summary> **About this Figure** </summary><br>
+**<details><summary> About this Figure </summary><br>**
 
   These graphs show the total number of days with ratings change in each year for each format.
   * On the horizontal axis (bottom scale) is time. There is one green bar for every year.
@@ -485,15 +485,15 @@ Figure 3.2 below shows the total number of days in each year when there was a ra
   > Note that this figure is not the same as figure 0.1 from our deep-dive on ratings. Days with all changes (ratings or ranks) were included there but only days with rating changes are included here.
 </details>
 
-<details><summary> **View Figure 3.2** </summary><br>
+**<details><summary> View Figure 3.2 </summary><br>**
 
-  * <details><summary> **Test Cricket** </summary><br>
+  * **<details><summary> Test Cricket </summary><br>**
       <img src="images/bar/datapoints/test_RATINGONLY_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **ODIs** </summary><br>
+  * **<details><summary> ODIs </summary><br>**
       <img src="images/bar/datapoints/odi_RATINGONLY_1975_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> **T20Is** </summary><br>
+  * **<details><summary> T20Is </summary><br>**
       <img src="images/bar/datapoints/t20_RATINGONLY_2007_2024.png" width = 540 height = 540>
     </details>
 </details>
@@ -520,7 +520,7 @@ Table 3.1 below shows the exact calendar years we will be considering in our ana
 
 ### Table 3.1
 
-<details><summary> **View Table 3.1** </summary>
+**<details><summary> View Table 3.1 </summary><br>**
 
 | Format | Included Years | Excluded Years | Total Years |
 | :-- | --: | --: | --: |
@@ -578,7 +578,7 @@ Figure 3.3 below shows the ratings of the top 10 batsmen and bowlers in every ye
 
 ### Figure 3.3
 
-<details><summary> **About this Figure** </summary><br>
+**<details><summary> About this Figure </summary><br>**
 
   These graphs show ratings for the top 10 batsmen and bowlers in each year included in Table 3.1. The top 10 players for a year are determined after taking the maximum rating for each player in that year.
   * On the horizontal axis (bottom scale) are years.
@@ -590,30 +590,30 @@ Figure 3.3 below shows the ratings of the top 10 batsmen and bowlers in every ye
     * Top ratings for only those years included in Table 3.1 are shown.
 </details>
 
-<details><summary> **View Figure 3.3** </summary><br>
+**<details><summary> View Figure 3.3 </summary><br>**
 
-  * <details><summary> **Test Batsmen : 1928 - 1950** </summary><br>
+  * **<details><summary> Test Batsmen : 1928 - 1950 </summary><br>**
       <img src="images/dot/topplayers/ratings/0_1000_20_ALL_yearly_max_test_batting_1928_1951.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Test Bowlers : 1928 - 1950** </summary><br>
+  * **<details><summary> Test Bowlers : 1928 - 1950 </summary><br>**
       <img src="images/dot/topplayers/ratings/0_1000_20_ALL_yearly_max_test_bowling_1928_1951.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Test Batsmen : 1951 - 2023** </summary><br>
+  * **<details><summary> Test Batsmen : 1951 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratings/500_1000_10_ALL_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **Test Bowlers : 1951 - 2023** </summary><br>
+  * **<details><summary> Test Bowlers : 1951 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratings/500_1000_10_ALL_yearly_max_test_bowling_1951_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **ODI Batsmen : 1982 - 2023** </summary><br>
+  * **<details><summary> ODI Batsmen : 1982 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratings/500_1000_10_ALL_yearly_max_odi_batting_1982_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **ODI Bowlers : 1982 - 2023** </summary><br>
+  * **<details><summary> ODI Bowlers : 1982 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratings/500_1000_10_ALL_yearly_max_odi_bowling_1982_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **T20I Batsmen : 2009 - 2023** </summary><br>
+  * **<details><summary> T20I Batsmen : 2009 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratings/500_1000_10_ALL_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> **T20I Bowlers : 2009 - 2023** </summary><br>
+  * **<details><summary> T20I Bowlers : 2009 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratings/500_1000_10_ALL_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
     </details>
 </details>
@@ -651,7 +651,7 @@ Next, we can say that all players above 95% of the top player's ratings (for exa
 Figure 3.4 below shows the rating ratios (vs top player in each year) of the maximum yearly rating of the top 10 players in each year, along with a line indicating 95% of the top player's rating.
 
 ### Figure 3.4
-<details><summary> **About this Figure** </summary><br>
+**<details><summary> About this Figure </summary><br>**
 
   These graphs are similar to figure 3.3 above, with the following differences:
   * Instead of ratings, the vertical axis (left scale) now shows the ratio of players' maximum ratings in each year vs the highest ranking by any player in that year.
@@ -661,30 +661,30 @@ Figure 3.4 below shows the rating ratios (vs top player in each year) of the max
   * A red line shows the ratio above which a player's yearly maximum rating in a year was more than 95% of the highest rating in that year.
 </details>
 
-<details><summary> **View Figure 3.4** </summary><br>
+**<details><summary> View Figure 3.4 </summary><br>**
 
-  * <details><summary> **Test Batsmen : 1928 - 1950** </summary><br>
+  * **<details><summary> Test Batsmen : 1928 - 1950 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_1LINES_yearly_max_test_batting_1928_1951.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Test Bowlers : 1928 - 1950** </summary><br>
+  * **<details><summary> Test Bowlers : 1928 - 1950 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_1LINES_yearly_max_test_bowling_1928_1951.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Test Batsmen : 1951 - 2023** </summary><br>
+  * **<details><summary> Test Batsmen : 1951 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **Test Bowlers : 1951 - 2023** </summary><br>
+  * **<details><summary> Test Bowlers : 1951 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_test_bowling_1951_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **ODI Batsmen : 1982 - 2023** </summary><br>
+  * **<details><summary> ODI Batsmen : 1982 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_odi_batting_1982_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **ODI Bowlers : 1982 - 2023** </summary><br>
+  * **<details><summary> ODI Bowlers : 1982 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_odi_bowling_1982_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **T20I Batsmen : 2009 - 2023** </summary><br>
+  * **<details><summary> T20I Batsmen : 2009 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> **T20I Bowlers : 2009 - 2023** </summary><br>
+  * **<details><summary> T20I Bowlers : 2009 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_1LINES_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
     </details>
 </details>
@@ -747,35 +747,35 @@ This results in the following average number of medals awarded per year: 2 Gold 
 Figure 3.5 below shows the updated graphs with medal thresholds defined as per the above criteria.
 
 ### Figure 3.5
-<details><summary> **About this Figure** </summary><br>
+**<details><summary> About this Figure </summary><br>**
 
   These graphs are the same as figure 3.4 above, with only one difference: Instead of one red line at a fixed ratio threshold of 95%, we show three lines at the respective Gold, Silver and Bronze thresholds for each graph as defined above.
 </details>
 
-<details><summary> **View Figure 3.5** </summary><br>
+**<details><summary> View Figure 3.5 </summary><br>**
 
-  * <details><summary> **Test Batsmen : 1928 - 1950** </summary><br>
+  * **<details><summary> Test Batsmen : 1928 - 1950 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_3MEDALS_yearly_max_test_batting_1928_1951.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Test Bowlers : 1928 - 1950** </summary><br>
+  * **<details><summary> Test Bowlers : 1928 - 1950 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.5_1.0_0.01_ALL_3MEDALS_yearly_max_test_bowling_1928_1951.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Test Batsmen : 1951 - 2023** </summary><br>
+  * **<details><summary> Test Batsmen : 1951 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_test_batting_1951_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **Test Bowlers : 1951 - 2023** </summary><br>
+  * **<details><summary> Test Bowlers : 1951 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_test_bowling_1951_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **ODI Batsmen : 1982 - 2023** </summary><br>
+  * **<details><summary> ODI Batsmen : 1982 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_odi_batting_1982_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **ODI Bowlers : 1982 - 2023** </summary><br>
+  * **<details><summary> ODI Bowlers : 1982 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_odi_bowling_1982_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> **T20I Batsmen : 2009 - 2023** </summary><br>
+  * **<details><summary> T20I Batsmen : 2009 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> **T20I Bowlers : 2009 - 2023** </summary><br>
+  * **<details><summary> T20I Bowlers : 2009 - 2023 </summary><br>**
       <img src="images/dot/topplayers/ratios/0.7_1.0_0.01_ALL_3MEDALS_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
     </details>
 </details>
@@ -918,7 +918,7 @@ This figure shows graphs for the distributions of `YearThresholdCount` values an
 
 > There is a lot of data shown in the graphs in this figure, so please read ‘About this Figure’ below.
 
-<details><summary> **About this Figure** </summary><br>
+**<details><summary> About this Figure </summary><br>**
 
 This is an interval graph, sometimes also called a boxplot.
 * On the vertical axis (left scale) are the thresholds (on `MaxRatingRatio` values of players) at intervals of 0.01 each (as defined in Step 2 above).
@@ -941,24 +941,24 @@ This is an interval graph, sometimes also called a boxplot.
   * Similarly, if the black line also does not appear it means that all `YearThresholdCount` values were the same as the `AverageThresholdCount` value (blue cross) for all included years.
 </details>
 
-<details><summary> **View Figure 4.1** </summary><br>
+**<details><summary> View Figure 4.1 </summary><br>**
 
-  * <details><summary> **Test Batsmen: 1951-2023** </summary><br>
+  * **<details><summary> Test Batsmen: 1951-2023 </summary><br>**
       <img src="images/interval/topplayers/ratios/0.7_1.0_0.01_3MEDALS_yearly_max_test_batting_1951_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> **Test Bowlers: 1951-2023** </summary><br>
+  * **<details><summary> Test Bowlers: 1951-2023 </summary><br>**
       <img src="images/interval/topplayers/ratios/0.7_1.0_0.01_3MEDALS_yearly_max_test_bowling_1951_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> **ODI Batsmen: 1982-2023** </summary><br>
+  * **<details><summary> ODI Batsmen: 1982-2023 </summary><br>**
       <img src="images/interval/topplayers/ratios/0.7_1.0_0.01_3MEDALS_yearly_max_odi_batting_1982_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> **ODI Bowlers: 1982-2023** </summary><br>
+  * **<details><summary> ODI Bowlers: 1982-2023 </summary><br>**
       <img src="images/interval/topplayers/ratios/0.7_1.0_0.01_3MEDALS_yearly_max_odi_bowling_1982_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> **T20I Batsmen: 2009-2023** </summary><br>
+  * **<details><summary> T20I Batsmen: 2009-2023 </summary><br>**
       <img src="images/interval/topplayers/ratios/0.7_1.0_0.01_3MEDALS_yearly_max_t20_batting_2009_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> **T20I Bowlers: 2009-2023** </summary><br>
+  * **<details><summary> T20I Bowlers: 2009-2023 </summary><br>**
       <img src="images/interval/topplayers/ratios/0.7_1.0_0.01_3MEDALS_yearly_max_t20_bowling_2009_2024.png" width = 540 height = 540>
     </details>
 </details>
@@ -986,7 +986,7 @@ This is an interval graph, sometimes also called a boxplot.
 
 ### Test Cricket (Classic Era): 1928 - 1950
 
-<details><summary> **Show Top 10 Batsmen** </summary><br>
+**<details><summary> Show Top 10 Batsmen </summary><br>**
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1002,7 +1002,7 @@ This is an interval graph, sometimes also called a boxplot.
 | 10 | Bill Woodfull (AUS) | 1 | 3 | 4 |
 </details>
 
-<details><summary> **Show Top 10 Bowlers** </summary><br>
+**<details><summary> Show Top 10 Bowlers </summary><br>**
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1018,7 +1018,7 @@ This is an interval graph, sometimes also called a boxplot.
 | 10 |  Tich Freeman (ENG)  | 1 | 1 | 1 |
 </details>
 
-<details><summary> **Show Top 5 All-Rounders** </summary><br>
+**<details><summary> Show Top 5 All-Rounders </summary><br>**
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1036,7 +1036,7 @@ This is an interval graph, sometimes also called a boxplot.
 
 ### Test Cricket (Modern Era): 1951 - 2023
 
-<details><summary> **Greatest Test Batsmen** </summary><br>
+**<details><summary> Greatest Test Batsmen </summary><br>**
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1092,7 +1092,7 @@ This is an interval graph, sometimes also called a boxplot.
 | 50 |  Dudley Nourse (SA)  | 1 | 0 | 0 |
 </details>
 
-<details><summary> **Greatest Test Bowlers** </summary><br>
+**<details><summary> Greatest Test Bowlers </summary><br>**
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1137,7 +1137,7 @@ This is an interval graph, sometimes also called a boxplot.
 
 </details>
 
-<details><summary> **Greatest Test All-Rounders** </summary><br>
+**<details><summary> Greatest Test All-Rounders </summary><br>**
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1175,7 +1175,7 @@ This is an interval graph, sometimes also called a boxplot.
 
 ### One-Day Internationals: 1982 - 2023
 
-<details><summary> **Greatest ODI Batsmen** </summary><br>
+**<details><summary> Greatest ODI Batsmen </summary><br>**
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1206,7 +1206,7 @@ This is an interval graph, sometimes also called a boxplot.
 | 24 |  George Bailey (AUS) | 1 | 1 | 0 |
 </details>
 
-<details><summary> **Greatest ODI Bowlers** </summary><br>
+**<details><summary> Greatest ODI Bowlers </summary><br>**
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1247,7 +1247,7 @@ This is an interval graph, sometimes also called a boxplot.
 | 33 |  Mohammed Siraj (IND)  | 1 | 0 | 0 |
 </details>
 
-<details><summary> **Greatest ODI All-Rounders** </summary><br>
+**<details><summary> Greatest ODI All-Rounders </summary><br>**
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1275,7 +1275,7 @@ This is an interval graph, sometimes also called a boxplot.
 
 ### Twenty20 Internationals: 2009 - 2023
 
-<details><summary> **Greatest T20I Batsmen** </summary><br>
+**<details><summary> Greatest T20I Batsmen </summary><br>**
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1294,7 +1294,7 @@ This is an interval graph, sometimes also called a boxplot.
 | 13 |  Eoin Morgan (ENG) | 1 | 0 | 1 |
 </details>
 
-<details><summary> **Greatest T20I Bowlers** </summary><br>
+**<details><summary> Greatest T20I Bowlers </summary><br>**
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1317,7 +1317,7 @@ This is an interval graph, sometimes also called a boxplot.
 | 17 |  Ravi Bishnoi (IND)  | 1 | 0 | 0 |
 </details>
 
-<details><summary> **Greatest T20I All-Rounders** </summary><br>
+**<details><summary> Greatest T20I All-Rounders </summary><br>**
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1338,7 +1338,7 @@ This is an interval graph, sometimes also called a boxplot.
 
 ### Test Cricket (Modern Era): 1951 - 2023
 
-<details><summary> **Test Batsmen (Modern Era)** </summary><br>
+**<details><summary> Test Batsmen (Modern Era) </summary><br>**
 
 | Player | Silver | Bronze |
 | :-- | --: | --: |
@@ -1349,7 +1349,7 @@ This is an interval graph, sometimes also called a boxplot.
 |  Clive Lloyd (WI)  | 3 | 4 |
 </details>
 
-<details><summary> **Test Bowlers (Modern Era)** </summary><br>
+**<details><summary> Test Bowlers (Modern Era) </summary><br>**
 
 | Player | Silver | Bronze |
 | :-- | --: | --: |
@@ -1362,7 +1362,7 @@ This is an interval graph, sometimes also called a boxplot.
 | Graham McKenzie (AUS) | 5 | 1 |
 </details>
 
-<details><summary> **Test All-Rounders (Modern Era)** </summary><br>
+**<details><summary> Test All-Rounders (Modern Era) </summary><br>**
 
 | Player | Silver | Bronze |
 | :-- | --: | --: |
@@ -1375,7 +1375,7 @@ This is an interval graph, sometimes also called a boxplot.
 
 ### One-Day Internationals: 1982 - 2023
 
-<details><summary> **ODI Batsmen** </summary><br>
+**<details><summary> ODI Batsmen </summary><br>**
 
 | Player | Silver | Bronze |
 | :-- | --: | --: |
@@ -1386,7 +1386,7 @@ This is an interval graph, sometimes also called a boxplot.
 |  Allan Lamb (ENG)  | 4 | 5 |
 </details>
 
-<details><summary> **ODI Bowlers** </summary><br>
+**<details><summary> ODI Bowlers </summary><br>**
 
 | Player | Silver | Bronze |
 | :-- | --: | --: |
@@ -1397,7 +1397,7 @@ This is an interval graph, sometimes also called a boxplot.
 |  Shakib Al Hasan (BAN) | 2 | 7 |
 </details>
 
-<details><summary> **ODI All-Rounders** </summary><br>
+**<details><summary> ODI All-Rounders </summary><br>**
 
 | Player | Silver | Bronze |
 | :-- | --: | --: |
@@ -1410,7 +1410,7 @@ This is an interval graph, sometimes also called a boxplot.
 
 ### Twenty20 Internationals: 2009 - 2023
 
-<details><summary> **T20I Batsmen** </summary><br>
+**<details><summary> T20I Batsmen </summary><br>**
 
 | Player | Silver | Bronze |
 | :-- | --: | --: |
@@ -1421,7 +1421,7 @@ This is an interval graph, sometimes also called a boxplot.
 |  Colin Munro (NZ)  | 2 | 2 |
 </details>
 
-<details><summary> **T20I Bowlers** </summary><br>
+**<details><summary> T20I Bowlers </summary><br>**
 
 | Player | Silver | Bronze |
 | :-- | --: | --: |
