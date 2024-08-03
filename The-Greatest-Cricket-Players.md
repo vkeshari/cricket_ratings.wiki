@@ -1173,7 +1173,7 @@ This is an interval graph, sometimes also called a boxplot.
 | 29 |  Moeen Ali (ENG) | 1 | 4 | 2 |
 </details>
 
-### ODIs: 1982 - 2023
+### One-Day Internationals: 1982 - 2023
 
 <details><summary> Greatest ODI Batsmen </summary><br>
 
@@ -1273,7 +1273,7 @@ This is an interval graph, sometimes also called a boxplot.
 | 20 |  Greg Chappell (AUS) | 1 | 1 | 0 |
 </details>
 
-### T20Is: 2009 - 2023
+### Twenty20 Internationals: 2009 - 2023
 
 <details><summary> Greatest T20I Batsmen </summary><br>
 
@@ -1331,8 +1331,12 @@ This is an interval graph, sometimes also called a boxplot.
 | 7 | Hardik Pandya (IND) | 1 | 1 | 0 |
 </details>
 
-### Always the Best Man
-These players never had ratings outstanding enough for a Gold medal but they were awarded the most Silver medals.
+## Always the Best Man
+
+> [!NOTE]
+> These players never had ratings outstanding enough for a Gold medal but they were awarded the most Silver medals.
+
+### Test Cricket (Modern Era): 1951 - 2023
 
 <details><summary> Test Batsmen (Modern Era) </summary><br>
 
@@ -1369,6 +1373,8 @@ These players never had ratings outstanding enough for a Gold medal but they wer
 | Malcolm Marshall (WI)| 7 | 2 |
 </details>
 
+### One-Day Internationals: 1982 - 2023
+
 <details><summary> ODI Batsmen </summary><br>
 
 | Player | Silver | Bronze |
@@ -1401,6 +1407,8 @@ These players never had ratings outstanding enough for a Gold medal but they wer
 |  Ravindra Jadeja (IND) | 3 | 4 |
 |  Ravi Shastri (IND)  | 3 | 2 |
 </details>
+
+### Twenty20 Internationals: 2009 - 2023
 
 <details><summary> T20I Batsmen </summary><br>
 
