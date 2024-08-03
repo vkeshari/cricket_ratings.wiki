@@ -982,7 +982,9 @@ This is an interval graph, sometimes also called a boxplot.
 
 # Chapter 5: Results
 
-## Test Cricket (Classic Era): 1928 - 1950
+## Classic Era
+
+### Test Cricket (Classic Era): 1928 - 1950
 
 <details><summary> Show Top 10 Batsmen </summary><br>
 
@@ -1027,10 +1029,12 @@ This is an interval graph, sometimes also called a boxplot.
 | 5 | Frank Woolley (ENG) | 3 | 2 | 3 |
 </details>
 
+## Modern Era
+
 > [!NOTE]
 > All players with at least one Gold medal are shown below for each modern format.
 
-## Test Cricket (Modern Era): 1951 - 2023
+### Test Cricket (Modern Era): 1951 - 2023
 
 <details><summary> Greatest Test Batsmen </summary><br>
 
@@ -1169,7 +1173,7 @@ This is an interval graph, sometimes also called a boxplot.
 | 29 |  Moeen Ali (ENG) | 1 | 4 | 2 |
 </details>
 
-## ODIs: 1982 - 2023
+### ODIs: 1982 - 2023
 
 <details><summary> Greatest ODI Batsmen </summary><br>
 
@@ -1269,7 +1273,7 @@ This is an interval graph, sometimes also called a boxplot.
 | 20 |  Greg Chappell (AUS) | 1 | 1 | 0 |
 </details>
 
-## T20Is: 2009 - 2023
+### T20Is: 2009 - 2023
 
 <details><summary> Greatest T20I Batsmen </summary><br>
 
@@ -1327,7 +1331,7 @@ This is an interval graph, sometimes also called a boxplot.
 | 7 | Hardik Pandya (IND) | 1 | 1 | 0 |
 </details>
 
-## Always the Best Man
+### Always the Best Man
 These players never had ratings outstanding enough for a Gold medal but they were awarded the most Silver medals.
 
 <details><summary> Test Batsmen (Modern Era) </summary><br>
@@ -1339,7 +1343,6 @@ These players never had ratings outstanding enough for a Gold medal but they wer
 |  David Warner (AUS)  | 3 | 6 |
 |  Kevin Pietersen (ENG) | 3 | 5 |
 |  Clive Lloyd (WI)  | 3 | 4 |
-
 </details>
 
 <details><summary> Test Bowlers (Modern Era) </summary><br>
@@ -1353,7 +1356,6 @@ These players never had ratings outstanding enough for a Gold medal but they wer
 |  Keith Miller (AUS)  | 5 | 1 |
 | Peter Pollock (SA)  | 5 | 1 |
 | Graham McKenzie (AUS) | 5 | 1 |
-
 </details>
 
 <details><summary> Test All-Rounders (Modern Era) </summary><br>
@@ -1365,7 +1367,6 @@ These players never had ratings outstanding enough for a Gold medal but they wer
 | Vinoo Mankad (IND) | 8 | 0 |
 | Ray Lindwall (AUS) | 7 | 3 |
 | Malcolm Marshall (WI)| 7 | 2 |
-
 </details>
 
 <details><summary> ODI Batsmen </summary><br>
@@ -1377,7 +1378,6 @@ These players never had ratings outstanding enough for a Gold medal but they wer
 |  Mark Waugh (AUS)  | 5 | 5 |
 |  Mohammad Yousuf (PAK) | 5 | 1 |
 |  Allan Lamb (ENG)  | 4 | 5 |
-
 </details>
 
 <details><summary> ODI Bowlers </summary><br>
@@ -1389,7 +1389,6 @@ These players never had ratings outstanding enough for a Gold medal but they wer
 |  Dale Steyn (SA) | 3 | 3 |
 |  Ray Price (ZIM) | 3 | 0 |
 |  Shakib Al Hasan (BAN) | 2 | 7 |
-
 </details>
 
 <details><summary> ODI All-Rounders </summary><br>
@@ -1401,6 +1400,7 @@ These players never had ratings outstanding enough for a Gold medal but they wer
 |  Chris Harris (NZ) | 3 | 4 |
 |  Ravindra Jadeja (IND) | 3 | 4 |
 |  Ravi Shastri (IND)  | 3 | 2 |
+</details>
 
 <details><summary> T20I Batsmen </summary><br>
 
@@ -1411,7 +1411,6 @@ These players never had ratings outstanding enough for a Gold medal but they wer
 |  David Warner (AUS)  | 3 | 1 |
 |  Glenn Maxwell (AUS) | 2 | 3 |
 |  Colin Munro (NZ)  | 2 | 2 |
-
 </details>
 
 <details><summary> T20I Bowlers </summary><br>
@@ -1423,7 +1422,6 @@ These players never had ratings outstanding enough for a Gold medal but they wer
 |  Shahid Afridi (PAK) | 2 | 2 |
 |  Shadab Khan (PAK) | 2 | 2 |
 |  Ish Sodhi (NZ) | 1 | 3 |
-
 </details>
 
 <details><summary> T20I All-Rounders </summary><br>
@@ -1435,7 +1433,6 @@ These players never had ratings outstanding enough for a Gold medal but they wer
 | Angelo Mathews (SL)| 3 | 2 |
 | Chris Gayle (WI) | 2 | 5 |
 | JP Duminy (SA) | 2 | 4 |
-
 </details>
 
 
