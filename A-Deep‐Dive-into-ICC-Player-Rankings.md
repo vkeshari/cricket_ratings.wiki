@@ -66,7 +66,7 @@ We have a large dataset spanning 124 years. Let us trim it down to only the usef
 First, we remove those dates when there was no change in ratings per format, that is, no international matches were played in that format or the ratings weren’t updated on those days for other reasons. Table 0.1 below shows the total number of days remaining per decade in each format.
 
 ### Table 0.1
-<details><summary> View Table 0.1 </summary>
+<details><summary> **View Table 0.1** </summary>
 
 | Decade | Test Cricket | ODIs | T20Is |
 | --: | --: | --: | --: |
@@ -91,7 +91,7 @@ First, we remove those dates when there was no change in ratings per format, tha
 Next, we remove all players that have a rating of zero from each day’s ratings. Table 0.2 below contains a summary of how many total data points we are left with in our dataset for each format and type.
 
 ### Table 0.2
-<details><summary> View Table 0.2 </summary>
+<details><summary> **View Table 0.2** </summary>
 
 | Format | Type | Total Data Points |
 | :-- | :-- | --: |
@@ -122,7 +122,7 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
 
 ### Figure 0.1
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
   * On the horizontal axis (bottom scale) is time. There is one green bar for every year.
   * On the vertical axis (left scale) is the number of days when there was a change in ratings.
@@ -134,15 +134,15 @@ The data from Table 0.1 is shown in Figure 0.1 below, but instead of total days 
     > * No player retirements were reflected in ratings outside of days with concluded matches.
 </details>
 
-<details><summary> View Figure 0.1 </summary><br>
+<details><summary> **View Figure 0.1** </summary><br>
 
-  * <details><summary> Test Cricket </summary><br>
+  * <details><summary> **Test Cricket** </summary><br>
       <img src="images/bar/datapoints/test_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODIs </summary><br>
+  * <details><summary> **ODIs** </summary><br>
       <img src="images/bar/datapoints/odi_1975_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> T20Is </summary><br>
+  * <details><summary> **T20Is** </summary><br>
       <img src="images/bar/datapoints/t20_2007_2024.png" width = 540 height = 540>
     </details>
 </details>
@@ -183,7 +183,7 @@ How many players have had a 500+ rating throughout history? Take a look at Figur
 
 ### Figure 1.1
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 * On the horizontal axis (bottom scale) is time: starting in 1901 for Test cricket, in 1975 for ODIs and in 2007 for T20Is. Each scale ends on 2024-07-01. Data for every date in these time periods is plotted.
 * On the vertical axis (left scale) is the number of players that have a rating above a threshold on each date.
@@ -191,24 +191,24 @@ How many players have had a 500+ rating throughout history? Take a look at Figur
   * The red line at the bottom is the number of players with a rating of at least 500 on each date, or what the ICC describes as a “good, solid rating”. Solid red bars show the average number of players per decade for Test cricket and per 5 years for ODIs and T20Is.
 </details>
 
-<details><summary> View Figure 1.1 </summary><br>
+<details><summary> **View Figure 1.1** </summary><br>
 
-  * <details><summary> Test Batsmen </summary><br>
+  * <details><summary> **Test Batsmen** </summary><br>
       <img src="images/line/aboverating/1_500_decadal_test_batting_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> Test Bowlers </summary><br>
+  * <details><summary> **Test Bowlers** </summary><br>
       <img src="images/line/aboverating/1_500_decadal_test_bowling_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODI Batsmen </summary><br>
+  * <details><summary> **ODI Batsmen** </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_odi_batting_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODI Bowlers </summary><br>
+  * <details><summary> **ODI Bowlers** </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_odi_bowling_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> T20I Batsmen </summary><br>
+  * <details><summary> **T20I Batsmen** </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_t20_batting_2007_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> T20I Bowlers </summary><br>
+  * <details><summary> **T20I Bowlers** </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_t20_bowling_2007_2024.png" width = 960 height = 540>
     </details>
 </details>
@@ -252,31 +252,31 @@ How many players have had a rating above 750 throughout history? And how many ab
 
 ### Figure 1.2
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 These graphs are similar to those in figure 1.1, except for the rating thresholds of the lines.
 * The blue line at the top is the number of players with a rating of at least 750, or what ICC describes as “usually in the top 10”. Solid blue bars show the average number of players per decade for Test cricket and per 5 years for ODIs and T20Is.
 * The red line at the bottom is the number of players with a rating of at least 900, or what the ICC describes as a “supreme achievement”.
 </details>
 
-<details><summary> View Figure 1.2 </summary><br>
+<details><summary> **View Figure 1.2** </summary><br>
 
-  * <details><summary> Test Batsmen </summary><br>
+  * <details><summary> **Test Batsmen** </summary><br>
       <img src="images/line/aboverating/750_900_decadal_test_batting_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> Test Bowlers </summary><br>
+  * <details><summary> **Test Bowlers** </summary><br>
       <img src="images/line/aboverating/750_900_decadal_test_bowling_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODI Batsmen </summary><br>
+  * <details><summary> **ODI Batsmen** </summary><br>
       <img src="images/line/aboverating/750_900_fiveyearly_odi_batting_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODI Bowlers </summary><br>
+  * <details><summary> **ODI Bowlers** </summary><br>
       <img src="images/line/aboverating/750_900_fiveyearly_odi_bowling_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> T20I Batsmen </summary><br>
+  * <details><summary> **T20I Batsmen** </summary><br>
       <img src="images/line/aboverating/750_900_fiveyearly_t20_batting_2007_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> T20I Bowlers </summary><br>
+  * <details><summary> **T20I Bowlers** </summary><br>
       <img src="images/line/aboverating/750_900_fiveyearly_t20_bowling_2007_2024.png" width = 960 height = 540>
     </details>
 </details>
@@ -312,7 +312,7 @@ So what rating threshold actually makes a top 10 player? Or top 5? Or the top pl
 
 ### Figure 1.3
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 * Similar to figures 1.1 and 1.2, the horizontal axis (bottom scale) represents time.
 * The vertical axis (left scale) represents the player rating for whoever has the 1st, 5th and 10th ranks on each date.
@@ -323,24 +323,24 @@ So what rating threshold actually makes a top 10 player? Or top 5? Or the top pl
 * Average values are shown as bars for each line, per decade for Test cricket and per 5 years for ODIs and T20Is.
 </details>
 
-<details><summary> View Figure 1.3 </summary><br>
+<details><summary> **View Figure 1.3** </summary><br>
 
-  * <details><summary> Test Batsmen </summary><br>
+  * <details><summary> **Test Batsmen** </summary><br>
       <img src="images/line/comparison/1_5_10_test_batting_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> Test Bowlers </summary><br>
+  * <details><summary> **Test Bowlers** </summary><br>
       <img src="images/line/comparison/1_5_10_test_bowling_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODI Batsmen </summary><br>
+  * <details><summary> **ODI Batsmen** </summary><br>
       <img src="images/line/comparison/1_5_10_odi_batting_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODI Bowlers </summary><br>
+  * <details><summary> **ODI Bowlers** </summary><br>
       <img src="images/line/comparison/1_5_10_odi_bowling_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> T20I Batsmen </summary><br>
+  * <details><summary> **T20I Batsmen** </summary><br>
       <img src="images/line/comparison/1_5_10_t20_batting_2007_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> T20I Bowlers </summary><br>
+  * <details><summary> **T20I Bowlers** </summary><br>
       <img src="images/line/comparison/1_5_10_t20_bowling_2007_2024.png" width = 960 height = 540>
     </details>
 </details>
@@ -391,24 +391,24 @@ Take a look at figure 1.1 again. Only the blue line at the top this time.
 
 ### Figure 1.1 (revisited)
 
-<details><summary> View Figure 1.1 </summary><br>
+<details><summary> **View Figure 1.1** </summary><br>
 
-  * <details><summary> Test Batsmen </summary><br>
+  * <details><summary> **Test Batsmen** </summary><br>
       <img src="images/line/aboverating/1_500_decadal_test_batting_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> Test Bowlers </summary><br>
+  * <details><summary> **Test Bowlers** </summary><br>
       <img src="images/line/aboverating/1_500_decadal_test_bowling_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODI Batsmen </summary><br>
+  * <details><summary> **ODI Batsmen** </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_odi_batting_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODI Bowlers </summary><br>
+  * <details><summary> **ODI Bowlers** </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_odi_bowling_1975_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> T20I Batsmen </summary><br>
+  * <details><summary> **T20I Batsmen** </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_t20_batting_2007_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> T20I Bowlers </summary><br>
+  * <details><summary> **T20I Bowlers** </summary><br>
       <img src="images/line/aboverating/1_500_fiveyearly_t20_bowling_2007_2024.png" width = 960 height = 540>
     </details>
 </details>
@@ -441,7 +441,7 @@ Figure 2.1 shows rating distributions of all 80 batsmen and 44 bowlers in test c
 
 ### Figure 2.1
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This is a histogram.
 * On the horizontal axis (bottom scale) are ratings, grouped into intervals of 100 each from left to right.
@@ -460,12 +460,12 @@ This is a histogram.
 > We’ll be seeing a lot more histograms so make yourself familiar with it.
 </details>
 
-<details><summary> View Figure 2.1 </summary><br>
+<details><summary> **View Figure 2.1** </summary><br>
 
-  * <details><summary> Test Batsmen: 1930-01-01 </summary><br>
+  * <details><summary> **Test Batsmen: 1930-01-01** </summary><br>
       <img src="images/hist/singleday/0_1000_100_3STATS_test_batting_1930_1.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1930-01-01 </summary><br>
+  * <details><summary> **Test Bowlers: 1930-01-01** </summary><br>
       <img src="images/hist/singleday/0_1000_100_3STATS_test_bowling_1930_1.png" width = 540 height = 540>
     </details>
 </details>
@@ -484,7 +484,7 @@ Take a look at figure 2.2 below.
 
 ### Figure 2.2
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This is the same histogram as figure 2.1, with the following changes:
 * Percentiles are now plotted at increments of 10.
@@ -501,12 +501,12 @@ This is the same histogram as figure 2.1, with the following changes:
   > Excess Kurtosis is a measure of outliers. We have plotted it here for informational purposes only and won't be discussing it until chapter 6.
 </details>
 
-<details><summary> View Figure 2.2 </summary><br>
+<details><summary> **View Figure 2.2** </summary><br>
 
-  * <details><summary> Test Batsmen: 1930s </summary><br>
+  * <details><summary> **Test Batsmen: 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_100_decadal_avg_test_batting_1930.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1930s </summary><br>
+  * <details><summary> **Test Bowlers: 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
     </details>
 </details>
@@ -535,7 +535,7 @@ Figure 2.3 below shows the distribution for bowlers during the four decades betw
 
 ### Figure 2.3
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 * These graphs are similar to figure 2.2 but for bowlers only.
 * The aggregated periods are the 1930s, 1950s, 1960s, 1970s and 1980s.
@@ -543,21 +543,21 @@ Figure 2.3 below shows the distribution for bowlers during the four decades betw
 > Note that even though the actual total number of bowlers went up during these decades as more countries started playing test cricket, each of our graphs is still normalised to 100 players similar to figure 2.2, so they can be compared to each other without making adjustments for total player count.
 </details>
 
-<details><summary> View Figure 2.3 </summary><br>
+<details><summary> **View Figure 2.3** </summary><br>
 
-  * <details><summary> Test Bowlers: 1930s </summary><br>
+  * <details><summary> **Test Bowlers: 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1950s </summary><br>
+  * <details><summary> **Test Bowlers: 1950s** </summary><br>
       <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1950.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1960s </summary><br>
+  * <details><summary> **Test Bowlers: 1960s** </summary><br>
       <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1960.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1970s </summary><br>
+  * <details><summary> **Test Bowlers: 1970s** </summary><br>
       <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1970.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1980s </summary><br>
+  * <details><summary> **Test Bowlers: 1980s** </summary><br>
       <img src="images/hist/distagg/0_1000_100_decadal_avg_test_bowling_1980.png" width = 540 height = 540>
     </details>
 </details>
@@ -585,7 +585,7 @@ Figure 2.4 below shows the distribution of various percentiles on yearly average
 
 ### Figure 2.4
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This is a new kind of histogram.
 * There are 3 histograms in this chart: One each for 50th, 75th and 90th percentiles in blue, red and yellow colours respectively.
@@ -598,9 +598,9 @@ This is a new kind of histogram.
   > Note though that they didn’t appear in this interval in the same year. These 5 occurences were each in some distinct year during the 40 year period.
 </details>
 
-<details><summary> View Figure 2.4 </summary><br>
+<details><summary> **View Figure 2.4** </summary><br>
 
-  * <details><summary> Test Bowlers: 1952-1992 </summary><br>
+  * <details><summary> **Test Bowlers: 1952-1992** </summary><br>
       <img src="images/hist/percentiles/0_1000_50_1std_3Ps_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
     </details>
 </details>
@@ -629,7 +629,7 @@ Take a look at figure 2.5 below. It aggregates the averages from all years into 
 > [!IMPORTANT]
 > There is a lot going on in this figure, so please read ‘About this Figure’ below.
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This is an interval graph, sometimes also called a boxplot.
 * The rating intervals from the horizontal axis (bottom scale) in previous graphs have now moved to the vertical axis (left scale). Ratings thresholds between 0 and 1000 are shown in steps of 50.
@@ -655,9 +655,9 @@ This is an interval graph, sometimes also called a boxplot.
     > This can be seen at rating threshold 0 in the lower right corner, as the percentage of players above rating threshold 0 is always 100% (by definition) in every year.
 </details>
 
-<details><summary> View Figure 2.5 </summary><br>
+<details><summary> **View Figure 2.5** </summary><br>
 
-  * <details><summary> Test Bowlers: 1952-1992 </summary><br>
+  * <details><summary> **Test Bowlers: 1952-1992** </summary><br>
       <img src="images/interval/avgratings/0_1000_50_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
     </details>
 </details>
@@ -717,7 +717,7 @@ Figure 3.1 below shows animated graphs of the distribution of yearly averaged ra
 
 ### Figure 3.1
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This is the same histogram that we saw in figures 2.2 and 2.3, with the following differences:
 * Each animated graph shows the average distribution of ratings by year, instead of by decade.
@@ -737,24 +737,24 @@ This is the same histogram that we saw in figures 2.2 and 2.3, with the followin
 > Note that we are still looking at averages over all days of a year in each graph, and the player counts are normalised to 100 as usual.
 </details>
 
-<details><summary> Show Figure 3.1 </summary><br>
+<details><summary> **Show Figure 3.1** </summary><br>
 
-  * <details><summary> Test Batsmen: 1952-2023 </summary><br>
+  * <details><summary> **Test Batsmen: 1952-2023** </summary><br>
       <img src="images/hist/distagg/ANIMATE_500_1000_50_PF_yearly_avg_test_batting_1952_2023.gif" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1952-2023 </summary><br>
+  * <details><summary> **Test Bowlers: 1952-2023** </summary><br>
       <img src="images/hist/distagg/ANIMATE_500_1000_50_PF_yearly_avg_test_bowling_1952_2023.gif" width = 540 height = 540>
     </details>
-  * <details><summary> ODI Batsmen: 1983-2023 </summary><br>
+  * <details><summary> **ODI Batsmen: 1983-2023** </summary><br>
       <img src="images/hist/distagg/ANIMATE_500_1000_50_PF_yearly_avg_odi_batting_1983_2023.gif" width = 540 height = 540>
     </details>
-  * <details><summary> ODI Bowlers: 1983-2023 </summary><br>
+  * <details><summary> **ODI Bowlers: 1983-2023** </summary><br>
       <img src="images/hist/distagg/ANIMATE_500_1000_50_PF_yearly_avg_odi_bowling_1983_2023.gif" width = 540 height = 540>
     </details>
-  * <details><summary> T20I Batsmen: 2011-2024 </summary><br>
+  * <details><summary> **T20I Batsmen: 2011-2024** </summary><br>
       <img src="images/hist/distagg/ANIMATE_500_1000_50_PF_yearly_avg_t20_batting_2011_2024.gif" width = 540 height = 540>
     </details>
-  * <details><summary> T20I Bowlers: 2011-2024 </summary><br>
+  * <details><summary> **T20I Bowlers: 2011-2024** </summary><br>
       <img src="images/hist/distagg/ANIMATE_500_1000_50_PF_yearly_avg_t20_bowling_2011_2024.gif" width = 540 height = 540>
     </details>
 </details>
@@ -780,7 +780,7 @@ Figure 3.2 below shows the same data as figure 3.1 above but aggregates the aver
 
 ### Figure 3.2
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This is the same type of interval graph as figure 2.5, with the following differences:
 * The vertical axis (left scale) now has Rating thresholds between 500 and 1000 in increments of 20.
@@ -794,24 +794,24 @@ This is the same type of interval graph as figure 2.5, with the following differ
 > Note: Data from the year 2020 has been excluded from this graph.
 </details>
 
-<details><summary> Show Figure 3.2 </summary><br>
+<details><summary> **Show Figure 3.2** </summary><br>
 
-  * <details><summary> Test Batsmen: 1952-2023 </summary><br>
+  * <details><summary> **Test Batsmen: 1952-2023** </summary><br>
       <img src="images/interval/avgratings/500_1000_20_yearly_avg_test_batting_1952_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowling: 1952-2023 </summary><br>
+  * <details><summary> **Test Bowling: 1952-2023** </summary><br>
       <img src="images/interval/avgratings/500_1000_20_yearly_avg_test_bowling_1952_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> ODI Batsmen: 1983-2023 </summary><br>
+  * <details><summary> **ODI Batsmen: 1983-2023** </summary><br>
       <img src="images/interval/avgratings/500_1000_20_yearly_avg_odi_batting_1983_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> ODI Bowling: 1983-2023 </summary><br>
+  * <details><summary> **ODI Bowling: 1983-2023** </summary><br>
       <img src="images/interval/avgratings/500_1000_20_yearly_avg_odi_bowling_1983_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> T20I Batsmen: 2011-2024 </summary><br>
+  * <details><summary> **T20I Batsmen: 2011-2024** </summary><br>
       <img src="images/interval/avgratings/500_1000_20_yearly_avg_t20_batting_2011_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> T20I Bowling: 2011-2024 </summary><br>
+  * <details><summary> **T20I Bowling: 2011-2024** </summary><br>
       <img src="images/interval/avgratings/500_1000_20_yearly_avg_t20_bowling_2011_2024.png" width = 540 height = 540>
     </details>
 </details>
@@ -900,7 +900,7 @@ Figure 4.1 shows ratings over the first 3 years of some famous players’ career
 
 ### Figure 4.1
 
-<details><summary> Players Shown </summary><br>
+<details><summary> **Players Shown** </summary><br>
 
   | Format & Type | 3-Year Period | New Player(s) | Established Top Player(s) |
   | :--- | ---: | :--- | :--- |
@@ -912,31 +912,31 @@ Figure 4.1 shows ratings over the first 3 years of some famous players’ career
   | T20I Bowling | 2016 - 2019 | Rashid Khan (AFG) <br> Jasprit Bumrah (IND)| Imran Tahir (SA) |
 </details>
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This is a line chart that shows day-by-day ratings over time, similar to the figures from Chapter 1, with the following changes:
 * The time span is limited to the first three calendar years after the debut of new player(s).
 * Players are colour-coded by country.
 </details>
 
-<details><summary> Show Figure 4.1 </summary><br>
+<details><summary> **Show Figure 4.1** </summary><br>
 
-  * <details><summary> Test Batsmen: 1929-1932 </summary><br>
+  * <details><summary> **Test Batsmen: 1929-1932** </summary><br>
       <img src="images/line/comparison/AUSBradman_ENGHobbs_ENGSutcliffe_test_batting_1929_1932.png" width = 960 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1992-1995 </summary><br>
+  * <details><summary> **Test Bowlers: 1992-1995** </summary><br>
       <img src="images/line/comparison/AUSWarne_WIAmbrose_PAKYounis_test_bowling_1992_1995.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODI Batsmen: 2005-2008 </summary><br>
+  * <details><summary> **ODI Batsmen: 2005-2008** </summary><br>
       <img src="images/line/comparison/AUSPonting_INDDhoni_ENGPietersen_odi_batting_2005_2008.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODI Bowlers: 1996-1999 </summary><br>
+  * <details><summary> **ODI Bowlers: 1996-1999** </summary><br>
       <img src="images/line/comparison/SAPollock_PAKAkram_SLVaas_odi_bowling_1996_1999.png" width = 960 height = 540>
     </details>
-  * <details><summary> T20I Batsmen: 2021-2024 </summary><br>
+  * <details><summary> **T20I Batsmen: 2021-2024** </summary><br>
       <img src="images/line/comparison/INDYadav_PAKAzam_SAMarkram_t20_batting_2021_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> T20I Bowlers: 2016-2019 </summary><br>
+  * <details><summary> **T20I Bowlers: 2016-2019** </summary><br>
       <img src="images/line/comparison/AFGKhan_INDBumrah_SATahir_t20_bowling_2016_2019.png" width = 960 height = 540>
     </details>
 </details>
@@ -986,7 +986,7 @@ Let us now look at some examples of these rating drops. Figure 4.2 shows ratings
 
 ### Figure 4.2
 
-<details><summary> Players Shown </summary><br>
+<details><summary> **Players Shown** </summary><br>
   
   | Format + Type | Period | Players | Event |
   | :--- | ---: | :--- | :--- |
@@ -995,20 +995,20 @@ Let us now look at some examples of these rating drops. Figure 4.2 shows ratings
   | T20I Batting | Jul 2021 <br>- Jul 2024 | Virat Kohli (IND) <br> Rohit Sharma (IND) <br> Rishabh Pant (IND) | Pant was injured Jan 2023 - Jun 2024,<br> Kohli and Sharma were rested for all of 2023 |
 </details>
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This graph shows player ratings over time similar to figure 4.1, but players are not colour-coded by country.
 </details>
 
-<details><summary> Show Figure 4.2 </summary><br>
+<details><summary> **Show Figure 4.2** </summary><br>
 
-  * <details><summary> Test Batsmen: 2018-2019 </summary><br>
+  * <details><summary> **Test Batsmen: 2018-2019** </summary><br>
       <img src="images/line/comparison/AUSWarner_AUSSmith_test_batting_2018_2019.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODI Batsmen: 2005-2008 </summary><br>
+  * <details><summary> **ODI Batsmen: 2005-2008** </summary><br>
       <img src="images/line/comparison/INDTendulkar_INDDravid_INDGanguly_odi_batting_2005_2008.png" width = 960 height = 540>
     </details>
-  * <details><summary> T20I Batsmen: 2021-2024 </summary><br>
+  * <details><summary> **T20I Batsmen: 2021-2024** </summary><br>
       <img src="images/line/comparison/INDKohli_INDSharma_INDPant_t20_batting_2021_2024.png" width = 960 height = 540>
     </details>
 </details>
@@ -1048,7 +1048,7 @@ Let us now see how all single-day changes in ratings are distributed. Take a loo
 
 ### Figure 4.3
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This is a histogram, similar to the ones we saw in sections 2 and 3.
 * On the horizontal axis (bottom scale) is the single-day change in ratings: Gains are positive and drops are negative. The scale starts at -100 and goes up to 100, with intervals of size 5 each.
@@ -1060,24 +1060,24 @@ This is a histogram, similar to the ones we saw in sections 2 and 3.
 >  Note that if ratings do not change for a player on a day (zero gain or drop), we do not include it here.
 </details>
 
-<details><summary> Show Figure 4.3 </summary><br>
+<details><summary> **Show Figure 4.3** </summary><br>
 
-  * <details><summary> Test Batsmen </summary><br>
+  * <details><summary> **Test Batsmen** </summary><br>
       <img src="images/bar/singledaychange/test_batting_1901_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers </summary><br>
+  * <details><summary> **Test Bowlers** </summary><br>
       <img src="images/bar/singledaychange/test_bowling_1901_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> ODI Batsmen </summary><br>
+  * <details><summary> **ODI Batsmen** </summary><br>
       <img src="images/bar/singledaychange/odi_batting_1975_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> ODI Bowlers </summary><br>
+  * <details><summary> **ODI Bowlers** </summary><br>
       <img src="images/bar/singledaychange/odi_bowling_1975_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> T20I Batsmen </summary><br>
+  * <details><summary> **T20I Batsmen** </summary><br>
       <img src="images/bar/singledaychange/t20_batting_2007_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> T20I Bowlers </summary><br>
+  * <details><summary> **T20I Bowlers** </summary><br>
       <img src="images/bar/singledaychange/t20_bowling_2007_2024.png" width = 540 height = 540>
     </details>
 </details>
@@ -1102,7 +1102,7 @@ Let us now look at single-day rating changes again, but this time as a percentag
 
 ### Figure 4.4
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This is a similar histogram as above, with the following changes:
 * The horizontal axis (bottom scale) now shows intervals of single-day percent changes in rating instead of absolute changes.
@@ -1111,24 +1111,24 @@ This is a similar histogram as above, with the following changes:
   * This time, up to 10% single-day gains and drops are shown on the graph. Total counts of 10%+ single-day gains and drops are mentioned in the upper right corner, along with those for 5%+ single-day gains and drops for comparison.
 </details>
 
-<details><summary> Show Figure 4.4 </summary><br>
+<details><summary> **Show Figure 4.4** </summary><br>
 
-  * <details><summary> Test Batsmen </summary><br>
+  * <details><summary> **Test Batsmen** </summary><br>
       <img src="images/bar/singledaychange/PCT_test_batting_1901_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers </summary><br>
+  * <details><summary> **Test Bowlers** </summary><br>
       <img src="images/bar/singledaychange/PCT_test_bowling_1901_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> ODI Batsmen </summary><br>
+  * <details><summary> **ODI Batsmen** </summary><br>
       <img src="images/bar/singledaychange/PCT_odi_batting_1975_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> ODI Bowlers </summary><br>
+  * <details><summary> **ODI Bowlers** </summary><br>
       <img src="images/bar/singledaychange/PCT_odi_bowling_1975_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> T20I Batsmen </summary><br>
+  * <details><summary> **T20I Batsmen** </summary><br>
       <img src="images/bar/singledaychange/PCT_t20_batting_2007_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> T20I Bowlers </summary><br>
+  * <details><summary> **T20I Bowlers** </summary><br>
       <img src="images/bar/singledaychange/PCT_t20_bowling_2007_2024.png" width = 540 height = 540>
     </details>
 </details>
@@ -1156,7 +1156,7 @@ To fully unravel the mystery of rating point gains and drops, we will now plot t
 
 ### Figure 4.5
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This is a heatmap. It shows the same data as figure 4.4, but split into years.
 * The horizontal axis (bottom scale) shows years.
@@ -1169,24 +1169,24 @@ This is a heatmap. It shows the same data as figure 4.4, but split into years.
     > A logarithmic scale helps identify variations at lower interval frequencies.
 </details>
 
-<details><summary> Show Figure 4.5 </summary><br>
+<details><summary> **Show Figure 4.5** </summary><br>
 
-  * <details><summary> Test Batsmen </summary><br>
+  * <details><summary> **Test Batsmen** </summary><br>
       <img src="images/heatmap/singledaychange/PCT_LOG_test_batting_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> Test Bowlers </summary><br>
+  * <details><summary> **Test Bowlers** </summary><br>
       <img src="images/heatmap/singledaychange/PCT_LOG_test_bowling_1901_2024.png" width = 960 height = 540>
     </details>
-  * <details><summary> ODI Batsmen </summary><br>
+  * <details><summary> **ODI Batsmen** </summary><br>
       <img src="images/heatmap/singledaychange/PCT_LOG_odi_batting_1975_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> ODI Bowlers </summary><br>
+  * <details><summary> **ODI Bowlers** </summary><br>
       <img src="images/heatmap/singledaychange/PCT_LOG_odi_bowling_1975_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> T20I Batsmen </summary><br>
+  * <details><summary> **T20I Batsmen** </summary><br>
       <img src="images/heatmap/singledaychange/PCT_LOG_t20_batting_2007_2024.png" width = 540 height = 540>
     </details>
-  * <details><summary> T20I Bowlers </summary><br>
+  * <details><summary> **T20I Bowlers** </summary><br>
       <img src="images/heatmap/singledaychange/PCT_LOG_t20_bowling_2007_2024.png" width = 540 height = 540>
     </details>
 </details>
@@ -1228,7 +1228,7 @@ Table 4.1 below shows a summary of all single-day gains and drops in all formats
 
 ### Table 4.1
 
-<details><summary> Show Table 4.1 </summary><br>
+<details><summary> **Show Table 4.1** </summary><br>
 
 | Format | Type | Change | No. of <br> Changes | Average <br> Change | Median <br> Change | Total <br> Change |
 | :-- | :-- | :-- | --: | --: | --: | --: |
@@ -1274,7 +1274,7 @@ Table 4.2 below shows the same single-day change data as in Table 4.1, but for l
 
 ### Table 4.2
 
-<details><summary> Show Table 4.2 </summary><br>
+<details><summary> **Show Table 4.2** </summary><br>
 
 | Format | Type | Change | No. of <br> Changes | Average <br> Change | Median <br> Change | Total <br> Change |
 | :-- | :-- | :-- | --: | --: | --: | --: |
@@ -1332,7 +1332,7 @@ Test All-rounder ratings from the 1930s are shown in figure 5.1 below.
 
 ### Figure 5.1
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This is the same graph that we saw in figure 2.2: It shows the average distribution of batting and bowling ratings during the 1930s. We also plot the 50th, 75th and 90th percentiles as usual.
 
@@ -1342,15 +1342,15 @@ We make the following changes:
   > The intervals are 0-50, 51-100, 101-150, … 951-1000.
 </details>
 
-<details><summary> Show Figure 5.1 </summary><br>
+<details><summary> **Show Figure 5.1** </summary><br>
 
-  * <details><summary> Test Batsmen: 1930s </summary><br>
+  * <details><summary> **Test Batsmen: 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_50_decadal_avg_test_batting_1930.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1930s </summary><br>
+  * <details><summary> **Test Bowlers: 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_50_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test All-Rounders: 1930s </summary><br>
+  * <details><summary> **Test All-Rounders: 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_50_decadal_avg_test_allrounder_1930.png" width = 540 height = 540>
     </details>
 </details>
@@ -1384,7 +1384,7 @@ Table 5.1 below shows some combinations of batting and bowling ratings and the r
 
 ### Table 5.1
 
-<details><summary> Show Table 5.1 </summary><br>
+<details><summary> **Show Table 5.1** </summary><br>
 
 | Batting Rating | Bowling Rating | All-Rounder Rating |
 | ---: | ---: | ---: |
@@ -1430,7 +1430,7 @@ Here is table 5.2 with a few all-rounder ratings according to the original and n
 
 ### Table 5.2
 
-<details><summary> Show Table 5.2 </summary><br>
+<details><summary> **Show Table 5.2** </summary><br>
 
 | Batting Rating | Bowling Rating | All-Rounder Rating <br> (classic) | All-Rounder Rating <br> (average) |
 | ---: | ---: | ---: | ---: |
@@ -1463,7 +1463,7 @@ Table 5.3 below shows the results of the same combinations of batting and bowlin
 
 ### Table 5.3
 
-<details><summary> Show Table 5.3 </summary><br>
+<details><summary> **Show Table 5.3** </summary><br>
 
 | Batting Rating | Bowling Rating | All-Rounder Rating <br> (classic) | All-Rounder Rating <br> (average) | All-Rounder Rating <br> (GM) |
 | ---: | ---: | ---: | ---: | ---: |
@@ -1483,7 +1483,7 @@ Let us now look at how the original and new formulae compare. Figure 5.2 below s
 
 ### Figure 5.2
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This is a heatmap, similar to the one we saw in figure 4.4, but a much simpler one.
 * On the horizontal axis (bottom scale) are batting ratings from 0 - 1000. There are no intervals or counts, just all possible values for ratings.
@@ -1493,12 +1493,12 @@ This is a heatmap, similar to the one we saw in figure 4.4, but a much simpler o
 * Finally, contour lines in white are drawn along the combinations of batting and bowling ratings that produce all-rounder ratings of 100, 200, 300, … , 900 respectively.
 </details>
 
-<details><summary> Show Figure 5.2 </summary><br>
+<details><summary> **Show Figure 5.2** </summary><br>
 
-  * <details><summary> All-Rounder Ratings (classic formula) </summary><br>
+  * <details><summary> **All-Rounder Ratings (classic formula)** </summary><br>
       <img src="images/heatmap/allrounder/classic.png" width = 540 height = 540>
     </details>
-  * <details><summary> All-Rounder Ratings (GM formula) </summary><br>
+  * <details><summary> **All-Rounder Ratings (GM formula)** </summary><br>
       <img src="images/heatmap/allrounder/geometric.png" width = 540 height = 540>
     </details>
 </details>
@@ -1534,22 +1534,22 @@ In summary, the GM formula produces all-rounder ratings that are more spread out
 Let us now look at the distributions for test cricket in the 1930s just like in figure 5.1, but also include all-rounders’ ratings with our recommended GM formula. Take a look at figure 5.3 below.
 
 ### Figure 5.3
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 These are the same graphs as in figure 5.1, but with two graphs for all-rounders. The third graph uses the classic formula for all-rounder ratings, and the fourth one uses the GM formula.
 </details>
 
-<details><summary> Show Figure 5.3 </summary>
+<details><summary> **Show Figure 5.3** </summary>
 
-  * <details><summary> Test Batsmen: 1930s </summary><br>
+  * <details><summary> **Test Batsmen: 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_50_decadal_avg_test_batting_1930.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1930s </summary><br>
+  * <details><summary> **Test Bowlers: 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_50_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test All-Rounders (classic): 1930s </summary><br>
+  * <details><summary> **Test All-Rounders (classic): 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_50_decadal_avg_test_allrounder_1930.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test All-Rounders (GM): 1930s </summary><br>
+  * <details><summary> **Test All-Rounders (GM): 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_50_decadal_avg_test_allrounderGEOM_1930.png" width = 540 height = 540>
     </details>
 </details>
@@ -1573,7 +1573,7 @@ Finally, since we have defined a new rating formula for all-rounders, we list th
 ### Table 5.4
 The Best-Ever Test All-Rounders
 
-<details><summary> Show Table 5.4 </summary><br>
+<details><summary> **Show Table 5.4** </summary><br>
 
 | Rank | Test Player | Best Rating | Date |
 | ---: | :--- | ---: | ---: |
@@ -1594,7 +1594,7 @@ The Best-Ever Test All-Rounders
 ### Table 5.5
 The Best-Ever ODI All-Rounders
 
-<details><summary> Show Table 5.5 </summary><br>
+<details><summary> **Show Table 5.5** </summary><br>
 
 | Rank | Test Player | Best Rating | Date |
 | ---: | :--- | ---: | ---: |
@@ -1615,7 +1615,7 @@ The Best-Ever ODI All-Rounders
 ### Table 5.6
 The Best-Ever T20I All-Rounders
 
-<details><summary> Show Table 5.6 </summary><br>
+<details><summary> **Show Table 5.6** </summary><br>
 
 | Rank | Test Player | Best Rating | Date |
 | ---: | :--- | ---: | ---: |
@@ -1657,30 +1657,30 @@ Figure 6.1 below shows distributions of batting, bowling and allrounder(GM) rati
 
 ### Figure 6.1
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 Each of batting, bowling and allrounder(GM) graphs are accompanied by the result of applying a YJ transformation and scaling the result to mean: 500 and std: 200
   > Note that the interval size for all graphs is 50, so the intervals are 1-50, 51-100, … , 951-1000.
 </details>
 
-<details><summary> Show Figure 6.1 </summary><br>
+<details><summary> **Show Figure 6.1** </summary><br>
 
-  * <details><summary> Test Batsmen: 1930s </summary><br>
+  * <details><summary> **Test Batsmen: 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_50_decadal_avg_test_batting_1930.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Batsmen: 1930s (Rescaled) </summary><br>
+  * <details><summary> **Test Batsmen: 1930s (Rescaled)** </summary><br>
       <img src="images/hist/distagg/0_1000_50_RESC_decadal_avg_test_batting_1930.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1930s </summary><br>
+  * <details><summary> **Test Bowlers: 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_50_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1930s (Rescaled) </summary><br>
+  * <details><summary> **Test Bowlers: 1930s (Rescaled)** </summary><br>
       <img src="images/hist/distagg/0_1000_50_RESC_decadal_avg_test_bowling_1930.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test All-Rounders (GM): 1930s </summary><br>
+  * <details><summary> **Test All-Rounders (GM): 1930s** </summary><br>
       <img src="images/hist/distagg/0_1000_50_decadal_avg_test_allrounderGEOM_1930.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test All-Rounders (GM): 1930s (Rescaled)</summary><br>
+  * <details><summary> **Test All-Rounders (GM): 1930s (Rescaled)</summary><br>
       <img src="images/hist/distagg/0_1000_50_RESC_decadal_avg_test_allrounderGEOM_1930.png" width = 540 height = 540>
     </details>
 </details>
@@ -1710,16 +1710,16 @@ Take a look at figure 6.2 below.
 
 ### Figure 6.2
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 These animated graphs show yearly average rating distributions for Test bowlers in the time period 1952-1992. Both the original distribution and its rescaled normal version is shown. The rating intervals are 50 wide each.
 </details>
 
-<details><summary> Show Figure 6.2 </summary><br>
+<details><summary> **Show Figure 6.2** </summary><br>
 
-  * <details><summary> Test Bowlers: 1952-1992 </summary><br>
+  * <details><summary> **Test Bowlers: 1952-1992** </summary><br>
       <img src="images/hist/distagg/ANIMATE_0_1000_50_yearly_avg_test_bowling_1952_1991.gif" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1952-1992 (Rescaled) </summary><br>
+  * <details><summary> **Test Bowlers: 1952-1992 (Rescaled)** </summary><br>
       <img src="images/hist/distagg/ANIMATE_0_1000_50_RESC_yearly_avg_test_bowling_1952_1991.gif" width = 540 height = 540>
     </details>
 </details>
@@ -1753,7 +1753,7 @@ Take a look at figure 6.3 below.
 
 ### Figure 6.3
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 This graph is similar to figure 2.4, except that we include three versions of the graph.
 * The first graph shows the distribution of percentiles on the original yearly average rating distributions during 1952-1992.
@@ -1764,15 +1764,15 @@ This graph is similar to figure 2.4, except that we include three versions of th
     > Intervals are 1-20, 21-40, 41-60, ... 981-1000.
 </details>
 
-<details><summary> Show Figure 6.3 </summary><br>
+<details><summary> **Show Figure 6.3** </summary><br>
 
-  * <details><summary> Test Bowlers: 1952-1992 </summary><br>
+  * <details><summary> **Test Bowlers: 1952-1992** </summary><br>
       <img src="images/hist/percentiles/0_1000_50_1std_3Ps_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1952-1992 (Rescaled) </summary><br>
+  * <details><summary> **Test Bowlers: 1952-1992 (Rescaled)** </summary><br>
       <img src="images/hist/percentiles/0_1000_50_1std_3Ps_RESC_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1952-1992 (Rescaled) (More Percentiles) </summary><br>
+  * <details><summary> **Test Bowlers: 1952-1992 (Rescaled) (More Percentiles)** </summary><br>
       <img src="images/hist/percentiles/0_1000_20_1std_6Ps_RESC_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
     </details>
 </details>
@@ -1807,7 +1807,7 @@ Figure 6.4 below shows three graphs, one each for the regular and rescaled norma
 
 ### Figure 6.4
 
-<details><summary> About this Figure </summary><br>
+<details><summary> **About this Figure** </summary><br>
 
 * The first graph is the same interval graph as figure 2.5.
 * The second graph has all the same parameters but with the underlying distribution rescaled to a normal distribution like in figure 6.2 above.
@@ -1815,15 +1815,15 @@ Figure 6.4 below shows three graphs, one each for the regular and rescaled norma
 * The statistics represented by various intervals in all three graphs are the same as in earlier sections, and are also shown in the legend on the upper right.
 </details>
 
-<details><summary> Show Figure 6.4 </summary><br>
+<details><summary> **Show Figure 6.4** </summary><br>
 
-  * <details><summary> Test Bowlers: 1952-1992 </summary><br>
+  * <details><summary> **Test Bowlers: 1952-1992** </summary><br>
       <img src="images/interval/avgratings/0_1000_50_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1952-1992 (Rescaled) </summary><br>
+  * <details><summary> **Test Bowlers: 1952-1992 (Rescaled)** </summary><br>
       <img src="images/interval/avgratings/0_1000_50_RESC_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
     </details>
-  * <details><summary> Test Bowlers: 1952-1992 (Rescaled)(Zoomed) </summary><br>
+  * <details><summary> **Test Bowlers: 1952-1992 (Rescaled)(Zoomed)** </summary><br>
       <img src="images/interval/avgratings/0_1000_20_TRIM500_RESC_yearly_avg_test_bowling_1952_1992.png" width = 540 height = 540>
     </details>
 </details>
