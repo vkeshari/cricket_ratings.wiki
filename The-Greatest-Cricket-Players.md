@@ -1432,7 +1432,7 @@ This is an interval graph, sometimes also called a boxplot.
 |  Ish Sodhi (NZ) | 1 | 3 |
 </details>
 
-<details><summary> **T20I All-Rounders** </summary><br>
+**<details><summary> T20I All-Rounders </summary><br>**
 
 | Player | Silver | Bronze |
 | :-- | --: | --: |
