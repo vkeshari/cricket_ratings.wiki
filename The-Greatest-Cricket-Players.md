@@ -813,7 +813,7 @@ We have come up with the following methodlogy for selecting the top players in e
 1. Calculate three hierarchical thresholds for rating ratios so that two, five and ten players on average would be above the respective thresholds among all years.
 1. In each year, award players Gold, Silver and Bronze medals for having a rating ratio above the Gold threshold, between Gold and Silver thresholds, and between Silver and Bronze thresholds respectively.
 
-Overall, we have created a fair criteria for selecting the top players in each year.
+Overall, we have created a fair criteria for selecting the top players in each year which is consistent across formats.
 
 > [!NOTE]
 > We did try some other techniques:
@@ -874,8 +874,8 @@ For every included year (from the above table):
 
 For each threshold:
 1. Create a list of `YearThresholdCount` values from all included years.
-1. Find the average value of this list for each threshold.
-   * Define this as the `AverageThresholdCount` for each threshold.
+1. Find the average value of this list.
+   * Define this as the `AverageThresholdCount` for the threshold.
 
 ## Step 4: Assign medal thresholds
 
@@ -896,9 +896,9 @@ For each included year:
 ## Step 5: Count medals
 
 For every player:
-* Count the total number of gold medals from all years as `GoldCount` for that player.
-* Count the total number of silver medals from all years as `SilverCount` for that player.
-* Count the total number of bronze medals from all years as `BronzeCount` for that player.
+* Count the total number of gold medals from all years as `GoldCount` for the player.
+* Count the total number of silver medals from all years as `SilverCount` for the player.
+* Count the total number of bronze medals from all years as `BronzeCount` for the player.
 
 ## Step 6: Rank players
 
