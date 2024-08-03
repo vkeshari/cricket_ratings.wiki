@@ -1027,9 +1027,12 @@ This is an interval graph, sometimes also called a boxplot.
 | 5 | Frank Woolley (ENG) | 3 | 2 | 3 |
 </details>
 
+> [!NOTE]
+> All players with at least one Gold medal are shown below for each modern format.
+
 ## Test Cricket (Modern Era): 1951 - 2023
 
-<details><summary> Show Top 60 Batsmen </summary><br>
+<details><summary> Greatest Test Batsmen </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1083,20 +1086,9 @@ This is an interval graph, sometimes also called a boxplot.
 | 48 |  Dennis Amiss (ENG)  | 1 | 1 | 1 |
 | 49 |  Keith Stackpole (AUS) | 1 | 1 | 0 |
 | 50 |  Dudley Nourse (SA)  | 1 | 0 | 0 |
-| 51 |  Cheteshwar Pujara (IND) | 0 | 5 | 1 |
-| 52 |  Greg Chappell (AUS) | 0 | 3 | 8 |
-| 53 |  David Warner (AUS)  | 0 | 3 | 6 |
-| 54 |  Kevin Pietersen (ENG) | 0 | 3 | 5 |
-| 55 |  Clive Lloyd (WI)  | 0 | 3 | 4 |
-| 56 |  Adam Gilchrist (AUS)  | 0 | 3 | 1 |
-| 57 |  Colin Cowdrey (ENG) | 0 | 2 | 7 |
-| 58 |  Martin Crowe (NZ) | 0 | 2 | 6 |
-| 59 |  Desmond Haynes (WI) | 0 | 2 | 5 |
-| 60 |  Ian Chappell (AUS)  | 0 | 2 | 4 |
-| 60 |  Ross Taylor (NZ)  | 0 | 2 | 4 |
 </details>
 
-<details><summary> Show Top 60 Bowlers </summary><br>
+<details><summary> Greatest Test Bowlers </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1138,32 +1130,10 @@ This is an interval graph, sometimes also called a boxplot.
 | 36 |  Max Walker (AUS)  | 1 | 1 | 2 |
 | 36 |  Yasir Shah (PAK)  | 1 | 1 | 2 |
 | 38 |  Colin Croft (WI)  | 1 | 1 | 1 |
-| 39 |  Wasim Akram (PAK) | 0 | 7 | 4 |
-| 40 |  Rangana Herath (SL) | 0 | 6 | 1 |
-| 41 |  Anil Kumble (IND) | 0 | 5 | 8 |
-| 42 |  Michael Holding (WI)  | 0 | 5 | 6 |
-| 43 |  Keith Miller (AUS)  | 0 | 5 | 1 |
-| 43 |  Peter Pollock (SA)  | 0 | 5 | 1 |
-| 43 |  Graham McKenzie (AUS) | 0 | 5 | 1 |
-| 46 |  Bishan Bedi (IND) | 0 | 4 | 4 |
-| 47 |  John Snow (ENG) | 0 | 4 | 2 |
-| 48 |  Courtney Walsh (WI) | 0 | 3 | 9 |
-| 49 |  Kapil Dev (IND) | 0 | 3 | 7 |
-| 50 |  Josh Hazlewood (AUS)  | 0 | 3 | 6 |
-| 51 |  Tim Southee (NZ)  | 0 | 3 | 5 |
-| 51 |  Neil Wagner (NZ)  | 0 | 3 | 5 |
-| 53 |  Neil Adcock (SA)  | 0 | 3 | 3 |
-| 54 |  Mitchell Johnson (AUS)  | 0 | 3 | 2 |
-| 54 |  Jasprit Bumrah (IND)  | 0 | 3 | 2 |
-| 56 |  Shoaib Akhtar (PAK) | 0 | 3 | 1 |
-| 57 |  Trevor Goddard (SA) | 0 | 3 | 0 |
-| 57 |  Mushtaq Ahmed (PAK) | 0 | 3 | 0 |
-| 57 |  Saeed Ajmal (PAK) | 0 | 3 | 0 |
-| 60 |  Ian Bishop (WI) | 0 | 2 | 6 |
 
 </details>
 
-<details><summary> Show Top 30 All-Rounders </summary><br>
+<details><summary> Greatest Test All-Rounders </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1201,7 +1171,7 @@ This is an interval graph, sometimes also called a boxplot.
 
 ## ODIs: 1982 - 2023
 
-<details><summary> Show Top 40 Batsmen </summary><br>
+<details><summary> Greatest ODI Batsmen </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1230,25 +1200,9 @@ This is an interval graph, sometimes also called a boxplot.
 | 23 |  Matthew Hayden (AUS)  | 1 | 1 | 4 |
 | 24 |  Greg Chappell (AUS) | 1 | 1 | 0 |
 | 24 |  George Bailey (AUS) | 1 | 1 | 0 |
-| 26 |  Desmond Haynes (WI) | 0 | 7 | 4 |
-| 27 |  Chris Gayle (WI)  | 0 | 6 | 3 |
-| 28 |  Mark Waugh (AUS)  | 0 | 5 | 5 |
-| 29 |  Mohammad Yousuf (PAK) | 0 | 5 | 1 |
-| 30 |  Allan Lamb (ENG)  | 0 | 4 | 5 |
-| 31 |  Kumar Sangakkara (SL) | 0 | 4 | 3 |
-| 32 |  Gordon Greenidge (WI) | 0 | 4 | 2 |
-| 33 |  Marcus Trescothick (ENG)  | 0 | 4 | 0 |
-| 34 |  Graham Gooch (ENG)  | 0 | 3 | 3 |
-| 35 |  Sourav Ganguly (IND)  | 0 | 3 | 2 |
-| 35 |  Graeme Smith (SA) | 0 | 3 | 2 |
-| 37 |  Ramnaresh Sarwan (WI) | 0 | 3 | 1 |
-| 37 |  Andrew Symonds (AUS)  | 0 | 3 | 1 |
-| 37 |  Ross Taylor (NZ)  | 0 | 3 | 1 |
-| 40 |  Aravinda de Silva (SL)  | 0 | 2 | 2 |
-| 40 |  Francois du Plessis (SA)  | 0 | 2 | 2 |
 </details>
 
-<details><summary> Show Top 40 Bowlers </summary><br>
+<details><summary> Greatest ODI Bowlers </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1287,14 +1241,9 @@ This is an interval graph, sometimes also called a boxplot.
 | 33 |  Hasan Ali (PAK) | 1 | 0 | 0 |
 | 33 |  Keshav Maharaj (SA) | 1 | 0 | 0 |
 | 33 |  Mohammed Siraj (IND)  | 1 | 0 | 0 |
-| 36 |  Chaminda Vaas (SL)  | 0 | 4 | 3 |
-| 37 |  Michael Holding (WI)  | 0 | 4 | 2 |
-| 38 |  Dale Steyn (SA) | 0 | 3 | 3 |
-| 39 |  Ray Price (ZIM) | 0 | 3 | 0 |
-| 40 |  Shakib Al Hasan (BAN) | 0 | 2 | 7 |
 </details>
 
-<details><summary> Show Top 25 All-Rounders </summary><br>
+<details><summary> Greatest ODI All-Rounders </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1318,16 +1267,11 @@ This is an interval graph, sometimes also called a boxplot.
 | 17 |  Mohammad Nabi (AFG)  | 1 | 4 | 4 |
 | 19 |  Tillekeratne Dilshan (SL) | 1 | 3 | 1 |
 | 20 |  Greg Chappell (AUS) | 1 | 1 | 0 |
-| 21 |  Shahid Afridi (PAK) | 0 | 6 | 8 |
-| 22 |  Richard Hadlee (NZ) | 0 | 4 | 4 |
-| 23 |  Chris Harris (NZ) | 0 | 3 | 4 |
-| 23 |  Ravindra Jadeja (IND) | 0 | 3 | 4 |
-| 25 |  Ravi Shastri (IND)  | 0 | 3 | 2 |
 </details>
 
 ## T20Is: 2009 - 2023
 
-<details><summary> Show Top 20 Batsmen </summary><br>
+<details><summary> Greatest T20I Batsmen </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1344,20 +1288,9 @@ This is an interval graph, sometimes also called a boxplot.
 | 10 |  Mohammad Rizwan (PAK) | 1 | 1 | 1 |
 | 12 |  Tillekeratne Dilshan (SL) | 1 | 0 | 3 |
 | 13 |  Eoin Morgan (ENG) | 1 | 0 | 1 |
-| 14 |  Lokesh Rahul (IND)  | 0 | 3 | 3 |
-| 15 |  Martin Guptill (NZ) | 0 | 3 | 2 |
-| 16 |  David Warner (AUS)  | 0 | 3 | 1 |
-| 17 |  Glenn Maxwell (AUS) | 0 | 2 | 3 |
-| 18 |  Colin Munro (NZ)  | 0 | 2 | 2 |
-| 19 |  Mahela Jayawardene (SL) | 0 | 2 | 1 |
-| 20 |  Yuvraj Singh (IND)  | 0 | 1 | 2 |
-| 20 |  Kumar Sangakkara (SL) | 0 | 1 | 2 |
-| 20 |  Francois du Plessis (SA)  | 0 | 1 | 2 |
-| 20 |  Evin Lewis (WI) | 0 | 1 | 2 |
-| 20 |  Devon Conway (NZ) | 0 | 1 | 2 |
 </details>
 
-<details><summary> Show Top 20 Bowlers </summary><br>
+<details><summary> Greatest T20I Bowlers </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1378,13 +1311,9 @@ This is an interval graph, sometimes also called a boxplot.
 | 15 |  Umar Gul (PAK)  | 1 | 1 | 0 |
 | 16 |  Ravichandran Ashwin (IND) | 1 | 0 | 1 |
 | 17 |  Ravi Bishnoi (IND)  | 1 | 0 | 0 |
-| 18 |  Adam Zampa (AUS)  | 0 | 4 | 1 |
-| 19 |  Mitchell Santner (NZ) | 0 | 2 | 3 |
-| 20 |  Shahid Afridi (PAK) | 0 | 2 | 2 |
-| 20 |  Shadab Khan (PAK) | 0 | 2 | 2 |
 </details>
 
-<details><summary> Show Top 10 All-Rounders </summary><br>
+<details><summary> Greatest T20I All-Rounders </summary><br>
 
 | Rank | Player | Gold | Silver | Bronze |
 | --: | :-- | --: | --: | --: |
@@ -1396,9 +1325,119 @@ This is an interval graph, sometimes also called a boxplot.
 | 6 | Mohammad Hafeez (PAK) | 2 | 3 | 1 |
 | 7 | Sanath Jayasuriya (SL)  | 1 | 1 | 0 |
 | 7 | Hardik Pandya (IND) | 1 | 1 | 0 |
-| 9 | Marlon Samuels (WI) | 0 | 4 | 3 |
-| 10 |  Yuvraj Singh (IND)  | 0 | 4 | 2 |
 </details>
+
+## Always the Best Man
+These players never had ratings outstanding enough for a Gold medal but they were awarded the most Silver medals.
+
+<details><summary> Test Batsmen (Modern Era) </summary><br>
+
+| Player | Silver | Bronze |
+| :-- | --: | --: |
+|  Cheteshwar Pujara (IND) | 5 | 1 |
+|  Greg Chappell (AUS) | 3 | 8 |
+|  David Warner (AUS)  | 3 | 6 |
+|  Kevin Pietersen (ENG) | 3 | 5 |
+|  Clive Lloyd (WI)  | 3 | 4 |
+
+</details>
+
+<details><summary> Test Bowlers (Modern Era) </summary><br>
+
+| Player | Silver | Bronze |
+| :-- | --: | --: |
+|  Wasim Akram (PAK) | 7 | 4 |
+|  Rangana Herath (SL) | 6 | 1 |
+|  Anil Kumble (IND) | 5 | 8 |
+|  Michael Holding (WI)  | 5 | 6 |
+|  Keith Miller (AUS)  | 5 | 1 |
+| Peter Pollock (SA)  | 5 | 1 |
+| Graham McKenzie (AUS) | 5 | 1 |
+
+</details>
+
+<details><summary> Test All-Rounders (Modern Era) </summary><br>
+
+| Player | Silver | Bronze |
+| :-- | --: | --: |
+| Mitchell Starc (AUS) | 9 | 0 |
+| Ravi Shastri (IND) | 8 | 3 |
+| Vinoo Mankad (IND) | 8 | 0 |
+| Ray Lindwall (AUS) | 7 | 3 |
+| Malcolm Marshall (WI)| 7 | 2 |
+
+</details>
+
+<details><summary> ODI Batsmen </summary><br>
+
+| Player | Silver | Bronze |
+| :-- | --: | --: |
+|  Desmond Haynes (WI) | 7 | 4 |
+|  Chris Gayle (WI)  | 6 | 3 |
+|  Mark Waugh (AUS)  | 5 | 5 |
+|  Mohammad Yousuf (PAK) | 5 | 1 |
+|  Allan Lamb (ENG)  | 4 | 5 |
+
+</details>
+
+<details><summary> ODI Bowlers </summary><br>
+
+| Player | Silver | Bronze |
+| :-- | --: | --: |
+|  Chaminda Vaas (SL)  | 4 | 3 |
+|  Michael Holding (WI)  | 4 | 2 |
+|  Dale Steyn (SA) | 3 | 3 |
+|  Ray Price (ZIM) | 3 | 0 |
+|  Shakib Al Hasan (BAN) | 2 | 7 |
+
+</details>
+
+<details><summary> ODI All-Rounders </summary><br>
+
+| Player | Silver | Bronze |
+| :-- | --: | --: |
+|  Shahid Afridi (PAK) | 6 | 8 |
+|  Richard Hadlee (NZ) | 4 | 4 |
+|  Chris Harris (NZ) | 3 | 4 |
+|  Ravindra Jadeja (IND) | 3 | 4 |
+|  Ravi Shastri (IND)  | 3 | 2 |
+
+<details><summary> T20I Batsmen </summary><br>
+
+| Player | Silver | Bronze |
+| :-- | --: | --: |
+|  Lokesh Rahul (IND)  | 3 | 3 |
+|  Martin Guptill (NZ) | 3 | 2 |
+|  David Warner (AUS)  | 3 | 1 |
+|  Glenn Maxwell (AUS) | 2 | 3 |
+|  Colin Munro (NZ)  | 2 | 2 |
+
+</details>
+
+<details><summary> T20I Bowlers </summary><br>
+
+| Player | Silver | Bronze |
+| :-- | --: | --: |
+|  Adam Zampa (AUS)  | 4 | 1 |
+|  Mitchell Santner (NZ) | 2 | 3 |
+|  Shahid Afridi (PAK) | 2 | 2 |
+|  Shadab Khan (PAK) | 2 | 2 |
+|  Ish Sodhi (NZ) | 1 | 3 |
+
+</details>
+
+<details><summary> T20I All-Rounders </summary><br>
+
+| Player | Silver | Bronze |
+| :-- | --: | --: |
+| Marlon Samuels (WI)| 4 | 3 |
+| Yuvraj Singh (IND) | 4 | 2 |
+| Angelo Mathews (SL)| 3 | 2 |
+| Chris Gayle (WI) | 2 | 5 |
+| JP Duminy (SA) | 2 | 4 |
+
+</details>
+
 
 # Thank You for Reading
 We hope that you enjoyed reading our report on the Greatest Players of all time.
