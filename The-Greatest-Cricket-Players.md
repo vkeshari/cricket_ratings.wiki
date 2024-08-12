@@ -532,7 +532,7 @@ Table 3.1 below shows the exact calendar years we will be considering in our ana
 
 > **Table 3.1**: Calendar years included and excluded based on the total number of rating changes in each year.
 
-Note that we have defined two different eras for Test Cricket: Classic and Modern. This is because, as we saw in figure 3.2 above, the amount of cricket played before 1950 is too low for comparison with the modern game.
+Note that we have defined two different eras for Test Cricket: Classic and Modern. This is because, as we saw in figure 3.2 above, the amount of cricket played before 1950 was too low for comparison with the modern game.
   > While the modern era has a minimum requirement of 10 rating changes per year, the classic era only has a minimum requirement of 5.
 
 ### Rating Aggregation
@@ -558,7 +558,7 @@ Instead, we will simply take the maximum rating that a player achieved in a cale
 
 If a player achieved a high rating, they demonstrated that they were a player of that caliber at some point in the year. Even if they lost rating points before or after that due to being rested or due to league commitments, we want to recongnise their highest rating in the year as representative of their overall performance in that year.
 
-> Note that a player's rating at any time is a moving average of short-term individual performances. A player, therefore, must have consistently performed at a high-enough level to achieve a that rating.
+> Note that a player's rating at any time is a moving average of short-term individual performances. A player, therefore, must have consistently performed at a high-enough level to achieve that rating.
 
 ### Solution to the Day-Counting Problem
 We have come up with the following methodology for counting the amount of time that a player spent as among the best in the World.
@@ -574,7 +574,7 @@ In figure 2.3.1, we showed that the number of players at the top of the ratings 
 
 Now that we have decided to aggregate each players' ratings by calendar year, let's take a more detailed look at how the number of players at the top changes by year after aggregation.
 
-Figure 3.3 below shows the ratings of the top 10 batsmen and bowlers in every year by format as defined in table 3.1.
+Figure 3.3 below shows the maximum ratings of the top 10 batsmen and bowlers in every year by format as defined in table 3.1.
 
 ### Figure 3.3
 
@@ -802,7 +802,7 @@ We note the following:
 
   > The Silver threshold is the same between batsmen and bowlers in ODIs, while the Gold threshold is the same in the modern era of Test cricket.
   >
-  > Additionally, the other top medal is off by only a rating ratio difference of 0.01 in both of these formats.
+  > > Additionally, the other top medal is off by only a rating ratio difference of 0.01 in both of these formats.
 * Lastly, we see why separating the classic era of Test cricket into its own format was a wise decision as we don't see the same consistencies in thresholds there.
 
 In summary, the thresholds for the three medals (and especially the top two medals) appear with surprising consistency between batsmen and bowlers and across all three modern formats.
